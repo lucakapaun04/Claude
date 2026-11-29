@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local config & secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+
+# Runtime data
+reference/*
+!reference/README.md
+!reference/export_style.luau
+games/*
+!games/README.md
+backups/
