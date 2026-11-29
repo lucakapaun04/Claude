@@ -1,0 +1,87 @@
+# Roblox Game Factory — local / single-server deployment.
+#   cp .env.example .env        # fill in POSTGRES_PASSWORD, FACTORY_MASTER_KEY, FACTORY_JWT_SECRET
+#   docker compose up -d --build
+#   open http://localhost:3000   # first visit creates the owner account
+name: game-factory
+
+x-backend: &backend
+  build: ./backend
+  env_file: .env
+  environment:
+    FACTORY_DATABASE_URL: postgresql+asyncpg://factory:${POSTGRES_PASSWORD}@postgres:5432/factory
+    FACTORY_REDIS_URL: redis://redis:6379/0
+  volumes:
+    - factory-data:/data
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+    migrate: { condition: service_completed_successfully }
+  restart: unless-stopped
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: factory
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: factory
+    volumes: [pg-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U factory"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  migrate:
+    build: ./backend
+    env_file: .env
+    environment:
+      FACTORY_DATABASE_URL: postgresql+asyncpg://factory:${POSTGRES_PASSWORD}@postgres:5432/factory
+    command: ["factory", "migrate"]
+    depends_on:
+      postgres: { condition: service_healthy }
+    restart: "no"
+
+  api:
+    <<: *backend
+    command: ["factory", "api", "--host", "0.0.0.0", "--port", "8000"]
+    expose: ["8000"]
+
+  worker:
+    <<: *backend
+    command: ["factory", "worker"]  # scale freely: tasks are leased with SKIP LOCKED
+
+  scheduler:
+    <<: *backend
+    command: ["factory", "scheduler"]
+
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [api]
+    restart: unless-stopped
+
+  backup:
+    image: postgres:16-alpine
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+    volumes: [./backups:/backups, ./infra/backup.sh:/backup.sh:ro]
+    entrypoint: ["/bin/sh", "/backup.sh"]
+    depends_on:
+      postgres: { condition: service_healthy }
+    restart: unless-stopped
+
+volumes:
+  pg-data:
+  redis-data:
+  factory-data:

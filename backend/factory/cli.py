@@ -14,8 +14,11 @@ def _migrate() -> None:
     from alembic import command
     from alembic.config import Config
 
-    cfg = Config(str(Path(__file__).resolve().parent.parent / "alembic.ini"))
-    command.upgrade(cfg, "head")
+    candidates = [Path.cwd() / "alembic.ini", Path(__file__).resolve().parent.parent / "alembic.ini"]
+    ini = next((p for p in candidates if p.is_file()), None)
+    if ini is None:
+        raise SystemExit("alembic.ini not found; run `factory migrate` from the backend directory.")
+    command.upgrade(Config(str(ini)), "head")
 
 
 async def _bootstrap_owner(email: str | None, password: str | None) -> None:

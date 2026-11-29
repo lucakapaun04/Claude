@@ -139,6 +139,12 @@ class Worker:
             await self.run_one(task)
 
     async def run(self) -> None:
+        # Idempotent: ensures default permissions exist even if the worker starts before the API.
+        from factory.agents.catalog import seed_permissions
+
+        async with self.sm() as session:
+            await seed_permissions(session)
+            await session.commit()
         log.info(
             "worker.start",
             worker_id=self.worker_id,

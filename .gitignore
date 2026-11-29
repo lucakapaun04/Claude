@@ -27,4 +27,8 @@ reference/*
 !reference/export_style.luau
 games/*
 !games/README.md
-backups/
+backups/*
+!backups/.gitkeep
+
+# Build output
+backend/build/

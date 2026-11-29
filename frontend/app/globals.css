@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --bg: #f6f6f4;
+  --surface: #ffffff;
+  --surface-2: #f0f0ed;
+  --border: #e4e3df;
+  --border-strong: #d2d1cc;
+  --text: #17171a;
+  --muted: #66666d;
+  --faint: #9a9aa1;
+  --accent: #3550d4;
+  --accent-soft: #eef1fd;
+  --ok: #1d7f55;
+  --ok-soft: #e8f5ee;
+  --warn: #a8670f;
+  --warn-soft: #fbf3e4;
+  --danger: #c0392b;
+  --danger-soft: #fcecea;
+  --shadow: 0 1px 2px rgba(20, 20, 30, 0.04), 0 1px 1px rgba(20, 20, 30, 0.03);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d0d0f;
+    --surface: #141417;
+    --surface-2: #1a1a1e;
+    --border: #25252a;
+    --border-strong: #34343a;
+    --text: #ececef;
+    --muted: #a1a1a9;
+    --faint: #6d6d75;
+    --accent: #8197f7;
+    --accent-soft: #1b2040;
+    --ok: #4cc38a;
+    --ok-soft: #102419;
+    --warn: #e2a74a;
+    --warn-soft: #2a1f0e;
+    --danger: #f2766a;
+    --danger-soft: #2c1412;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d0d0f;
+  --surface: #141417;
+  --surface-2: #1a1a1e;
+  --border: #25252a;
+  --border-strong: #34343a;
+  --text: #ececef;
+  --muted: #a1a1a9;
+  --faint: #6d6d75;
+  --accent: #8197f7;
+  --accent-soft: #1b2040;
+  --ok: #4cc38a;
+  --ok-soft: #102419;
+  --warn: #e2a74a;
+  --warn-soft: #2a1f0e;
+  --danger: #f2766a;
+  --danger-soft: #2c1412;
+  --shadow: none;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.enter {
+  animation: enter 280ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.live-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: -200px 0;
+  }
+  to {
+    background-position: 200px 0;
+  }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--surface-2) 0px, var(--border) 80px, var(--surface-2) 160px);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter,
+  .live-dot,
+  .skeleton {
+    animation: none;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}

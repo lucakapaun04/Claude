@@ -126,7 +126,7 @@ def reference_out(r: ReferenceProject, *, with_profile: bool = False) -> dict[st
         "summary": {
             "gui_objects": prof.get("counts", {}).get("gui_objects"),
             "palette": [p["hex"] for p in prof.get("palette", [])[:10]],
-            "fonts": [f["family"] for f in prof.get("fonts", [])[:5]],
+            "fonts": list(dict.fromkeys(f["family"] for f in prof.get("fonts", [])))[:5],
             "tweens": prof.get("tweens", {}).get("count"),
         }
         if prof
