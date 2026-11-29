@@ -32,3 +32,4 @@ backups/*
 
 # Build output
 backend/build/
+logs/

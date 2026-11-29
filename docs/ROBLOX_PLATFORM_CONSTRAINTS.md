@@ -4,8 +4,8 @@ Verified on 2026-11-29 against `github.com/Roblox/creator-docs` (OpenAPI spec an
 commit 2026-11-25) and `github.com/Roblox/studio-rust-mcp-server`. DevForum was not reachable from
 the build environment. Items marked *unverified* must be confirmed on the first real run.
 
-**Live status:** the Open Cloud client is tested only against a mock transport. Nothing has been
-called against the real Roblox API yet; that needs the owner's key and a reachable network.
+**Live status:** the Open Cloud client and the Studio MCP bridge are tested only against fakes.
+Nothing has been called against real Roblox yet. That needs the owner's PC with Studio running.
 
 ## Capability matrix
 
@@ -35,17 +35,33 @@ Per key **owner** across all of the owner's keys (OAuth: per token). Headers
 100/min, restartServers 30/min, assets 120/min, Luau execution 5/min, analytics query 30/min.
 The client retries 429/5xx with backoff and surfaces everything else as `OpenCloudError`.
 
-## Manual steps the owner must do once
+## Access without an API key: Roblox Studio's built-in MCP server
 
-1. Create a dedicated Roblox account for the factory, add it to the community with a role that can
-   edit experiences (and, if ads are used, the needed ads permissions).
-2. On that account create an Open Cloud API key restricted to the community's experiences and the
-   server IP, with the scopes listed in Settings → Roblox.
-3. Create empty experiences in the community (one per concurrent game, plus one *testing*
-   experience) and register their universe/place IDs as experience slots.
-4. For advertising: onboard the community in Ads Manager and buy ad credit.
-5. Keep Roblox Studio with the built-in MCP server running (and a reference project available) on
-   the machine that runs Gate C playtests.
+Verified from `creator-docs/content/en-us/studio/mcp.md` and `studio/mcp-open-cloud.md` (Nov 2026):
+
+* Studio itself exposes MCP tools over stdio: `execute_luau` (Edit/Server/Client data model),
+  `start_stop_play`, `get_console_output`, `save_place`, `list_roblox_studios` and `open_cloud_invoke`.
+  Every call takes a `studio_id`.
+* `open_cloud_invoke(method, endpoint, body, scopes, files)` calls Open Cloud with Studio's own token.
+  The client never sees credentials. It is limited to the scopes the owner allows per game (MCP
+  Permissions tab, default "Balanced"), and it only works for a published game that is open in Studio.
+* JSON input schemas and response formats are not documented, so the factory reads schemas from
+  `tools/list` at runtime and frames Luau results with a sentinel.
+* Publishing a place file through `open_cloud_invoke` (`PATCH /assets/v1/assets/{placeId}` with `files`)
+  is plausible from the docs but **unverified**. The publish scope (`universe:publish` vs. `asset:write`)
+  is inconsistent in Roblox's own docs.
+* The Studio command line opens local files and published places (`--task EditFile`, `--task EditPlace`).
+  The factory uses it to open builds for play-tests and games for updates.
+
+## What the owner does
+
+1. Keep Roblox Studio running with "Enable Studio as MCP server" switched on. Allow the scopes the
+   factory asks for in each game's MCP Permissions tab (publish, analytics; ads only if wanted).
+2. **Once per new game:** File → Publish to Roblox As → your community, then click Approve in the
+   dashboard. No official API creates experiences. The factory verifies community ownership and
+   automates every later update. Experiences of retired games are reused.
+3. For real advertising: onboard the community in Ads Manager and buy ad credit (group billing accepts
+   ad credit only).
 
 ## Publishing limitations
 

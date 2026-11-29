@@ -289,10 +289,90 @@ async def list_games(_: User = Depends(current_user), session: AsyncSession = De
 async def get_game(
     game_id: uuid.UUID, _: User = Depends(current_user), session: AsyncSession = Depends(db_session)
 ) -> dict:
+    from factory.db.models import Campaign, DesignDocument, ExperienceSlot, GameConcept, MetricPoint, Release, TestRun
+
     g = await session.get(Game, game_id)
     if g is None:
         raise HTTPException(404, "game not found")
     tasks = (
         await session.execute(select(Task).where(Task.game_id == game_id).order_by(Task.created_at.desc()).limit(50))
     ).scalars()
-    return {**game_out(g), "tasks": [task_out(t) for t in tasks], "releases": [], "metrics": [], "campaigns": []}
+    releases = (
+        (await session.execute(select(Release).where(Release.game_id == game_id).order_by(Release.created_at.desc())))
+        .scalars()
+        .all()
+    )
+    tests = (
+        (await session.execute(select(TestRun).where(TestRun.game_id == game_id).order_by(TestRun.created_at.desc())))
+        .scalars()
+        .all()
+    )
+    doc = (
+        await session.execute(
+            select(DesignDocument)
+            .where(DesignDocument.game_id == game_id)
+            .order_by(DesignDocument.version.desc())
+            .limit(1)
+        )
+    ).scalar_one_or_none()
+    concept = await session.get(GameConcept, g.concept_id) if g.concept_id else None
+    slot = (await session.execute(select(ExperienceSlot).where(ExperienceSlot.game_id == game_id))).scalar_one_or_none()
+    metrics = (
+        (await session.execute(select(MetricPoint).where(MetricPoint.game_id == game_id).order_by(MetricPoint.day)))
+        .scalars()
+        .all()
+    )
+    campaigns = (await session.execute(select(Campaign).where(Campaign.game_id == game_id))).scalars().all()
+    return {
+        **game_out(g),
+        "repo_path": g.repo_path,
+        "tasks": [task_out(t) for t in tasks],
+        "experience": {"universe_id": slot.universe_id, "place_id": slot.root_place_id} if slot else None,
+        "concept": {
+            "pitch": concept.pitch,
+            "core_loop": concept.core_loop,
+            "evidence": concept.evidence,
+            "scores": concept.scores,
+            "total_score": concept.total_score,
+        }
+        if concept
+        else None,
+        "design": {
+            "version": doc.version,
+            "sections": doc.content.get("design", {}),
+            "balance": doc.content.get("balance"),
+            "issue": doc.content.get("issue"),
+        }
+        if doc
+        else None,
+        "releases": [
+            {
+                "id": str(r.id),
+                "version": r.version_label,
+                "status": r.status.value,
+                "commit": r.git_commit,
+                "place_version": r.place_version_number,
+                "published_at": r.published_at.isoformat() if r.published_at else None,
+                "objective": r.objective,
+                "success_metric": r.success_metric,
+                "changelog": r.changelog,
+                "gates": {k: bool(v.get("passed")) for k, v in (r.gate_results or {}).items()},
+            }
+            for r in releases
+        ],
+        "tests": [
+            {
+                "gate": t.gate,
+                "status": t.status,
+                "release_id": str(t.release_id),
+                "report": t.report,
+                "created_at": t.created_at.isoformat(),
+            }
+            for t in tests[:20]
+        ],
+        "metrics": [{"metric": m.metric, "day": m.day.isoformat(), "value": m.value} for m in metrics],
+        "campaigns": [
+            {"mode": c.mode, "status": c.status, "daily_budget_minor": c.daily_budget_minor, "metrics": c.metrics}
+            for c in campaigns
+        ],
+    }

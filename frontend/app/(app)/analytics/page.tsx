@@ -24,8 +24,8 @@ export default function AnalyticsPage() {
       />
       <Card>
         <Empty title="No verified analytics source yet">
-          Roblox exposes experience metrics through the Open Cloud Analytics Query API (scope <code className="num">universe.analytics:read</code>).
-          The connector ships in Phase 4 and needs a verified Open Cloud key{roblox ? ` — currently: ${roblox.ok ? "verified" : roblox.detail}` : ""} and at least one live game.
+          Metrics come from Roblox&apos;s Analytics Query API, read through Roblox Studio (your login, scope <code className="num">universe.analytics:read</code>)
+          once a game is live. Per-game charts are on each game&apos;s page{roblox ? ` · Roblox access: ${roblox.ok ? "verified" : roblox.detail}` : ""}.
         </Empty>
       </Card>
       <Card className="mt-5">

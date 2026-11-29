@@ -65,7 +65,7 @@ export default function OverviewPage() {
               label="Revenue (est.)"
               value={o.revenue === null ? "—" : o.revenue}
               muted={o.revenue === null}
-              sub={o.revenue === null ? "available with analytics (Phase 4)" : "last 7 days"}
+              sub={o.revenue === null ? "appears once a game is live" : "last 7 days"}
             />
             <Stat
               label="Ad spend"

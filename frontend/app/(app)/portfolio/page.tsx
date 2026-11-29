@@ -24,8 +24,9 @@ export default function PortfolioPage() {
       {games && games.length === 0 ? (
         <Card>
           <Empty title="No games yet">
-            The market-research and development agents (Phase 2) will propose concepts from proven genres such as{" "}
-            {portfolio?.concept_policy.allowed_genres.slice(0, 6).map(titleCase).join(", ")} — styled after your active reference project.
+            As soon as an AI provider and a style reference are ready, the research agent proposes evidence-backed concepts from
+            proven genres such as {portfolio?.concept_policy.allowed_genres.slice(0, 5).map(titleCase).join(", ")} and the factory builds
+            the best one in the style of your reference project.
           </Empty>
         </Card>
       ) : (

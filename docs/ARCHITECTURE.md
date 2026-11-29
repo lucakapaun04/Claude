@@ -31,8 +31,10 @@ describes the target architecture and marks what exists today (Phase 1).
         ├──► LLM provider interface ──► Anthropic (Claude)        [swappable]
         ├──► Roblox Open Cloud client (community-ownership checked)
         ├──► Style guard / reference profile (Loot to Enchant, Snipe for Pets, …)
-        ├──► Game workspaces (one git + Rojo repo per game)             [Phase 2]
-        └──► Roblox Studio via built-in Studio MCP (playtests, Luau)    [Phase 2]
+        ├──► Claude Code CLI (owner's subscription) for research, design, sandboxed coding
+        ├──► Game workspaces (one git + Rojo repo per game, .rbxlx builder)
+        └──► Roblox Studio built-in MCP: play-tests, ownership checks, open_cloud_invoke
+             (publish, analytics) with the owner's own login — no API key
 ```
 
 ## 2. Key decisions
@@ -54,14 +56,14 @@ describes the target architecture and marks what exists today (Phase 1).
 | Orchestrator (CEO) | 1 | Control loop, recovery, budget periods, readiness, daily summary, portfolio planning | **operational** |
 | Roblox integration | 1 | Key introspection, community-ownership verification of experience slots | **operational** (mock-tested; needs real key) |
 | Style reference curator | 1 | Extracts the style profile from the reference project | **operational** |
-| Market research & ideas | 2 | Proven-genre research, comparable-game evidence, concept scoring, GDDs | designed |
-| Game development | 2 | Luau in Rojo projects, server-authoritative systems, fixes from QA | designed |
-| Environment & assets | 2 | Maps, procedural geometry, icons/thumbnails in reference style | designed |
-| QA | 2 | Gates A–D | designed |
-| Publishing | 3 | Upload/verify/rollback place versions in community experiences | client implemented, workflow pending |
-| Analytics | 4 | Analytics Query API → time series → ranked hypotheses | designed |
-| Advertising | 5 | Ads API within the ledger; simulation first | designed (ledger done) |
-| Live events | 6 | Scheduled, server-authoritative events with rollback | designed |
+| Market research & ideas | 2 | Proven-genre research with web search, comparable evidence, scoring, GDDs, revisions | **operational** |
+| Game development | 2 | Template-based Luau project + sandboxed agentic customization, build | **operational** |
+| Environment & assets | 2 | Procedural map from config; custom dressing via the dev agent | partial (no mesh/thumbnail generation) |
+| QA | 2 | Gates A–D (B/C in Studio) | **operational** |
+| Publishing | 3 | First publish in Studio (verified), automatic updates | **operational** (unverified live) |
+| Analytics | 4 | Analytics Query API → time series → issues → revisions → evaluation/rollback | **operational** (unverified live) |
+| Advertising | 5 | Ledger-funded daily budgets, simulation | partial |
+| Live events | 6 | Config-driven server-authoritative events in the template | partial |
 
 The dashboard shows an agent as *operational* only when a task handler for it is registered.
 

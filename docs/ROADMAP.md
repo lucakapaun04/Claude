@@ -1,58 +1,32 @@
-# Roadmap and status
+# Status and roadmap
 
-Status words: **done** = implemented and covered by automated tests or a browser walkthrough;
-**partial** = code exists but has not been verified against the real Roblox platform;
-**planned** = designed only.
+**done** means implemented and covered by automated tests (58 backend tests against real PostgreSQL)
+or a browser walkthrough. **unverified live** means implemented and tested against fakes, but never
+run against real Roblox Studio, the real Roblox APIs or the real Claude CLI from this build
+environment. Those were not reachable here.
 
-## Phase 1 — Working foundation (this milestone)
-
-| Item | Status | Evidence |
+| Area | Status | Evidence / limits |
 |---|---|---|
-| Repository structure, Docker Compose, Dockerfiles, CI | done | `docker compose config` valid. Images not built here (no Docker daemon) |
-| Database schema + migrations (all phases' tables) | done | Alembic `0001`; `alembic check` clean |
-| Owner authentication (setup, login, logout, sessions, CSRF) | done | `tests/test_api.py`, browser walkthrough |
-| Durable task queue (leases, fencing, retries, deps, idempotency, waiting) | done | `tests/test_queue.py` (incl. 8 concurrent claimers) |
-| Orchestrator loop, scheduler, worker, recovery, daily summary | done | `tests/test_orchestrator.py`; ran live against Postgres + Redis |
-| Agent execution logs / activity feed / audit log, SSE live updates | done | API tests; live feed in the browser |
-| Budget configuration + central ledger + emergency stop | done | `tests/test_ledger.py` (concurrency, idempotency, overrun, weekly rollover) |
-| Roblox configuration (community, encrypted key, experience slots, verification task) | partial | Mock-transport tests only; first real call needs the owner's key |
-| Style reference import, guard, conformance scoring | done | `tests/test_style.py` with synthetic fixtures. The owner's real projects have not been imported yet |
-| `export_style.luau` | partial | Not executed in Studio from this environment |
-| AI provider configuration (Claude, swappable interface) | partial | Settings and storage are tested. The live call was not run (no key) |
-| Admin dashboard (all sections) | done | Built with `next build`; Playwright walkthrough in light, dark and mobile |
+| Foundation: schema, migrations, auth, durable queue, orchestrator, scheduler, worker, activity/audit, SSE | done | `test_queue`, `test_api`, `test_orchestrator`; ran live with Postgres + Redis |
+| Budget ledger: weekly recurrence, limits, idempotency, overrun detection, emergency stop | done | `test_ledger` (25 concurrent reservations) |
+| Dashboard (all sections, light/dark/mobile) | done | `next build`, Playwright walkthrough |
+| Style reference: `.rbxl` binary, `.rbxlx`, exporter JSON, linked files with auto re-import, guard, conformance | done | `test_rbxl_binary` cross-validated on rbx-test-files, `test_style`, `test_api`. Your Loot to Enchant file has not been read yet |
+| AI via Claude Code CLI (subscription) or Claude API | unverified live | `test_pipeline_e2e` with a fake CLI. CLI flags were checked against `claude --help` 2.1.332 |
+| Roblox via Studio MCP (no key), optional API key | unverified live | Bridge discovers tool schemas at runtime. Tested with a fake MCP server. Roblox does not document `open_cloud_invoke` response formats or publishing support |
+| Research → concept (policy, scoring, evidence) → design doc (14 sections) → config validation + balance simulation | done (fake LLM) | `test_pipeline_e2e`, `test_gamegen` |
+| Game template (loot & upgrade): economy, DataStore session locking, map, UI from theme, events, receipts, analytics events, harness | done statically | Gate A (structure/rules) passes on all 11 files. Python balance mirror passes. **Not yet run in Studio**, and there is no `luau-analyze` in this environment |
+| Build: git repo per game, `.rbxlx` builder, Rojo project file | done | `test_gamegen` |
+| Gates A, D | done | Real checks. Gates B and C run the in-game harness in Studio (unverified live) |
+| Publish: one-time first publish in Studio with ownership verification, then automatic updates via Studio `open_cloud_invoke` | unverified live | e2e test covers refusal of a non-community owner and slot registration |
+| Analytics collection, issue detection (min. sample), revision, before/after evaluation, rollback | done (fake data) | e2e test covers low-D1 detection → design v2 → rebuild |
+| Advertising | partial | Ledger-funded daily budgets in simulation mode. Real campaigns are not created through the Ads API because its request format is unverified. With real spend enabled, campaigns are prepared for launch in Ads Manager within the reserved amount |
+| Live events | partial | Server-authoritative weekly/one-off events in the template config. No separate liveops agent; events change through design revisions |
+| Genres | partial | One production template (loot/upgrade/simulator family). Other proven genres are rejected until a template exists |
 
-## Phase 2 — Autonomous development MVP (next)
+## Next steps
 
-1. Market research agent: proven-genre shortlist → evidence collection (comparable experiences,
-   their mechanics, public stats) wrapped as untrusted input → concept scoring under
-   `ConceptPolicy` → GDD generation (all 14 required sections) → stored in `game_concepts` /
-   `design_documents` with sources.
-2. Workspace manager: one git repo per game, Rojo project template derived from the active
-   reference's style profile (palette/fonts/radii/tweens as a shared `Theme` module).
-3. Game development agent: Claude tool-use loop restricted to the game workspace (read/write/
-   search files, run gates), server-authoritative architecture, DataStore session locking.
-4. QA agent: Gate A (luau-analyze, selene, stylua), Gate B (Luau Execution on the testing slot),
-   Gate C (Studio MCP playtest script), Gate D (performance + style conformance).
-5. One genre template end-to-end (e.g. simulator / loot-and-upgrade), producing a playable place
-   file that passes all gates locally.
-
-## Phase 3 — Roblox integration
-Publishing workflow (artifact → ownership re-check → upload → operation poll → verify version →
-record release), rollback, release approval rules, metadata/icon updates, server restarts.
-
-## Phase 4 — Analytics
-Analytics Query API connector, daily time series, problem detection with minimum samples and
-confidence thresholds, ranked hypotheses → optimisation tasks, post-release evaluation.
-
-## Phase 5 — Advertising
-Ads API client, creative generation + validation, campaign creation via ledger reservation
-(idempotent on `creation_idempotency_key`), spend polling → `record_observed_spend`, pause rules,
-reallocation within limits. Simulation mode until the owner enables real spend.
-
-## Phase 6 — Updates & live events
-Bug-fix and content-update workflows, server-authoritative event scheduling, activation/rollback
-plans, impact comparison.
-
-## Phase 7 — Portfolio autonomy
-Multi-game prioritisation, cross-game learning from `knowledge_entries` with evidence levels,
-resource allocation, long-running operation hardening.
+1. First live run on the owner's PC: link Loot to Enchant, check the Studio connection, let the
+   factory build the first game, then fix whatever real Studio and the real APIs reveal.
+2. Confirm `open_cloud_invoke` publishing and the analytics response format. Adjust the parsers.
+3. Ads API integration once a validated request body exists (`campaigns:validate` dry-run first).
+4. Additional genre templates (tycoon, tower defense, obby) so research can choose from more proven formats.

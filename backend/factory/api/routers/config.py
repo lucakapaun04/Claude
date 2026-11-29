@@ -315,6 +315,26 @@ async def set_llm_key(
     return describe(secret)
 
 
+@router.put("/llm/cli-token")
+async def set_cli_token(
+    body: SecretBody, request: Request, user: User = Depends(owner_user), session: AsyncSession = Depends(db_session)
+) -> dict:
+    """Optional token from `claude setup-token` (subscription quota). Without it the CLI uses its own login."""
+    _require_master_key()
+    settings = await get_setting(session, LlmSettings)
+    name = settings.cli_token_secret or "claude_code_oauth_token"
+    secret = await put_secret(session, name=name, kind=SecretKind.LLM_API_KEY, value=body.value)
+    await audit(
+        session,
+        actor=user.email,
+        action="credentials.cli_token_set",
+        target=name,
+        after={"fingerprint": secret.fingerprint},
+        ip=client_ip(request),
+    )
+    return describe(secret)
+
+
 @router.post("/llm/test")
 async def test_llm(user: User = Depends(owner_user), session: AsyncSession = Depends(db_session)) -> dict:
     from factory.llm.factory import get_provider
@@ -332,6 +352,8 @@ async def test_llm(user: User = Depends(owner_user), session: AsyncSession = Dep
             },
             max_tokens=2048,
         )
+        if res.data is None:
+            raise LlmTransientError("no structured answer")
     except LlmUnavailable as exc:
         raise HTTPException(409, str(exc)) from exc
     except (LlmTransientError, LlmRefused) as exc:

@@ -1,100 +1,74 @@
 # Roblox Game Factory
 
-An autonomous Roblox game development and live-operations platform. Specialised AI agents research,
-build, test, publish, advertise and improve Roblox games. The owner sets the goals, the weekly
-budget and the permissions, and watches everything from a dashboard.
-
-> **Status: Phase 1 (foundation) is complete.** The orchestrator, durable task queue, budget
-> ledger, security, Roblox configuration, style-reference guard and the full dashboard run. The
-> agents that build and publish games come in Phases 2–7; see [docs/ROADMAP.md](docs/ROADMAP.md).
-> The dashboard marks an agent as operational only when it actually works.
+An autonomous Roblox game studio. AI agents research proven game formats, design, build, test,
+publish, measure and improve Roblox games inside a weekly budget. The owner watches everything
+from a dashboard.
 
 * [Architecture](docs/ARCHITECTURE.md)
 * [Roblox platform capabilities & limits](docs/ROBLOX_PLATFORM_CONSTRAINTS.md)
 * [Roadmap & verified status](docs/ROADMAP.md)
 * [Reference projects / style guard](reference/README.md)
 
+## Kurzanleitung (Deutsch)
+
+**Wo es läuft:** auf deinem PC, auf dem Roblox Studio installiert ist. Die Fabrik nutzt zwei
+Dinge, die du schon hast, statt API-Keys:
+
+* **Roblox Studio** mit eingeschaltetem MCP-Server. Damit nutzt sie deinen eigenen Studio-Login
+  für Playtests, Publishing und Analytics. Einen Open-Cloud-Key brauchst du nicht.
+* **Claude Code** (`claude`, einmal eingeloggt). Damit läuft die KI über dein normales
+  Claude-Kontingent, ohne API-Guthaben.
+
+**Einmalig einrichten:**
+1. Docker Desktop, Python 3.12+, Node 22 und Claude Code installieren und `claude` einmal starten und einloggen.
+2. In Roblox Studio: Assistant → … → Manage MCP Servers → „Enable Studio as MCP server“.
+3. Im Repo `scripts/start.ps1` (Windows) bzw. `scripts/start.sh` (macOS) ausführen. Beim ersten Lauf
+   `POSTGRES_PASSWORD` in `.env` setzen und das Skript noch einmal starten.
+4. Im Browser unter http://localhost:3000 das Owner-Konto anlegen.
+5. **Settings → Roblox:** Gruppen-ID deiner Community eintragen, danach „Check connection now“.
+6. **Settings → Style reference → Link:** Pfad zu deiner `Loot to Enchant.rbxl` in Downloads.
+   Speicherst du die Datei in Studio neu, liest die Fabrik sie automatisch wieder ein.
+7. **Budget:** z. B. 100 € für 7 Tage, wöchentlich wiederholend. Es bleibt in der Simulation, bis du
+   „Allow real spending“ einschaltest.
+
+**Was danach von selbst passiert:** Recherche → Konzept (nur bewährte Genres, mindestens 3 belegte
+Vergleichsspiele) → Design-Dokument → Spiel bauen → Gates A–D (Code, Gameplay in Studio, Balancing,
+Stil gegen dein Referenzprojekt) → Release → Publish → tägliche Analytics → datenbasierte Updates mit
+Erfolgsmessung und Rollback.
+
+**Ein Klick, den Roblox erzwingt:** Für Experiences gibt es keine offizielle API. Ist ein *neues*
+Spiel fertig, öffnet die Fabrik es in Studio, und unter Approvals steht „Publish once from Studio“:
+einmal File → Publish to Roblox As → deine Community, dann Approve. Die Fabrik prüft, dass das Spiel
+der Community gehört (nie deinem Account). Alle späteren Updates laufen automatisch. Experiences von
+eingestellten Spielen werden wiederverwendet.
+
 ## Owner rules built in
 
-* **Everything is published to your Community (group), never your personal account.** This rule is
-  enforced in code and cannot be switched off.
-* **Full autonomy, bounded by a weekly budget**, with a hard ledger, an emergency stop, and
-  simulation mode until you enable real spending.
-* **No exotic ideas.** Only proven genres, each backed by at least three verifiable successful
-  comparable games.
-* **A reference project must be available** (Loot to Enchant / Snipe for Pets / Snipe for Animals).
-  Without a fresh reference snapshot, UI and asset work is blocked. Every UI is scored against it.
+| Rule | How it is enforced |
+|---|---|
+| Publish only to the community, never the personal account | Ownership is checked in Studio (`game.CreatorType == Group`, `CreatorId == your group`) or via Open Cloud before every publish. The rule cannot be disabled |
+| Full autonomy, only a weekly limit | `full_within_budget` is the default. One ledger serialises every reservation. Emergency stop is available |
+| No exotic ideas | Only proven genres that have a production template. Each idea needs at least 3 cited roblox.com comparables. Novelty is limited to 0.1–0.35 |
+| Reference project always accessible | The style guard blocks UI/asset work without a fresh reference. Every build inherits its palette, fonts, radii and tween timing. Gate D scores it |
 
-## Run with Docker
+## Development
 
-```bash
-cp .env.example .env
-```
-
-Fill in `POSTGRES_PASSWORD`, `FACTORY_JWT_SECRET` and `FACTORY_MASTER_KEY`. To generate the master key:
-
-```bash
-docker compose run --rm migrate factory gen-master-key
-```
-
-```bash
-docker compose up -d --build
-```
-
-Open <http://localhost:3000>. The first visit creates the owner account.
-
-## Run locally (development)
-
-Requires Python ≥ 3.12, Node 22, PostgreSQL 16 and Redis 7.
+Requires Python ≥ 3.12, Node 22, PostgreSQL 16 and optionally Redis 7. Tests need a `factory_test`
+database that the user `factory` can access.
 
 ```bash
 cd backend && python -m venv .venv && .venv/bin/pip install -e ".[dev]"
 ```
 
 ```bash
-cd backend && .venv/bin/factory migrate
-```
-
-Start each of these in its own terminal from `backend/`. Settings are read from `backend/.env`;
-see `.env.example`.
-
-```bash
-.venv/bin/factory api
-```
-
-```bash
-.venv/bin/factory worker
-```
-
-```bash
-.venv/bin/factory scheduler
-```
-
-```bash
-cd frontend && npm install && npm run dev
-```
-
-## Tests
-
-Tests need a PostgreSQL database `factory_test` that the user `factory` can access.
-
-```bash
 cd backend && .venv/bin/pytest -q
 ```
 
 ```bash
-cd frontend && npx tsc --noEmit && npm run build
+cd frontend && npm ci && npx tsc --noEmit && npm run build
 ```
 
-## First-time setup checklist (Dashboard → Settings)
-
-1. **Roblox:** enter your community's group ID. Store an Open Cloud key created on a dedicated
-   account that is a member of the community. Register the empty experiences you created inside
-   the community as experience slots.
-2. **Style reference:** upload Loot to Enchant / Snipe for Pets as `.rbxlx`, or the JSON from
-   `reference/export_style.luau`.
-3. **AI provider:** store an Anthropic API key and click *Test connection*.
-4. **Budget:** authorise e.g. €100 over 7 days, repeating weekly. It stays in simulation until you
-   turn on *Allow real spending*.
-
-The Overview page shows a readiness checklist with everything that is still missing.
+The backend runs as four processes from `backend/`: `factory api`, `factory worker`,
+`factory scheduler` and the web app (`npm start` in `frontend/`). Docker Compose can run the
+whole stack. Studio play-tests and the Claude CLI need the native processes on the Studio
+machine, so on that machine use only `docker compose up -d postgres redis`.

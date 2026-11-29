@@ -84,17 +84,12 @@ function RobloxTab() {
         </div>
       </Card>
 
+      <StudioCard onVerify={() => mutate()} />
+
       <Card>
         <CardHeader
-          title="Open Cloud API key"
-          hint={
-            <>
-              Roblox does not allow group-owned keys to publish. Create the key on a dedicated user account that is a member of your community
-              (Creator Dashboard → Open Cloud → API Keys), restricted to the community&apos;s experiences and this server&apos;s IP. Scopes:
-              universe:write, universe.place:write, universe-places:write, asset:read/write, universe.place.luau-execution-session:write,
-              universe.analytics:read — ads scopes only when you enable advertising. Keys expire after 60 days without use.
-            </>
-          }
+          title="Optional: Open Cloud API key"
+          hint="Not needed: by default the factory works through Roblox Studio with your own login. Only add a key if you want publishing without Studio running (user-owned key of a community member; group keys cannot publish)."
         />
         <div className="space-y-3 px-5 pb-5">
           {data?.api_key && (
@@ -123,8 +118,8 @@ function RobloxTab() {
 
       <Card>
         <CardHeader
-          title="Experience slots"
-          hint="Open Cloud cannot create experiences. Create empty experiences inside your community once (Creator Hub → Create → New Experience, owner: your community) and register them here; the factory assigns a verified slot to each game it publishes."
+          title="Community experiences"
+          hint="Filled automatically: when a new game passes all gates, the factory opens it in Studio and asks you once to click File → Publish to Roblox As → your community (Roblox offers no API to create experiences). Every later update is automatic. Experiences of retired games are reused."
         />
         {data?.slots.length ? (
           <div className="overflow-x-auto">
@@ -174,11 +169,46 @@ function Swatches({ colors }: { colors: string[] }) {
   );
 }
 
+function StudioCard({ onVerify }: { onVerify: () => void }) {
+  const { data: settings, mutate } = useApi<SettingsDoc>("/api/settings");
+  const r = settings?.roblox as { access_mode: string; studio_exe: string | null; studio_mcp_command: string[] | null } | undefined;
+  const act = useAction();
+  const [exe, setExe] = useState<string | null>(null);
+  if (!r) return null;
+  const patch = (body: Record<string, unknown>) => act.run(async () => { await api("/api/settings/roblox", { method: "PATCH", json: body }); await mutate(); }, "Saved");
+  return (
+    <Card>
+      <CardHeader
+        title="Roblox Studio connection"
+        hint="No API key needed. Keep Roblox Studio open on this computer and switch on Assistant → … → Manage MCP Servers → “Enable Studio as MCP server”. The factory then uses your own Studio login for play-tests, publishing and analytics, limited to the scopes you allow per game in Studio’s MCP Permissions tab."
+      />
+      <div className="space-y-4 px-5 pb-5">
+        <div className="grid gap-3 sm:grid-cols-[200px_1fr] sm:items-end">
+          <Field label="Access">
+            <select className="h-9 w-full rounded-lg border border-line bg-surface px-2 text-sm" value={r.access_mode} onChange={(e) => patch({ access_mode: e.target.value })}>
+              <option value="auto">Studio (API key if stored)</option>
+              <option value="studio_mcp">Studio only</option>
+              <option value="api_key">API key only</option>
+            </select>
+          </Field>
+          <Field label="Roblox Studio executable (optional, auto-detected)">
+            <Input placeholder="auto-detect" defaultValue={r.studio_exe ?? ""} onChange={(e) => setExe(e.target.value)} onBlur={() => exe !== null && patch({ studio_exe: exe || null })} />
+          </Field>
+        </div>
+        <Button loading={act.busy} onClick={() => act.run(async () => { await api("/api/roblox/verify", { method: "POST" }); onVerify(); }, "Check queued — see readiness")}>Check connection now</Button>
+        <ErrorNote error={act.err} /><Saved text={act.ok} />
+      </div>
+    </Card>
+  );
+}
+
 function StyleTab() {
   const { data, mutate } = useApi<{ references: ReferenceProject[]; guard: { ok: boolean; reasons: string[]; reference_name: string | null } }>("/api/references", { refreshInterval: 15000 });
   const fileRef = useRef<HTMLInputElement>(null);
   const checkRef = useRef<HTMLInputElement>(null);
   const [name, setName] = useState("Loot to Enchant");
+  const [linkName, setLinkName] = useState("Loot to Enchant");
+  const [linkPath, setLinkPath] = useState("");
   const upload = useAction();
   const check = useAction();
   const [report, setReport] = useState<{ score: number; passed: boolean; categories: { name: string; score: number; violations: string[] }[] } | null>(null);
@@ -186,7 +216,7 @@ function StyleTab() {
   const doUpload = () =>
     upload.run(async () => {
       const f = fileRef.current?.files?.[0];
-      if (!f) throw new Error("Choose a .rbxlx file or style JSON first.");
+      if (!f) throw new Error("Choose a .rbxl/.rbxlx file or style JSON first.");
       const fd = new FormData();
       fd.append("name", name);
       fd.append("file", f);
@@ -213,18 +243,29 @@ function StyleTab() {
           title="Import a reference project"
           hint={
             <>
-              Open your project (e.g. Loot to Enchant, Snipe for Pets, Snipe for Animals) in Studio and either save it via File → Save to File As… as
-              <b> .rbxlx</b>, or run <code className="num">reference/export_style.luau</code> (command bar or Studio MCP) and upload the JSON it prints.
-              Re-export whenever the reference UI changes.
+              Upload your saved project (e.g. Loot to Enchant, Snipe for Pets, Snipe for Animals) as <b>.rbxl</b> or <b>.rbxlx</b> exactly as Studio
+              saves it, or the JSON from <code className="num">reference/export_style.luau</code>.
             </>
           }
         />
         <div className="grid gap-3 px-5 pb-5 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
           <Field label="Name"><Input value={name} onChange={(e) => setName(e.target.value)} /></Field>
-          <Field label="Snapshot file"><input ref={fileRef} type="file" accept=".rbxlx,.rbxmx,.json" className="block w-full text-[13px] text-muted file:mr-3 file:h-9 file:rounded-lg file:border file:border-line file:bg-surface file:px-3 file:text-ink" /></Field>
+          <Field label="Snapshot file"><input ref={fileRef} type="file" accept=".rbxl,.rbxlx,.rbxm,.rbxmx,.json" className="block w-full text-[13px] text-muted file:mr-3 file:h-9 file:rounded-lg file:border file:border-line file:bg-surface file:px-3 file:text-ink" /></Field>
           <Button variant="primary" loading={upload.busy} onClick={doUpload}>Import & activate</Button>
         </div>
         <div className="px-5 pb-4"><ErrorNote error={upload.err} /><Saved text={upload.ok} /></div>
+      </Card>
+
+      <Card>
+        <CardHeader
+          title="…or link the file where it already is"
+          hint="Point at your saved place on this computer, e.g. C:\Users\you\Downloads\Loot to Enchant.rbxl. The factory re-reads it automatically whenever you save it again in Studio, so the reference is always current."
+        />
+        <div className="grid gap-3 px-5 pb-5 sm:grid-cols-[1fr_2fr_auto] sm:items-end">
+          <Field label="Name"><Input value={linkName} onChange={(e) => setLinkName(e.target.value)} /></Field>
+          <Field label="Full file path"><Input placeholder="…/Downloads/Loot to Enchant.rbxl" value={linkPath} onChange={(e) => setLinkPath(e.target.value)} /></Field>
+          <Button variant="primary" loading={upload.busy} disabled={!linkPath} onClick={() => upload.run(async () => { await api("/api/references/link", { method: "POST", json: { name: linkName, path: linkPath } }); await mutate(); }, "Linked")}>Link & activate</Button>
+        </div>
       </Card>
 
       {data?.references.length ? (
@@ -257,7 +298,7 @@ function StyleTab() {
       <Card>
         <CardHeader title="Check a UI against the reference" hint="Upload any .rbxlx/.json UI export to see the conformance score Gate D will use." />
         <div className="flex flex-col gap-3 px-5 pb-5 sm:flex-row sm:items-center">
-          <input ref={checkRef} type="file" accept=".rbxlx,.rbxmx,.json" className="block text-[13px] text-muted file:mr-3 file:h-9 file:rounded-lg file:border file:border-line file:bg-surface file:px-3 file:text-ink" />
+          <input ref={checkRef} type="file" accept=".rbxl,.rbxlx,.rbxm,.rbxmx,.json" className="block text-[13px] text-muted file:mr-3 file:h-9 file:rounded-lg file:border file:border-line file:bg-surface file:px-3 file:text-ink" />
           <Button
             loading={check.busy}
             onClick={() => check.run(async () => {
@@ -296,42 +337,52 @@ function StyleTab() {
 function AiTab() {
   const { data: settings, mutate } = useApi<SettingsDoc>("/api/settings");
   const { data: secrets, mutate: mutateSecrets } = useApi<SecretInfo[]>("/api/secrets");
-  const llm = settings?.llm as { provider: string; model: string; effort: string; api_key_secret: string; server_side_fallbacks: boolean } | undefined;
+  const llm = settings?.llm as { provider: string; model: string; effort: string; api_key_secret: string; cli_path: string; cli_token_secret: string; server_side_fallbacks: boolean } | undefined;
   const [key, setKey] = useState("");
   const save = useAction();
   const test = useAction();
-  const stored = secrets?.find((s) => s.name === llm?.api_key_secret);
+  if (!llm) return null;
+  const cli = llm.provider === "claude_cli";
+  const stored = secrets?.find((s) => s.name === (cli ? llm.cli_token_secret : llm.api_key_secret));
   const patch = (p: Record<string, unknown>) => save.run(async () => { await api("/api/settings/llm", { method: "PATCH", json: p }); await mutate(); }, "Saved");
-
   return (
     <Card>
-      <CardHeader title="AI provider" hint="Agents talk to the model through a provider interface; the provider is swappable without touching agents." />
-      {llm && (
-        <div className="space-y-5 px-5 pb-5">
-          <div className="grid gap-4 sm:grid-cols-3">
-            <Field label="Provider"><Input value="Anthropic (Claude)" disabled /></Field>
-            <Field label="Model"><Input defaultValue={llm.model} onBlur={(e) => e.target.value !== llm.model && patch({ model: e.target.value })} /></Field>
-            <Field label="Effort">
-              <select className="h-9 w-full rounded-lg border border-line bg-surface px-2 text-sm" value={llm.effort} onChange={(e) => patch({ effort: e.target.value })}>
-                {["low", "medium", "high", "xhigh", "max"].map((x) => <option key={x}>{x}</option>)}
-              </select>
-            </Field>
-          </div>
-          <label className="flex items-center justify-between gap-4 text-[13px]">
-            <span><span className="font-medium">Server-side refusal fallbacks</span><span className="block text-[12px] text-muted">If the model declines a request, the API retries it on a fallback model inside the same call.</span></span>
-            <Toggle label="Fallbacks" checked={llm.server_side_fallbacks} onChange={(v) => patch({ server_side_fallbacks: v })} />
-          </label>
-          <div>
-            <div className="mb-1.5 flex items-center gap-2 text-[12.5px] font-medium">API key {stored ? <Badge tone="ok">stored · {stored.hint}</Badge> : <Badge tone="warn">missing</Badge>}</div>
-            <div className="flex flex-col gap-2 sm:flex-row">
-              <Input type="password" autoComplete="off" placeholder="sk-ant-…" value={key} onChange={(e) => setKey(e.target.value)} />
-              <Button variant="primary" loading={save.busy} disabled={key.length < 8} onClick={() => save.run(async () => { await api("/api/llm/api-key", { method: "PUT", json: { value: key } }); setKey(""); await mutateSecrets(); }, "Key stored")}>Store key</Button>
-              <Button loading={test.busy} disabled={!stored} onClick={() => test.run(() => api("/api/llm/test", { method: "POST" }), "Connection works")}>Test connection</Button>
-            </div>
-          </div>
-          <ErrorNote error={save.err ?? test.err} /><Saved text={save.ok ?? test.ok} />
+      <CardHeader title="AI provider" hint="Agents use a provider interface, so the model or vendor can change without touching agents." />
+      <div className="space-y-5 px-5 pb-5">
+        <div className="grid gap-4 sm:grid-cols-3">
+          <Field label="Provider">
+            <select className="h-9 w-full rounded-lg border border-line bg-surface px-2 text-sm" value={llm.provider} onChange={(e) => patch({ provider: e.target.value })}>
+              <option value="claude_cli">Claude subscription (Claude Code CLI)</option>
+              <option value="anthropic">Claude API (pay as you go)</option>
+            </select>
+          </Field>
+          <Field label="Model"><Input defaultValue={llm.model} onBlur={(e) => e.target.value !== llm.model && patch({ model: e.target.value })} /></Field>
+          <Field label="Effort">
+            <select className="h-9 w-full rounded-lg border border-line bg-surface px-2 text-sm" value={llm.effort} onChange={(e) => patch({ effort: e.target.value })}>
+              {["low", "medium", "high", "xhigh", "max"].map((x) => <option key={x}>{x}</option>)}
+            </select>
+          </Field>
         </div>
-      )}
+        {cli ? (
+          <div className="space-y-3 rounded-lg bg-surface-2 p-3.5 text-[13px]">
+            <p className="leading-relaxed text-muted">
+              Uses your normal Claude plan quota, no API credit. Install Claude Code on this computer and run <code className="num">claude</code> once to log in — that is all. Optionally store a token from <code className="num">claude setup-token</code> instead.
+            </p>
+            <Field label="CLI command"><Input defaultValue={llm.cli_path} onBlur={(e) => e.target.value !== llm.cli_path && patch({ cli_path: e.target.value })} /></Field>
+          </div>
+        ) : null}
+        <div>
+          <div className="mb-1.5 flex items-center gap-2 text-[12.5px] font-medium">
+            {cli ? "Optional subscription token" : "API key"} {stored ? <Badge tone="ok">stored · {stored.hint}</Badge> : <Badge tone={cli ? "neutral" : "warn"}>{cli ? "using CLI login" : "missing"}</Badge>}
+          </div>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <Input type="password" autoComplete="off" placeholder={cli ? "token from claude setup-token (optional)" : "sk-ant-api…"} value={key} onChange={(e) => setKey(e.target.value)} />
+            <Button variant="primary" loading={save.busy} disabled={key.length < 8} onClick={() => save.run(async () => { await api(cli ? "/api/llm/cli-token" : "/api/llm/api-key", { method: "PUT", json: { value: key } }); setKey(""); await mutateSecrets(); }, "Stored")}>Store</Button>
+            <Button loading={test.busy} onClick={() => test.run(() => api("/api/llm/test", { method: "POST" }), "Connection works")}>Test connection</Button>
+          </div>
+        </div>
+        <ErrorNote error={save.err ?? test.err} /><Saved text={save.ok ?? test.ok} />
+      </div>
     </Card>
   );
 }

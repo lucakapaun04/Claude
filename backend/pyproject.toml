@@ -62,3 +62,6 @@ ignore = ["S101", "B008", "S311", "ASYNC109", "ASYNC240", "UP047"]
 
 [tool.ruff.lint.isort]
 known-third-party = ["alembic"]
+
+[tool.setuptools.package-data]
+factory = ["gamegen/templates/**/*", "gamegen/sample_config.json"]
