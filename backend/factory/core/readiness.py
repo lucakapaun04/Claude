@@ -55,20 +55,14 @@ async def readiness(session: AsyncSession) -> list[Check]:
     )
     checks.append(
         Check(
-            "roblox_api_key",
-            "Open Cloud API key",
-            bool(integ and integ.api_key_secret_id),
-            "stored (encrypted)" if integ and integ.api_key_secret_id else "not stored",
-            ["publishing", "analytics", "advertising"],
-        )
-    )
-    checks.append(
-        Check(
             "roblox_verified",
-            "Open Cloud key verified",
+            "Roblox access (Studio MCP or API key)",
             bool(integ and integ.status == "verified"),
-            (integ.last_error or integ.status) if integ else "—",
-            ["publishing", "analytics", "advertising"],
+            ("via API key" if integ.api_key_secret_id else "via Roblox Studio MCP, no key")
+            + (f" · {integ.last_error}" if integ.last_error else "")
+            if integ
+            else "configure the community first",
+            ["publishing", "analytics", "advertising", "gameplay tests"],
         )
     )
     slots_ok = (
@@ -77,9 +71,9 @@ async def readiness(session: AsyncSession) -> list[Check]:
     checks.append(
         Check(
             "experience_slots",
-            "Community-owned experience slots",
-            slots_ok > 0,
-            f"{slots_ok} verified slot(s)",
+            "Community-owned experiences",
+            True,
+            f"{slots_ok} registered · new games get theirs at first publish",
             ["publishing"],
         )
     )
@@ -98,19 +92,25 @@ async def readiness(session: AsyncSession) -> list[Check]:
     )
 
     llm = await get_setting(session, LlmSettings)
-    llm_ok = llm.provider != "none" and bool(
-        llm.api_key_secret
-        and (await session.execute(select(Secret.id).where(Secret.name == llm.api_key_secret))).first()
-    )
-    checks.append(
-        Check(
-            "llm",
-            "AI provider",
-            llm_ok,
-            f"{llm.provider} · {llm.model}" if llm_ok else "API key not stored",
-            ["research", "development"],
+    if llm.provider == "claude_cli":
+        import shutil
+
+        cli = shutil.which(llm.cli_path)
+        llm_ok, llm_detail = (
+            bool(cli),
+            (
+                f"Claude Code CLI · {llm.model} · subscription quota"
+                if cli
+                else f"'{llm.cli_path}' not installed on host"
+            ),
         )
-    )
+    else:
+        llm_ok = llm.provider != "none" and bool(
+            llm.api_key_secret
+            and (await session.execute(select(Secret.id).where(Secret.name == llm.api_key_secret))).first()
+        )
+        llm_detail = f"{llm.provider} · {llm.model}" if llm_ok else "API key not stored"
+    checks.append(Check("llm", "AI provider", llm_ok, llm_detail, ["research", "development"]))
 
     try:
         period = await active_period(session)

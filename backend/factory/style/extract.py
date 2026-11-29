@@ -179,7 +179,7 @@ class _Collector:
             entry["roles"][role] += n
         palette_list = sorted(
             ({"hex": e["hex"], "count": e["count"], "roles": dict(e["roles"])} for e in palette.values()),
-            key=lambda e: -e["count"],
+            key=lambda e: (-e["count"], e["hex"]),
         )
         durations = sorted(self.tween_durations)
         return {
@@ -193,7 +193,10 @@ class _Collector:
             },
             "palette": palette_list[:32],
             "gradient_colors": [c for c, _ in self.gradient_colors.most_common(16)],
-            "fonts": [{"family": f, "weight": w, "count": n} for (f, w), n in self.fonts.most_common(12)],
+            "fonts": [
+                {"family": f, "weight": w, "count": n}
+                for (f, w), n in sorted(self.fonts.items(), key=lambda kv: (-kv[1], kv[0][0], kv[0][1]))[:12]
+            ],
             "text": {
                 "sizes": dict(sorted(self.text_sizes.items())),
                 "scaled_ratio": round(self.text_scaled / self.text_objects, 3) if self.text_objects else None,
@@ -230,7 +233,7 @@ def hex_to_rgb(hex_: str) -> tuple[int, int, int]:
     return int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
 
 
-def _font_family_from_url(url: str) -> str:
+def font_family_from_url(url: str) -> str:
     # rbxasset://fonts/families/GothamSSm.json -> GothamSSm ; rbxassetid://123 -> asset:123
     m = re.search(r"families/([^/.]+)\.json", url)
     if m:
@@ -263,7 +266,7 @@ def _parse_xml_value(el: ET.Element) -> Any:
         family = el.find("Family/url")
         weight = el.find("Weight")
         return {
-            "family": _font_family_from_url(family.text or "") if family is not None else None,
+            "family": font_family_from_url(family.text or "") if family is not None else None,
             "weight": int(weight.text) if weight is not None and weight.text else 400,
         }
     if tag == "ColorSequence":
@@ -307,8 +310,8 @@ def _walk_xml(item: ET.Element, collector: _Collector) -> None:
 
 
 def extract_from_rbxlx(data: bytes, *, source_name: str) -> dict[str, Any]:
-    if data.lstrip()[:7] != b"<roblox":
-        raise StyleSourceError("Not a Roblox XML file (.rbxlx/.rbxmx). Binary .rbxl is not supported.")
+    if data.lstrip()[:7] != b"<roblox" or data[:8] == b"<roblox!":
+        raise StyleSourceError("Not a Roblox XML file (.rbxlx/.rbxmx).")
     try:
         root = ET.fromstring(data)  # noqa: S314 - local owner file; DTDs/entities not used by format
     except ET.ParseError as exc:
@@ -342,19 +345,38 @@ def extract_from_style_json(data: bytes, *, source_name: str) -> dict[str, Any]:
     return c.profile(meta)
 
 
+def extract_from_rbxl(data: bytes, *, source_name: str) -> dict[str, Any]:
+    """Binary .rbxl/.rbxm (the format Studio saves by default)."""
+    from factory.style.rbxl_binary import BinaryFormatError, parse, to_style_nodes
+
+    try:
+        nodes, scripts = to_style_nodes(parse(data))
+    except BinaryFormatError as exc:
+        raise StyleSourceError(f"Invalid Roblox binary file: {exc}") from exc
+    except Exception as exc:  # corrupted compression etc.
+        raise StyleSourceError(f"Could not decode Roblox binary file: {exc}") from exc
+    c = _Collector()
+    for node in nodes:
+        c.add_node(node["class"], node["props"])
+    for source in scripts:
+        c.add_source(source)
+    return c.profile({"type": "rbxl", "name": source_name, "sha256": hashlib.sha256(data).hexdigest()})
+
+
+def extract_from_bytes(data: bytes, *, source_name: str) -> dict[str, Any]:
+    """Detect the format from content (binary, XML or exporter JSON)."""
+    head = data.lstrip()[:8]
+    if data[:8] == b"<roblox!":
+        return extract_from_rbxl(data, source_name=source_name)
+    if head.startswith(b"<roblox"):
+        return extract_from_rbxlx(data, source_name=source_name)
+    if head.startswith(b"{"):
+        return extract_from_style_json(data, source_name=source_name)
+    raise StyleSourceError("Unsupported file: expected .rbxl, .rbxlx, .rbxm, .rbxmx or exporter JSON.")
+
+
 def extract_from_file(path: Path) -> dict[str, Any]:
-    data = path.read_bytes()
-    suffix = path.suffix.lower()
-    if suffix in {".rbxlx", ".rbxmx"}:
-        return extract_from_rbxlx(data, source_name=path.name)
-    if suffix == ".json":
-        return extract_from_style_json(data, source_name=path.name)
-    if suffix in {".rbxl", ".rbxm"}:
-        raise StyleSourceError(
-            "Binary place files cannot be parsed. Save the reference as .rbxlx or run "
-            "reference/export_style.luau in Studio."
-        )
-    raise StyleSourceError(f"Unsupported reference file type: {suffix}")
+    return extract_from_bytes(path.read_bytes(), source_name=path.name)
 
 
 MIN_GUI_OBJECTS = 5

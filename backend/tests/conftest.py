@@ -57,9 +57,12 @@ async def _clean(_schema):
         )
         await conn.execute(text("TRUNCATE " + ", ".join(f'"{t}"' for t in tables) + " RESTART IDENTITY CASCADE"))
     from factory.agents.catalog import seed_permissions
+    from factory.core.settings_service import update_setting
 
     async with get_sessionmaker()() as session:
         await seed_permissions(session)
+        # Tests must never start a real Claude CLI (it would use the developer's quota).
+        await update_setting(session, "llm", {"cli_path": "claude-cli-disabled-in-tests"}, actor="tests")
         await session.commit()
     yield
 

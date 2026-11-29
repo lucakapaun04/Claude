@@ -20,6 +20,10 @@ dependencies = [
   "anthropic>=2.14,<3",
   "structlog>=26.1",
   "python-multipart>=0.0.20",
+  "lz4>=4.4",
+  "zstandard>=0.25",
+  "mcp>=2.3",
+  "jsonschema>=4.23",
 ]
 
 [project.optional-dependencies]
@@ -53,6 +57,8 @@ ignore = ["S101", "B008", "S311", "ASYNC109", "ASYNC240", "UP047"]
 "tests/*" = ["S105", "S106", "B017"]
 "factory/cli.py" = ["ASYNC250"]
 "factory/config.py" = ["S105"]
+"factory/agents/pipeline.py" = ["E501"]
+"factory/gamegen/project.py" = ["E501"]
 
 [tool.ruff.lint.isort]
 known-third-party = ["alembic"]

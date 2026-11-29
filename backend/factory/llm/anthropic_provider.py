@@ -26,6 +26,7 @@ class AnthropicProvider:
         prompt: str,
         json_schema: dict[str, Any] | None = None,
         max_tokens: int | None = None,
+        tools: list[str] | None = None,
     ) -> LlmResult:
         output_config: dict[str, Any] = {"effort": self._settings.effort}
         if json_schema is not None:
@@ -38,6 +39,11 @@ class AnthropicProvider:
             thinking={"type": "adaptive"},
             output_config=output_config,
         )
+        if tools and ("WebSearch" in tools or "WebFetch" in tools):
+            kwargs["tools"] = [
+                {"type": "web_search_20260209", "name": "web_search", "max_uses": 8},
+                {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 8},
+            ]
         if self._settings.server_side_fallbacks:
             kwargs["betas"] = [FALLBACK_BETA]
             kwargs["fallbacks"] = "default"

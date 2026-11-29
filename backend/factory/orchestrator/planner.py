@@ -41,6 +41,7 @@ from factory.db.models import (
 )
 from factory.ledger.budget import roll_periods
 from factory.queue import engine
+from factory.style.guard import refresh_active_reference
 
 AGENT = "orchestrator"
 STATE_KIND = "orchestrator.main"
@@ -91,6 +92,11 @@ async def tick(ctx: TaskContext) -> dict[str, Any]:
         changes = await roll_periods(session, now=now)
         for c in changes:
             await ctx.log(session, ActivityKind.DECISION, f"Budget period {c}")
+
+        # 2b. keep the style reference current (owner rule: always accessible, never stale)
+        refreshed = await refresh_active_reference(session)
+        if refreshed:
+            await ctx.log(session, ActivityKind.DECISION, f"Style reference {refreshed}")
 
         # 3. readiness changes
         checks = await readiness(session)
@@ -181,6 +187,30 @@ async def tick(ctx: TaskContext) -> dict[str, Any]:
             )
             state.setdefault("decisions", {})[decision_key] = decision
         out["decisions"].append(decision)
+
+        # 6. live operations: daily analytics and advertising for every live game
+        live_games = (await session.execute(select(Game).where(Game.status == GameStatus.LIVE))).scalars().all()
+        for g in live_games:
+            await engine.enqueue(
+                session,
+                kind="analytics.collect",
+                agent="analytics",
+                title=f"Analytics for {g.name}",
+                game_id=g.id,
+                payload={"game_id": str(g.id)},
+                idempotency_key=f"analytics:{g.id}:{day}",
+                created_by=AGENT,
+            )
+            await engine.enqueue(
+                session,
+                kind="ads.plan",
+                agent="advertiser",
+                title=f"Ad budget for {g.name}",
+                game_id=g.id,
+                payload={"game_id": str(g.id)},
+                idempotency_key=f"ads-plan:{g.id}:{day}",
+                created_by=AGENT,
+            )
 
         # Stalled work: waiting for more than 24h (logged once per task)
         stalled = (

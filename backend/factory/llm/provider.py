@@ -48,6 +48,7 @@ class LlmProvider(Protocol):
         prompt: str,
         json_schema: dict[str, Any] | None = None,
         max_tokens: int | None = None,
+        tools: list[str] | None = None,
     ) -> LlmResult: ...
 
 

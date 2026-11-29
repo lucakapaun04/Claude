@@ -10,7 +10,7 @@ from sqlalchemy import select
 from factory.agents.base import PermanentError, PreconditionNotMet, TaskContext, registry
 from factory.db.models import ActivityKind, ExperienceSlot, Severity
 from factory.roblox.opencloud import OpenCloudError
-from factory.roblox.service import RobloxNotConfigured, get_client
+from factory.roblox.service import RobloxNotConfigured, get_client, get_integration
 
 AGENT = "roblox_ops"
 
@@ -25,9 +25,12 @@ async def verify_integration(ctx: TaskContext) -> dict[str, Any]:
     async with ctx.sessionmaker() as session:
         await ctx.require(session, "roblox.verify")
         try:
-            client, integ = await get_client(session)
+            integ = await get_integration(session)
         except RobloxNotConfigured as exc:
             raise PreconditionNotMet(str(exc), retry_in_seconds=900) from exc
+        if integ.api_key_secret_id is None:
+            return await _verify_via_studio(ctx, session, integ)
+        client, integ = await get_client(session)
 
         result: dict[str, Any] = {"group_id": integ.group_id, "slots": []}
         async with client:
@@ -96,3 +99,33 @@ async def verify_integration(ctx: TaskContext) -> dict[str, Any]:
         )
         await session.commit()
         return result
+
+
+async def _verify_via_studio(ctx: TaskContext, session: Any, integ: Any) -> dict[str, Any]:
+    """No API key: confirm Roblox Studio's MCP server is reachable (the owner's own login)."""
+    from factory.core.settings_schema import RobloxSettings
+    from factory.core.settings_service import get_setting
+    from factory.roblox import gateway as gw
+    from factory.roblox.studio_mcp import StudioBridge, StudioUnavailable
+
+    settings = await get_setting(session, RobloxSettings)
+    try:
+        async with StudioBridge(gw.studio_command_override or settings.studio_mcp_command) as studio:
+            info = await studio.select_studio()
+            ident = await studio.game_identity()
+    except StudioUnavailable as exc:
+        integ.status, integ.last_error = "studio_unavailable", str(exc)[:500]
+        await session.commit()
+        raise PreconditionNotMet(f"Roblox Studio MCP not reachable: {exc}", 900) from exc
+    integ.status = "verified"
+    integ.last_error = None
+    integ.last_verified_at = datetime.now(UTC)
+    integ.verified_scopes = [{"transport": "studio_mcp", "studio": info.name}]
+    await ctx.log(
+        session,
+        ActivityKind.API_CALL,
+        "Roblox access verified through Studio MCP (no API key)",
+        detail={"open_place": ident},
+    )
+    await session.commit()
+    return {"transport": "studio_mcp", "open_place": ident}

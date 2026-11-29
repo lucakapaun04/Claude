@@ -29,7 +29,7 @@ async def test_tick_plans_without_inventing_work(sm):
     assert "orchestrator.daily_summary" in kinds
     assert "roblox.verify_integration" not in kinds
     assert "research.generate_concepts" not in kinds
-    assert any("Phase 2" in d.summary for d in decisions)
+    assert any("waiting for AI provider and style reference" in d.summary for d in decisions)
 
     # a second tick does not repeat the same decision
     async with sm() as s:

@@ -46,7 +46,18 @@ class GuardResult:
         }
 
 
-def resolve_reference_path(location: str) -> Path:
+LINKED = "linked"
+REFERENCE_SUFFIXES = {".rbxl", ".rbxlx", ".rbxm", ".rbxmx", ".json"}
+
+
+def resolve_reference_path(location: str, source_type: str | None = None) -> Path:
+    """Uploaded snapshots live inside reference_dir. A *linked* reference points at the owner's
+    own file (e.g. ~/Downloads/Loot to Enchant.rbxl) so edits there are picked up automatically."""
+    if source_type == LINKED:
+        path = Path(location).expanduser().resolve()
+        if path.suffix.lower() not in REFERENCE_SUFFIXES:
+            raise ValueError("Linked reference must be a Roblox place/model file or exporter JSON.")
+        return path
     base = get_settings().reference_dir.resolve()
     path = (base / location).resolve()
     if not path.is_relative_to(base):
@@ -77,7 +88,7 @@ async def check_style_reference(session: AsyncSession, *, now: datetime | None =
     ref = active[0]
     result = GuardResult(False, reference_id=str(ref.id), reference_name=ref.name)
     try:
-        path = resolve_reference_path(ref.location)
+        path = resolve_reference_path(ref.location, ref.source_type)
     except ValueError as exc:
         result.reasons.append(str(exc))
         return result
@@ -106,7 +117,7 @@ async def check_style_reference(session: AsyncSession, *, now: datetime | None =
 
 async def import_reference(session: AsyncSession, ref: ReferenceProject) -> list[str]:
     """(Re-)extract the profile from disk. Returns validation problems (empty == usable)."""
-    path = resolve_reference_path(ref.location)
+    path = resolve_reference_path(ref.location, ref.source_type)
     profile = extract_from_file(path)
     ref.style_profile = profile
     ref.checksum = file_sha256(path)
@@ -116,3 +127,29 @@ async def import_reference(session: AsyncSession, ref: ReferenceProject) -> list
     ref.last_error = "; ".join(problems) or None
     await session.flush()
     return problems
+
+
+async def refresh_active_reference(session: AsyncSession) -> str | None:
+    """Called by the orchestrator: keeps the active reference current without owner action.
+
+    Unchanged file -> mark verified (fresh). Changed file -> re-extract the profile right away.
+    Returns a short description of what happened (None if nothing to do)."""
+    ref = (
+        await session.execute(select(ReferenceProject).where(ReferenceProject.is_active.is_(True)).limit(1))
+    ).scalar_one_or_none()
+    if ref is None:
+        return None
+    try:
+        path = resolve_reference_path(ref.location, ref.source_type)
+    except ValueError:
+        return None
+    if not path.is_file():
+        return None
+    if ref.checksum and file_sha256(path) == ref.checksum:
+        if ref.source_type == LINKED:
+            ref.last_verified_at = datetime.now(UTC)  # the owner's file is accessible and unchanged
+        return None
+    problems = await import_reference(session, ref)
+    return f"re-imported '{ref.name}' after the file changed" + (
+        f" (problems: {'; '.join(problems)})" if problems else ""
+    )

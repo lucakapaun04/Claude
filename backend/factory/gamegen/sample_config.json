@@ -1,0 +1,55 @@
+{
+  "GameName": "Relic Forge",
+  "Currency": {"Name": "Gold"},
+  "StartingCoins": 25,
+  "BaseIncome": 2,
+  "SellMultiplier": 4,
+  "Rarities": [
+    {"Id": "Common", "Weight": 620, "Multiplier": 1, "Color": [200, 200, 200]},
+    {"Id": "Uncommon", "Weight": 250, "Multiplier": 1.6, "Color": [90, 210, 110]},
+    {"Id": "Rare", "Weight": 95, "Multiplier": 2.6, "Color": [80, 150, 255]},
+    {"Id": "Epic", "Weight": 30, "Multiplier": 4.5, "Color": [180, 90, 255]},
+    {"Id": "Legendary", "Weight": 5, "Multiplier": 9, "Color": [255, 180, 40]}
+  ],
+  "Items": [
+    {"Id": "copper_dagger", "Name": "Copper Dagger", "Rarity": "Common", "Power": 1},
+    {"Id": "oak_staff", "Name": "Oak Staff", "Rarity": "Common", "Power": 1.2},
+    {"Id": "iron_shield", "Name": "Iron Shield", "Rarity": "Uncommon", "Power": 2},
+    {"Id": "hunter_bow", "Name": "Hunter Bow", "Rarity": "Uncommon", "Power": 2.4},
+    {"Id": "frost_blade", "Name": "Frost Blade", "Rarity": "Rare", "Power": 4},
+    {"Id": "storm_orb", "Name": "Storm Orb", "Rarity": "Epic", "Power": 7},
+    {"Id": "sun_crown", "Name": "Sun Crown", "Rarity": "Legendary", "Power": 14},
+    {"Id": "steel_axe", "Name": "Steel Axe", "Rarity": "Common", "Power": 6},
+    {"Id": "ember_wand", "Name": "Ember Wand", "Rarity": "Uncommon", "Power": 11},
+    {"Id": "moon_saber", "Name": "Moon Saber", "Rarity": "Rare", "Power": 18},
+    {"Id": "void_tome", "Name": "Void Tome", "Rarity": "Epic", "Power": 30},
+    {"Id": "dragon_heart", "Name": "Dragon Heart", "Rarity": "Legendary", "Power": 60},
+    {"Id": "crystal_mace", "Name": "Crystal Mace", "Rarity": "Common", "Power": 40},
+    {"Id": "phoenix_bow", "Name": "Phoenix Bow", "Rarity": "Rare", "Power": 110},
+    {"Id": "titan_hammer", "Name": "Titan Hammer", "Rarity": "Epic", "Power": 190},
+    {"Id": "star_relic", "Name": "Star Relic", "Rarity": "Legendary", "Power": 380}
+  ],
+  "Chests": [
+    {"Id": "wooden", "Name": "Wooden Chest", "Cost": 25, "Zone": 1, "Pool": ["copper_dagger", "oak_staff", "iron_shield", "hunter_bow", "frost_blade", "storm_orb", "sun_crown"], "Color": [150, 100, 55]},
+    {"Id": "iron", "Name": "Iron Chest", "Cost": 900, "Zone": 2, "Pool": ["steel_axe", "ember_wand", "moon_saber", "void_tome", "dragon_heart"], "Color": [150, 150, 160]},
+    {"Id": "crystal", "Name": "Crystal Chest", "Cost": 18000, "Zone": 3, "Pool": ["crystal_mace", "phoenix_bow", "titan_hammer", "star_relic"], "Color": [120, 200, 255]}
+  ],
+  "Zones": [
+    {"Name": "Ember Meadow", "UnlockCost": 0, "Color": [96, 150, 72]},
+    {"Name": "Ironwood", "UnlockCost": 6000, "Color": [90, 110, 90]},
+    {"Name": "Crystal Peaks", "UnlockCost": 120000, "Color": [150, 170, 200]}
+  ],
+  "Upgrades": [
+    {"Id": "power", "Name": "Forge Power", "BaseCost": 150, "CostGrowth": 1.55, "MaxLevel": 30, "EffectPerLevel": 0.15},
+    {"Id": "luck", "Name": "Lucky Hammer", "BaseCost": 300, "CostGrowth": 1.7, "MaxLevel": 20, "EffectPerLevel": 0.06},
+    {"Id": "discount", "Name": "Merchant Deal", "BaseCost": 500, "CostGrowth": 1.8, "MaxLevel": 10, "EffectPerLevel": 0.04}
+  ],
+  "Enchant": {"BaseCost": 120, "CostGrowth": 1.75, "MaxLevel": 10, "PowerPerLevel": 0.3},
+  "Rebirth": {"BaseCost": 400000, "CostGrowth": 3, "MultiplierPerRebirth": 0.5},
+  "Inventory": {"MaxItems": 40, "EquipSlots": 5},
+  "Pity": {"Threshold": 40, "MinRarityIndex": 4},
+  "Events": [
+    {"Id": "weekend_gold", "Name": "Golden Weekend", "Kind": "coin_multiplier", "Value": 2, "Weekdays": [7, 1], "StartHourUtc": 0, "EndHourUtc": 24}
+  ],
+  "Tutorial": ["Walk to the Wooden Chest and open it!", "Sell weak items, enchant your best ones.", "Unlock Ironwood for stronger loot."]
+}

@@ -108,12 +108,16 @@ async def test_reference_upload_activate_and_check(client):
     listing = (await client.get("/api/references")).json()
     assert listing["guard"]["ok"] and listing["guard"]["reference_name"] == "Loot to Enchant"
     bad = await client.post(
-        "/api/references",
-        data={"name": "bin"},
-        files={"file": ("x.rbxl", b"binary", "application/octet-stream")},
-        headers=H,
+        "/api/references", data={"name": "exe"}, files={"file": ("x.exe", b"MZ", "application/octet-stream")}, headers=H
     )
     assert bad.status_code == 415
+    broken = await client.post(
+        "/api/references",
+        data={"name": "bin"},
+        files={"file": ("x.rbxl", b"<roblox!garbage", "application/x")},
+        headers=H,
+    )
+    assert broken.status_code == 422
     off = {"file": ("candidate.rbxlx", (FIX / "off_style_candidate.rbxlx").read_bytes(), "application/xml")}
     report = (await client.post("/api/references/check", files=off, headers=H)).json()
     assert report["passed"] is False and report["reference"] == "Loot to Enchant"
@@ -123,6 +127,41 @@ async def test_agents_and_overview(client):
     await _owner(client)
     agents = {a["name"]: a for a in (await client.get("/api/agents")).json()}
     assert agents["orchestrator"]["operational"] and agents["roblox_ops"]["operational"]
-    assert not agents["game_dev"]["operational"]  # Phase 2: not claimed as working
+    assert agents["game_dev"]["operational"] and agents["qa"]["operational"]
+    assert not agents["liveops"]["operational"]  # events are config-driven; no autonomous liveops agent yet
     ov = (await client.get("/api/overview")).json()
     assert ov["players"] is None and ov["revenue"] is None  # no fabricated analytics
+
+
+async def test_link_binary_reference_and_auto_reimport(client, tmp_path):
+    import shutil
+
+    from factory.queue import engine
+    from factory.worker import Worker
+
+    await _owner(client)
+    binary = FIX / "rbx-test-files" / "all-instances-415" / "binary.rbxl"
+    target = tmp_path / "Loot to Enchant.rbxl"
+    shutil.copy(binary, target)
+    r = await client.post("/api/references/link", json={"name": "Loot to Enchant", "path": str(target)}, headers=H)
+    assert r.status_code == 200, r.text
+    assert r.json()["source_type"] == "linked" and r.json()["is_active"]
+    assert (await client.get("/api/references")).json()["guard"]["ok"]
+    old_checksum = r.json()["checksum"]
+
+    # the owner edits the reference in Studio and saves over the same file
+    shutil.copy(FIX / "sample_reference.rbxlx", target)
+    assert not (await client.get("/api/references")).json()["guard"]["ok"]
+    from factory.db.session import get_sessionmaker
+
+    async with get_sessionmaker()() as s:
+        await engine.enqueue(s, kind="orchestrator.tick", agent="orchestrator", title="tick")
+        await s.commit()
+    await Worker(concurrency=1).drain()
+    listing = (await client.get("/api/references")).json()
+    assert listing["guard"]["ok"]
+    assert listing["references"][0]["checksum"] != old_checksum
+    missing = await client.post(
+        "/api/references/link", json={"name": "x", "path": str(tmp_path / "nope.rbxl")}, headers=H
+    )
+    assert missing.status_code == 404

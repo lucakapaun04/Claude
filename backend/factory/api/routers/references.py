@@ -5,6 +5,7 @@ import uuid
 from pathlib import Path
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from pydantic import BaseModel, Field
 from sqlalchemy import select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -17,13 +18,13 @@ from factory.core.settings_service import get_setting
 from factory.db.models import ReferenceProject, User
 from factory.queue import engine
 from factory.style.conformance import check_conformance
-from factory.style.extract import StyleSourceError, extract_from_rbxlx, extract_from_style_json
-from factory.style.guard import check_style_reference, import_reference
+from factory.style.extract import StyleSourceError, extract_from_bytes
+from factory.style.guard import LINKED, check_style_reference, import_reference, resolve_reference_path
 
 router = APIRouter(prefix="/api/references", tags=["style-reference"])
 
 MAX_UPLOAD = 200 * 1024 * 1024
-ALLOWED = {".rbxlx": "rbxlx", ".rbxmx": "rbxlx", ".json": "style_json"}
+ALLOWED = {".rbxl": "rbxl", ".rbxm": "rbxl", ".rbxlx": "rbxlx", ".rbxmx": "rbxlx", ".json": "style_json"}
 
 
 def _safe_name(name: str) -> str:
@@ -59,7 +60,7 @@ async def upload_ref(
     suffix = Path(file.filename or "").suffix.lower()
     if suffix not in ALLOWED:
         raise HTTPException(
-            415, "Upload the reference as .rbxlx (Studio: File → Save to File As) or the JSON from export_style.luau."
+            415, "Upload the reference as .rbxl/.rbxlx (as saved by Studio) or the JSON from export_style.luau."
         )
     data = await file.read(MAX_UPLOAD + 1)
     if len(data) > MAX_UPLOAD:
@@ -147,13 +148,8 @@ async def check_candidate(
     ref = await session.get(ReferenceProject, uuid.UUID(guard.reference_id))
     assert ref is not None and ref.style_profile is not None
     data = await file.read(MAX_UPLOAD)
-    suffix = Path(file.filename or "").suffix.lower()
     try:
-        candidate = (
-            extract_from_style_json(data, source_name=file.filename or "candidate")
-            if suffix == ".json"
-            else extract_from_rbxlx(data, source_name=file.filename or "candidate")
-        )
+        candidate = extract_from_bytes(data, source_name=file.filename or "candidate")
     except StyleSourceError as exc:
         raise HTTPException(422, str(exc)) from exc
     style = await get_setting(session, StyleSettings)
@@ -164,3 +160,41 @@ async def check_candidate(
         min_score=style.min_conformance_score,
     )
     return {"reference": ref.name, **report.to_dict()}
+
+
+class LinkBody(BaseModel):
+    name: str = Field(min_length=1, max_length=200)
+    path: str = Field(min_length=1, max_length=1000)
+    activate: bool = True
+
+
+@router.post("/link")
+async def link_ref(
+    body: LinkBody, request: Request, user: User = Depends(owner_user), session: AsyncSession = Depends(db_session)
+) -> dict:
+    """Link the owner's own file (e.g. ~/Downloads/Loot to Enchant.rbxl) instead of uploading a copy."""
+    try:
+        path = resolve_reference_path(body.path, LINKED)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    if not path.is_file():
+        raise HTTPException(404, f"File not found on the factory host: {path}")
+    ref = ReferenceProject(name=body.name, source_type=LINKED, location=str(path), is_active=False)
+    session.add(ref)
+    await session.flush()
+    try:
+        problems = await import_reference(session, ref)
+    except StyleSourceError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    if body.activate and not problems:
+        await session.execute(update(ReferenceProject).where(ReferenceProject.id != ref.id).values(is_active=False))
+        ref.is_active = True
+    await audit(
+        session,
+        actor=user.email,
+        action="reference.linked",
+        target=str(ref.id),
+        after={"name": body.name, "path": str(path), "problems": problems},
+        ip=client_ip(request),
+    )
+    return {**reference_out(ref), "problems": problems}
