@@ -1,0 +1,337 @@
+{
+ "duration": 85,
+ "vo": [
+  {
+   "id": "rule",
+   "who": "N",
+   "cards": [
+    [
+     "In this town, nobody is allowed to fall asleep before midnight.",
+     "IN THIS TOWN, NOBODY IS ALLOWED TO FALL [r]ASLEEP[/r] BEFORE [r]MIDNIGHT[/r]."
+    ]
+   ],
+   "pause": 0.1
+  },
+  {
+   "id": "notillegal",
+   "who": "N",
+   "cards": [
+    [
+     "Not because it's illegal.",
+     "NOT BECAUSE IT'S ILLEGAL."
+    ],
+    [
+     "But because of what happens if you do.",
+     "BUT BECAUSE OF WHAT HAPPENS IF YOU DO."
+    ]
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "knock1159",
+   "who": "N",
+   "cards": [
+    [
+     "Every night, at exactly eleven fifty-nine,",
+     "EVERY NIGHT, AT EXACTLY [r]11:59[/r],"
+    ],
+    [
+     "someone knocks on the front door of every single house.",
+     "SOMEONE KNOCKS ON THE FRONT DOOR OF EVERY SINGLE HOUSE."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "three",
+   "who": "N",
+   "cards": [
+    [
+     "Three knocks.",
+     "[r]THREE KNOCKS[/r]."
+    ],
+    [
+     "Nothing more.",
+     "NOTHING MORE."
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "awake",
+   "who": "N",
+   "cards": [
+    [
+     "As long as everyone inside is awake,",
+     "AS LONG AS EVERYONE INSIDE IS [y]AWAKE[/y],"
+    ],
+    [
+     "the knocking stops.",
+     "THE KNOCKING STOPS."
+    ]
+   ]
+  },
+  {
+   "id": "asleep",
+   "who": "N",
+   "cards": [
+    [
+     "But if someone is asleep,",
+     "BUT IF SOMEONE IS [r]ASLEEP[/r],"
+    ],
+    [
+     "the person outside starts calling their name.",
+     "THE PERSON OUTSIDE STARTS CALLING THEIR [r]NAME[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "tuesday",
+   "who": "N",
+   "cards": [
+    [
+     "Last Tuesday, a seventeen-year-old boy decided to test it.",
+     "LAST TUESDAY, A 17-YEAR-OLD BOY DECIDED TO [y]TEST IT[/y]."
+    ]
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "pretend",
+   "who": "N",
+   "cards": [
+    [
+     "He pretended to fall asleep",
+     "HE PRETENDED TO FALL [r]ASLEEP[/r]"
+    ],
+    [
+     "while his parents watched television downstairs.",
+     "WHILE HIS PARENTS WATCHED TELEVISION DOWNSTAIRS."
+    ]
+   ]
+  },
+  {
+   "id": "heard",
+   "who": "N",
+   "cards": [
+    [
+     "At eleven fifty-nine, they heard three knocks.",
+     "AT [r]11:59[/r], THEY HEARD [r]THREE KNOCKS[/r]."
+    ]
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "voice",
+   "who": "N",
+   "cards": [
+    [
+     "Then, a voice.",
+     "THEN, [r]A VOICE[/r]."
+    ],
+    [
+     "It sounded exactly like their son.",
+     "IT SOUNDED [r]EXACTLY LIKE THEIR SON[/r]."
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "opened",
+   "who": "N",
+   "cards": [
+    [
+     "His mother opened the door,",
+     "HIS MOTHER OPENED THE DOOR,"
+    ],
+    [
+     "thinking he had somehow gone outside.",
+     "THINKING HE HAD SOMEHOW [r]GONE[/r] OUTSIDE."
+    ]
+   ]
+  },
+  {
+   "id": "nobody",
+   "who": "N",
+   "cards": [
+    [
+     "Nobody was there.",
+     "NOBODY WAS THERE."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "turned",
+   "who": "N",
+   "cards": [
+    [
+     "But when she turned around,",
+     "BUT WHEN SHE TURNED AROUND,"
+    ],
+    [
+     "her son was standing behind her.",
+     "HER SON WAS STANDING [r]BEHIND HER[/r]."
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "smiling",
+   "who": "N",
+   "cards": [
+    [
+     "Smiling.",
+     "[r]SMILING[/r]."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "asked",
+   "who": "N",
+   "cards": [
+    [
+     "She asked him what he was doing downstairs.",
+     "SHE ASKED HIM WHAT HE WAS DOING DOWNSTAIRS."
+    ],
+    [
+     "He didn't answer.",
+     "HE [r]DIDN'T ANSWER[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "scream",
+   "who": "N",
+   "cards": [
+    [
+     "Then she heard screaming from his bedroom.",
+     "THEN SHE HEARD [r]SCREAMING[/r] FROM HIS BEDROOM."
+    ]
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "realson",
+   "who": "N",
+   "cards": [
+    [
+     "It was her son.",
+     "IT WAS HER SON."
+    ],
+    [
+     "Her real son.",
+     "HER [r]REAL SON[/r]."
+    ]
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "thing",
+   "who": "N",
+   "cards": [
+    [
+     "The thing standing in front of her",
+     "THE THING STANDING IN FRONT OF HER"
+    ],
+    [
+     "slowly stopped smiling.",
+     "SLOWLY STOPPED [r]SMILING[/r]."
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "gone",
+   "who": "N",
+   "cards": [
+    [
+     "The next morning, the entire family was gone.",
+     "THE NEXT MORNING, THE ENTIRE FAMILY WAS [r]GONE[/r]."
+    ]
+   ],
+   "pause": 1.2
+  },
+  {
+   "id": "weeks",
+   "who": "N",
+   "cards": [
+    [
+     "Their house remained untouched for weeks.",
+     "THEIR HOUSE REMAINED UNTOUCHED FOR WEEKS."
+    ]
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "strange",
+   "who": "N",
+   "cards": [
+    [
+     "Until someone noticed something strange.",
+     "UNTIL SOMEONE NOTICED SOMETHING [y]STRANGE[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "four",
+   "who": "N",
+   "cards": [
+    [
+     "Every night, at eleven fifty-nine,",
+     "EVERY NIGHT, AT [r]11:59[/r],"
+    ],
+    [
+     "four people stood behind its windows.",
+     "[r]FOUR PEOPLE[/r] STOOD BEHIND ITS WINDOWS."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "yesterday",
+   "who": "N",
+   "cards": [
+    [
+     "And yesterday...",
+     "AND YESTERDAY\u2026"
+    ]
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "fifth",
+   "who": "N",
+   "cards": [
+    [
+     "A fifth appeared.",
+     "A [r]FIFTH[/r] APPEARED."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "whois",
+   "who": "N",
+   "cards": [
+    [
+     "Nobody knows who it is.",
+     "NOBODY KNOWS WHO IT IS."
+    ]
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "tonight",
+   "who": "N",
+   "cards": [
+    [
+     "But tonight, another family is planning to go to sleep early.",
+     "BUT TONIGHT, ANOTHER FAMILY IS PLANNING TO GO TO [r]SLEEP EARLY[/r]."
+    ]
+   ],
+   "pause": 0.8
+  }
+ ]
+}
