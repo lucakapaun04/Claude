@@ -4,7 +4,7 @@ import json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve, resample_poly
 
 SR = 48000
-DUR = 85.0
+DUR = 88.0
 N = int(SR * DUR)
 rng = np.random.default_rng(7)
 tl = json.load(open('src/timeline_out.json'))

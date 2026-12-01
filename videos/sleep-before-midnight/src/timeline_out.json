@@ -1,306 +1,306 @@
 {
- "duration": 85,
+ "duration": 88,
  "lines": {
   "rule": 0.1,
-  "notillegal": 3.736,
-  "knock1159": 7.756,
-  "three": 13.85,
-  "awake": 15.586,
-  "asleep": 19.228,
-  "tuesday": 23.808,
-  "pretend": 27.63,
-  "heard": 32.06,
-  "voice": 35.075,
-  "opened": 38.184,
-  "nobody": 42.108,
-  "turned": 43.583,
-  "smiling": 47.109,
-  "asked": 48.091,
-  "scream": 51.743,
-  "realson": 54.082,
-  "thing": 56.301,
-  "gone": 60.207,
-  "weeks": 63.062,
-  "strange": 65.381,
-  "four": 68.066,
-  "yesterday": 72.93,
-  "fifth": 74.439,
-  "whois": 76.09,
-  "tonight": 78.433
+  "notillegal": 3.886,
+  "knock1159": 8.068,
+  "three": 14.343,
+  "awake": 16.124,
+  "asleep": 19.83,
+  "tuesday": 24.604,
+  "pretend": 28.706,
+  "heard": 33.23,
+  "voice": 36.201,
+  "opened": 39.402,
+  "nobody": 43.501,
+  "turned": 45.092,
+  "smiling": 48.749,
+  "asked": 49.74,
+  "scream": 53.428,
+  "realson": 55.857,
+  "thing": 58.21,
+  "gone": 62.208,
+  "weeks": 65.116,
+  "strange": 67.55,
+  "four": 70.249,
+  "yesterday": 75.295,
+  "fifth": 76.92,
+  "whois": 78.598,
+  "tonight": 80.95
  },
- "end": 81.534,
+ "end": 84.122,
  "cards": [
   {
    "id": "rule",
    "who": "N",
    "start": 0.1,
-   "end": 3.486,
+   "end": 3.636,
    "text": "IN THIS TOWN, NOBODY IS ALLOWED TO FALL [r]ASLEEP[/r] BEFORE [r]MIDNIGHT[/r]."
   },
   {
    "id": "notillegal",
    "who": "N",
-   "start": 3.736,
-   "end": 5.182,
+   "start": 3.886,
+   "end": 5.351,
    "text": "NOT BECAUSE IT'S ILLEGAL."
   },
   {
    "id": "notillegal",
    "who": "N",
-   "start": 5.232,
-   "end": 7.156,
+   "start": 5.401,
+   "end": 7.468,
    "text": "BUT BECAUSE OF WHAT HAPPENS IF YOU DO."
   },
   {
    "id": "knock1159",
    "who": "N",
-   "start": 7.756,
-   "end": 10.436,
+   "start": 8.068,
+   "end": 10.877,
    "text": "EVERY NIGHT, AT EXACTLY [r]11:59[/r],"
   },
   {
    "id": "knock1159",
    "who": "N",
-   "start": 10.486,
-   "end": 13.5,
+   "start": 10.928,
+   "end": 13.993,
    "text": "SOMEONE KNOCKS ON THE FRONT DOOR OF EVERY SINGLE HOUSE."
   },
   {
    "id": "three",
    "who": "N",
-   "start": 13.85,
-   "end": 14.7,
+   "start": 14.343,
+   "end": 15.258,
    "text": "[r]THREE KNOCKS[/r]."
   },
   {
    "id": "three",
    "who": "N",
-   "start": 14.75,
-   "end": 15.336,
+   "start": 15.308,
+   "end": 15.874,
    "text": "NOTHING MORE."
   },
   {
    "id": "awake",
    "who": "N",
-   "start": 15.586,
-   "end": 17.646,
+   "start": 16.124,
+   "end": 18.239,
    "text": "AS LONG AS EVERYONE INSIDE IS [y]AWAKE[/y],"
   },
   {
    "id": "awake",
    "who": "N",
-   "start": 17.696,
-   "end": 18.978,
+   "start": 18.289,
+   "end": 19.58,
    "text": "THE KNOCKING STOPS."
   },
   {
    "id": "asleep",
    "who": "N",
-   "start": 19.228,
-   "end": 20.448,
+   "start": 19.83,
+   "end": 21.095,
    "text": "BUT IF SOMEONE IS [r]ASLEEP[/r],"
   },
   {
    "id": "asleep",
    "who": "N",
-   "start": 20.498,
-   "end": 23.008,
+   "start": 21.145,
+   "end": 23.803,
    "text": "THE PERSON OUTSIDE STARTS CALLING THEIR [r]NAME[/r]."
   },
   {
    "id": "tuesday",
    "who": "N",
-   "start": 23.808,
-   "end": 27.38,
+   "start": 24.604,
+   "end": 28.456,
    "text": "LAST TUESDAY, A 17-YEAR-OLD BOY DECIDED TO [y]TEST IT[/y]."
   },
   {
    "id": "pretend",
    "who": "N",
-   "start": 27.63,
-   "end": 29.03,
+   "start": 28.706,
+   "end": 30.106,
    "text": "HE PRETENDED TO FALL [r]ASLEEP[/r]"
   },
   {
    "id": "pretend",
    "who": "N",
-   "start": 29.08,
-   "end": 31.61,
+   "start": 30.156,
+   "end": 32.78,
    "text": "WHILE HIS PARENTS WATCHED TELEVISION DOWNSTAIRS."
   },
   {
    "id": "heard",
    "who": "N",
-   "start": 32.06,
-   "end": 34.575,
+   "start": 33.23,
+   "end": 35.701,
    "text": "AT [r]11:59[/r], THEY HEARD [r]THREE KNOCKS[/r]."
   },
   {
    "id": "voice",
    "who": "N",
-   "start": 35.075,
-   "end": 36.085,
+   "start": 36.201,
+   "end": 37.216,
    "text": "THEN, [r]A VOICE[/r]."
   },
   {
    "id": "voice",
    "who": "N",
-   "start": 36.135,
-   "end": 37.934,
+   "start": 37.266,
+   "end": 39.152,
    "text": "IT SOUNDED [r]EXACTLY LIKE THEIR SON[/r]."
   },
   {
    "id": "opened",
    "who": "N",
-   "start": 38.184,
-   "end": 39.504,
+   "start": 39.402,
+   "end": 40.812,
    "text": "HIS MOTHER OPENED THE DOOR,"
   },
   {
    "id": "opened",
    "who": "N",
-   "start": 39.554,
-   "end": 41.508,
+   "start": 40.862,
+   "end": 42.901,
    "text": "THINKING HE HAD SOMEHOW [r]GONE[/r] OUTSIDE."
   },
   {
    "id": "nobody",
    "who": "N",
-   "start": 42.108,
-   "end": 43.183,
+   "start": 43.501,
+   "end": 44.692,
    "text": "NOBODY WAS THERE."
   },
   {
    "id": "turned",
    "who": "N",
-   "start": 43.583,
-   "end": 44.798,
+   "start": 45.092,
+   "end": 46.367,
    "text": "BUT WHEN SHE TURNED AROUND,"
   },
   {
    "id": "turned",
    "who": "N",
-   "start": 44.848,
-   "end": 46.509,
+   "start": 46.417,
+   "end": 48.149,
    "text": "HER SON WAS STANDING [r]BEHIND HER[/r]."
   },
   {
    "id": "smiling",
    "who": "N",
-   "start": 47.109,
-   "end": 47.841,
+   "start": 48.749,
+   "end": 49.49,
    "text": "[r]SMILING[/r]."
   },
   {
    "id": "asked",
    "who": "N",
-   "start": 48.091,
-   "end": 50.301,
+   "start": 49.74,
+   "end": 51.91,
    "text": "SHE ASKED HIM WHAT HE WAS DOING DOWNSTAIRS."
   },
   {
    "id": "asked",
    "who": "N",
-   "start": 50.351,
-   "end": 51.293,
+   "start": 51.96,
+   "end": 52.978,
    "text": "HE [r]DIDN'T ANSWER[/r]."
   },
   {
    "id": "scream",
    "who": "N",
-   "start": 51.743,
-   "end": 53.732,
+   "start": 53.428,
+   "end": 55.507,
    "text": "THEN SHE HEARD [r]SCREAMING[/r] FROM HIS BEDROOM."
   },
   {
    "id": "realson",
    "who": "N",
-   "start": 54.082,
-   "end": 54.862,
+   "start": 55.857,
+   "end": 56.717,
    "text": "IT WAS HER SON."
   },
   {
    "id": "realson",
    "who": "N",
-   "start": 54.912,
-   "end": 55.801,
+   "start": 56.767,
+   "end": 57.71,
    "text": "HER [r]REAL SON[/r]."
   },
   {
    "id": "thing",
    "who": "N",
-   "start": 56.301,
-   "end": 58.276,
+   "start": 58.21,
+   "end": 60.25,
    "text": "THE THING STANDING IN FRONT OF HER"
   },
   {
    "id": "thing",
    "who": "N",
-   "start": 58.326,
-   "end": 59.007,
+   "start": 60.3,
+   "end": 61.008,
    "text": "SLOWLY STOPPED [r]SMILING[/r]."
   },
   {
    "id": "gone",
    "who": "N",
-   "start": 60.207,
-   "end": 62.662,
+   "start": 62.208,
+   "end": 64.716,
    "text": "THE NEXT MORNING, THE ENTIRE FAMILY WAS [r]GONE[/r]."
   },
   {
    "id": "weeks",
    "who": "N",
-   "start": 63.062,
-   "end": 65.131,
+   "start": 65.116,
+   "end": 67.3,
    "text": "THEIR HOUSE REMAINED UNTOUCHED FOR WEEKS."
   },
   {
    "id": "strange",
    "who": "N",
-   "start": 65.381,
-   "end": 67.466,
+   "start": 67.55,
+   "end": 69.649,
    "text": "UNTIL SOMEONE NOTICED SOMETHING [y]STRANGE[/y]."
   },
   {
    "id": "four",
    "who": "N",
-   "start": 68.066,
-   "end": 70.211,
+   "start": 70.249,
+   "end": 72.544,
    "text": "EVERY NIGHT, AT [r]11:59[/r],"
   },
   {
    "id": "four",
    "who": "N",
-   "start": 70.261,
-   "end": 72.43,
+   "start": 72.594,
+   "end": 74.795,
    "text": "[r]FOUR PEOPLE[/r] STOOD BEHIND ITS WINDOWS."
   },
   {
    "id": "yesterday",
    "who": "N",
-   "start": 72.93,
-   "end": 73.839,
+   "start": 75.295,
+   "end": 76.32,
    "text": "AND YESTERDAY\u2026"
   },
   {
    "id": "fifth",
    "who": "N",
-   "start": 74.439,
-   "end": 75.49,
+   "start": 76.92,
+   "end": 77.998,
    "text": "A [r]FIFTH[/r] APPEARED."
   },
   {
    "id": "whois",
    "who": "N",
-   "start": 76.09,
-   "end": 77.633,
+   "start": 78.598,
+   "end": 80.15,
    "text": "NOBODY KNOWS WHO IT IS."
   },
   {
    "id": "tonight",
    "who": "N",
-   "start": 78.433,
-   "end": 81.534,
+   "start": 80.95,
+   "end": 84.122,
    "text": "BUT TONIGHT, ANOTHER FAMILY IS PLANNING TO GO TO [r]SLEEP EARLY[/r]."
   }
  ]
