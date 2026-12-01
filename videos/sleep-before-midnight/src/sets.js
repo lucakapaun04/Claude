@@ -18,7 +18,11 @@ export function makeKnocker() {
 }
 // silhouette (for windows)
 const silTex = canvasTex(128, 256, (g) => { g.fillStyle = '#000'; g.beginPath(); g.roundRect(34, 20, 60, 56, 12); g.fill(); g.beginPath(); g.roundRect(18, 82, 92, 100, 16); g.fill(); g.fillRect(28, 180, 32, 76); g.fillRect(68, 180, 32, 76); });
-export function silhouette(h = 2.4) { const m = new THREE.Mesh(new THREE.PlaneGeometry(h * .5, h), new THREE.MeshBasicMaterial({ map: silTex, transparent: true, color: '#000', depthWrite: true, alphaTest: .5 })); return m; }
+// the neighbour's silhouette: same body, but wearing his cap (brim pointing to the side)
+const silCapTex = canvasTex(128, 256, (g) => { g.fillStyle = '#000'; g.beginPath(); g.roundRect(34, 24, 60, 52, 12); g.fill(); g.beginPath(); g.roundRect(30, 10, 68, 26, 12); g.fill(); g.fillRect(84, 26, 36, 9); g.beginPath(); g.roundRect(18, 82, 92, 100, 16); g.fill(); g.fillRect(28, 180, 32, 76); g.fillRect(68, 180, 32, 76); });
+export const silCapEyesTex = canvasTex(128, 256, (g) => { g.drawImage(silCapTex.image, 0, 0); g.shadowColor = '#ffffff'; g.shadowBlur = 10; g.fillStyle = '#ffffff'; g.beginPath(); g.arc(53, 50, 6, 0, 7); g.arc(75, 50, 6, 0, 7); g.fill(); });
+export { silCapTex };
+export function silhouette(h = 2.4, cap = false) { const m = new THREE.Mesh(new THREE.PlaneGeometry(h * .5, h), new THREE.MeshBasicMaterial({ map: cap ? silCapTex : silTex, transparent: true, color: '#ffffff', toneMapped: false, depthWrite: true, alphaTest: .5 })); return m; }
 
 // ---------------------------------------------------------------- night street
 function house(w, h, d, wall, roof, seed, lit = .7) {
@@ -68,7 +72,7 @@ export function buildStreet() {
   const winPos = [[-3.2, 2.2], [3.2, 2.2], [-3.4, 5.4], [0, 5.4], [3.4, 5.4]];
   winPos.forEach(([x, y], i) => {
     const back = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.8), new THREE.MeshBasicMaterial({ color: '#ffd08a', toneMapped: false })); back.position.set(x, y, 4.02); fh.add(back); R.famWin.push(back);
-    const sil = silhouette(1.9); sil.position.set(x, y - .1, 4.03); fh.add(sil); sil.visible = false; R.famSil.push(sil);
+    const sil = silhouette(1.9, i === 4); sil.position.set(x, y - .1, 4.03); fh.add(sil); sil.visible = false; R.famSil.push(sil);
     fh.add(mesh(box(1.7, .12, .2), mat('#c8c8c8'), x, y + .96, 4.05, false, false), mesh(box(1.7, .12, .2), mat('#c8c8c8'), x, y - .96, 4.05, false, false), mesh(box(.12, 1.9, .2), mat('#c8c8c8'), x - .8, y, 4.05, false, false), mesh(box(.12, 1.9, .2), mat('#c8c8c8'), x + .8, y, 4.05, false, false));
   });
   // porch, door with frosted glass panel

@@ -5,7 +5,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { clamp, lerp, ss, easeOut, easeIn, easeInOut, v3, rng, noise1 } from './lib.js';
 import { makeChar, townsperson, SON } from './chars.js';
-import { buildStreet, buildInterior, buildBedroom, makeKnocker, glow } from './sets.js';
+import { buildStreet, buildInterior, buildBedroom, makeKnocker, glow, silCapTex, silCapEyesTex } from './sets.js';
 import { drawOverlay, initOverlay } from './overlay.js';
 
 const P = new URLSearchParams(location.search);
@@ -34,10 +34,11 @@ const ids = Object.keys(L); const nextOf = id => { const i = ids.indexOf(id); re
 const knockers = [];
 street.houses.forEach((h, i) => { const k = makeKnocker(); const side = Math.sign(h.position.x); k.root.position.set(side * 6.15, 0, h.position.z); k.root.rotation.y = side > 0 ? Math.PI / 2 : -Math.PI / 2; street.scene.add(k.root); knockers.push(k); });
 const famKnocker = makeKnocker(); famKnocker.root.position.set(-5.9, 0, 0); famKnocker.root.rotation.y = -Math.PI / 2; street.scene.add(famKnocker.root);
-const walker = townsperson(31, { noMoney: true }); street.scene.add(walker.root);
+const walkerKey = new THREE.PointLight('#ffd9a8', 0, 10, 1.4); street.scene.add(walkerKey);
+const walker = townsperson(31, { noMoney: true, hat: 'cap', hatColor: '#e0262b', shirt: '#e9b44c', sleeve: '#e9b44c', hairStyle: 'short' }); street.scene.add(walker.root);
 // porch props for the "weeks" time-lapse
 const papers = []; for (let i = 0; i < 9; i++) { const r = rng(i + 3); const p = new THREE.Mesh(new THREE.BoxGeometry(.45, .12, .3), new THREE.MeshStandardMaterial({ color: '#d8d4c8' })); p.position.set(-6.1 + r() * .6, .36 + i * .02, -1 + r() * 2); p.rotation.y = r() * 3; street.scene.add(p); papers.push(p); }
-const eyes = [glow('#ffffff', .18, 0), glow('#ffffff', .18, 0)]; eyes.forEach(e => street.family.add(e));
+const eyes = [glow('#ffffff', .13, 0), glow('#ffffff', .13, 0)]; eyes.forEach(e => street.family.add(e));
 
 // ------------------------------------------------------------------ helpers
 function look(pos, target, fov = 40, roll = 0) { cam.position.copy(pos); cam.up.set(0, 1, 0); cam.lookAt(target); cam.fov = fov; if (roll) cam.rotateZ(roll); cam.updateProjectionMatrix(); }
@@ -52,8 +53,8 @@ function setScene(R) { rp.scene = R.scene; }
 const fx = {};
 function resetAll() {
   Object.assign(fx, { flash: 0, glitch: 0, desat: 0, black: 0, vignette: .62, redTint: 0, endcard: 0, texts: [], message: 0, msgLines: 1, white: 0 });
-  knockers.forEach(k => { k.root.visible = false; k.pose({}); }); famKnocker.root.visible = false; famKnocker.pose({}); walker.root.visible = false;
-  street.famSil.forEach(s => s.visible = false); street.famWin.forEach(w => w.material.color.set('#ffd08a')); street.famDoorPivot.rotation.y = 0; street.doorGlass.material.color.set('#ffcf8a'); street.porchLight.intensity = 6;
+  knockers.forEach(k => { k.root.visible = false; k.pose({}); }); walkerKey.intensity = 0; famKnocker.root.visible = false; famKnocker.pose({}); walker.root.visible = false;
+  street.famSil.forEach(s => s.visible = false); street.famSil[4].material.map = silCapTex; street.famWin.forEach(w => w.material.color.set('#ffd08a')); street.famDoorPivot.rotation.y = 0; street.doorGlass.material.color.set('#ffcf8a'); street.porchLight.intensity = 6; street.porchLight.position.set(0, 2.9, 5.4);
   street.hemi.color.set('#3a5a9a'); street.hemi.intensity = .55; street.moon.intensity = .9; street.scene.fog.color.set('#0a1226'); street.scene.fog.density = .03;
   street.houses.forEach(h => h.userData.windows.forEach(w => { if (w.userData.on === undefined) w.userData.on = w.material.emissiveIntensity > 0; w.material.emissiveIntensity = w.userData.on ? 1.6 : 0; w.material.color.set(w.userData.on ? '#ffcf7a' : '#10141c'); }));
   papers.forEach(p => p.visible = false); eyes.forEach(e => e.material.opacity = 0); street.fog.forEach(f => f.visible = true);
@@ -196,8 +197,10 @@ SL('weeks', (t, u, lt) => {
 });
 SL('strange', (t, u, lt) => {
   setScene(street); street.famWin.forEach(w => w.material.color.set('#151a26')); street.porchLight.intensity = 0; papers.forEach(p => p.visible = true);
-  walker.root.visible = true; const stop = clamp(lt / 1.2); place(walker, -4.6, lerp(9, 4.5, easeOut(stop)), Math.PI); walker.pose(stop < 1 ? { walk: t * 7 } : { pitch: -.25 }); walker.root.rotation.y = Math.PI + (stop >= 1 ? -1.1 : 0); walker.setExpr(stop >= 1 ? 'shocked' : 'neutral');
-  look(v3(-1.2, 1.9, 12), v3(-5, 2.4, 4), 42);
+  walker.root.visible = true; const stop = clamp(lt / 1.1); place(walker, -4.4, lerp(-1.5, 2.4, easeOut(stop)), 0);
+  walker.pose(stop < 1 ? { walk: t * 7 } : { pitch: -.3, yaw: -.9 }); walker.setExpr(stop >= 1 ? 'shocked' : 'neutral', { look: stop >= 1 ? -1 : 0 });
+  walkerKey.intensity = 9; walkerKey.position.set(-3.0, 3.2, walker.root.position.z + 2.6);
+  look(V(v3(-2.2, 2.4, 9.0), v3(-2.6, 2.6, 7.4), easeInOut(u)), v3(-4.6, 2.5, 2.0), 38);
 });
 function famWindowsNight(t, n) {
   street.porchLight.intensity = 0; papers.forEach(p => p.visible = true);
@@ -218,8 +221,8 @@ SL('fifth', (t, u, lt) => {
 });
 SL('whois', (t, u, lt) => {
   setScene(street); famWindowsNight(t, 4); street.famWin[4].material.color.set('#b8c8e8'); street.famSil[4].visible = true;
-  const eo = ss(.8, 1.2, lt); eyes[0].position.set(3.3, 5.88, 4.06); eyes[1].position.set(3.5, 5.88, 4.06); eyes.forEach(e => e.material.opacity = eo);
-  look(V(v3(-3.2, 5.0, -2.4), v3(-4.4, 5.25, -3.0), easeInOut(u)), v3(-6.98, 5.3, -3.4), 30);
+  const eo = ss(.8, 1.2, lt); street.famSil[4].material.map = eo > .3 ? silCapEyesTex : silCapTex; eyes[0].position.set(3.4, 5.86, 4.08); eyes[0].scale.setScalar(.5); eyes[0].material.opacity = 0;
+  look(V(v3(-3.2, 5.1, -2.4), v3(-4.0, 5.45, -3.1), easeInOut(u)), v3(-6.98, 5.5, -3.4), 30);
 });
 SL('tonight', (t, u, lt) => {
   setScene(street); const h = street.houses[9]; const ws = h.userData.windows;
