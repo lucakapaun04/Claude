@@ -1,0 +1,22 @@
+{
+  "duration": 59,
+  "vo": [
+    {"who": "N", "start": 0.10, "cards": [["In this town,", "IN THIS TOWN…"], ["everyone gets free money every morning.", "EVERYONE GETS [y]FREE MONEY[/y] EVERY MORNING."]]},
+    {"who": "N", "start": 3.35, "cards": [["But I only ever got one dollar.", "BUT I ONLY GOT… [s]$1[/s]"]]},
+    {"who": "N", "start": 5.45, "cards": [["My neighbor got ten thousand.", "MY NEIGHBOR GOT [y]$10,000[/y]"]]},
+    {"who": "N", "start": 8.00, "cards": [["Kids laughed at me.", "KIDS [r]LAUGHED[/r] AT ME."], ["They called me, One Dollar Boy.", "THEY CALLED ME… “[s]ONE DOLLAR BOY[/s]”"]]},
+    {"who": "N", "start": 11.70, "cards": [["Every single morning.", "EVERY SINGLE MORNING…"], ["One dollar.", "[s]$1.[/s]"]]},
+    {"who": "N", "start": 15.00, "cards": [["So I saved it.", "SO I [g]SAVED[/g] IT."], ["Every dollar.", "EVERY DOLLAR."]]},
+    {"who": "N", "start": 18.00, "cards": [["Everyone else spent everything.", "EVERYONE ELSE [r]SPENT[/r] EVERYTHING."]]},
+    {"who": "N", "start": 21.60, "cards": [["They never saved.", "THEY NEVER SAVED."], ["Not once.", "NOT ONCE."]]},
+    {"who": "N", "start": 25.00, "cards": [["Then, one morning...", "THEN, ONE MORNING…"]]},
+    {"who": "N", "start": 28.00, "cards": [["I woke up with one million dollars.", "I WOKE UP WITH [y]$1,000,000[/y]"]]},
+    {"who": "N", "start": 32.00, "cards": [["But the town was quiet.", "BUT THE TOWN WAS… QUIET."]]},
+    {"who": "N", "start": 35.00, "cards": [["Everyone else got zero.", "EVERYONE ELSE GOT [s]$0[/s]"]]},
+    {"who": "N", "start": 38.00, "cards": [["Suddenly, everyone wanted my money.", "SUDDENLY, EVERYONE WANTED [y]MY[/y] MONEY."], ["Even the kids who laughed at me.", "EVEN THE KIDS WHO [r]LAUGHED[/r] AT ME."]]},
+    {"who": "N", "start": 42.30, "cards": [["I could keep it all.", "I COULD KEEP IT ALL…"], ["But I didn't.", "…BUT I [g]DIDN'T[/g]."]]},
+    {"who": "N", "start": 45.30, "cards": [["I shared it.", "I [g]SHARED[/g] IT."], ["With everyone.", "WITH [g]EVERYONE[/g]."]]},
+    {"who": "N", "start": 48.60, "cards": [["Then a message appeared above my head.", "THEN A MESSAGE APPEARED ABOVE MY HEAD…"]]},
+    {"who": "S", "start": 52.00, "cards": [["Congratulations.", "CONGRATULATIONS."], ["You were the only person who passed the test.", "YOU WERE THE ONLY PERSON WHO PASSED THE TEST."]], "gap": 0.35}
+  ]
+}

@@ -1,0 +1,187 @@
+{
+ "duration": 59,
+ "cards": [
+  {
+   "line": 0,
+   "who": "N",
+   "start": 0.1,
+   "end": 0.996,
+   "text": "IN THIS TOWN\u2026"
+  },
+  {
+   "line": 0,
+   "who": "N",
+   "start": 1.096,
+   "end": 3.21,
+   "text": "EVERYONE GETS [y]FREE MONEY[/y] EVERY MORNING."
+  },
+  {
+   "line": 1,
+   "who": "N",
+   "start": 3.35,
+   "end": 5.124,
+   "text": "BUT I ONLY GOT\u2026 [s]$1[/s]"
+  },
+  {
+   "line": 2,
+   "who": "N",
+   "start": 5.45,
+   "end": 7.042,
+   "text": "MY NEIGHBOR GOT [y]$10,000[/y]"
+  },
+  {
+   "line": 3,
+   "who": "N",
+   "start": 8.0,
+   "end": 9.051,
+   "text": "KIDS [r]LAUGHED[/r] AT ME."
+  },
+  {
+   "line": 3,
+   "who": "N",
+   "start": 9.211,
+   "end": 10.826,
+   "text": "THEY CALLED ME\u2026 \u201c[s]ONE DOLLAR BOY[/s]\u201d"
+  },
+  {
+   "line": 4,
+   "who": "N",
+   "start": 11.7,
+   "end": 12.864,
+   "text": "EVERY SINGLE MORNING\u2026"
+  },
+  {
+   "line": 4,
+   "who": "N",
+   "start": 13.024,
+   "end": 13.801,
+   "text": "[s]$1.[/s]"
+  },
+  {
+   "line": 5,
+   "who": "N",
+   "start": 15.0,
+   "end": 15.987,
+   "text": "SO I [g]SAVED[/g] IT."
+  },
+  {
+   "line": 5,
+   "who": "N",
+   "start": 16.147,
+   "end": 16.96,
+   "text": "EVERY DOLLAR."
+  },
+  {
+   "line": 6,
+   "who": "N",
+   "start": 18.0,
+   "end": 19.468,
+   "text": "EVERYONE ELSE [r]SPENT[/r] EVERYTHING."
+  },
+  {
+   "line": 7,
+   "who": "N",
+   "start": 21.6,
+   "end": 22.587,
+   "text": "THEY NEVER SAVED."
+  },
+  {
+   "line": 7,
+   "who": "N",
+   "start": 22.747,
+   "end": 23.486,
+   "text": "NOT ONCE."
+  },
+  {
+   "line": 8,
+   "who": "N",
+   "start": 25.0,
+   "end": 26.087,
+   "text": "THEN, ONE MORNING\u2026"
+  },
+  {
+   "line": 9,
+   "who": "N",
+   "start": 28.0,
+   "end": 29.884,
+   "text": "I WOKE UP WITH [y]$1,000,000[/y]"
+  },
+  {
+   "line": 10,
+   "who": "N",
+   "start": 32.0,
+   "end": 33.216,
+   "text": "BUT THE TOWN WAS\u2026 QUIET."
+  },
+  {
+   "line": 11,
+   "who": "N",
+   "start": 35.0,
+   "end": 36.406,
+   "text": "EVERYONE ELSE GOT [s]$0[/s]"
+  },
+  {
+   "line": 12,
+   "who": "N",
+   "start": 38.0,
+   "end": 40.016,
+   "text": "SUDDENLY, EVERYONE WANTED [y]MY[/y] MONEY."
+  },
+  {
+   "line": 12,
+   "who": "N",
+   "start": 40.176,
+   "end": 41.659,
+   "text": "EVEN THE KIDS WHO [r]LAUGHED[/r] AT ME."
+  },
+  {
+   "line": 13,
+   "who": "N",
+   "start": 42.3,
+   "end": 43.349,
+   "text": "I COULD KEEP IT ALL\u2026"
+  },
+  {
+   "line": 13,
+   "who": "N",
+   "start": 43.509,
+   "end": 44.338,
+   "text": "\u2026BUT I [g]DIDN'T[/g]."
+  },
+  {
+   "line": 14,
+   "who": "N",
+   "start": 45.3,
+   "end": 46.07,
+   "text": "I [g]SHARED[/g] IT."
+  },
+  {
+   "line": 14,
+   "who": "N",
+   "start": 46.23,
+   "end": 47.081,
+   "text": "WITH [g]EVERYONE[/g]."
+  },
+  {
+   "line": 15,
+   "who": "N",
+   "start": 48.6,
+   "end": 50.454,
+   "text": "THEN A MESSAGE APPEARED ABOVE MY HEAD\u2026"
+  },
+  {
+   "line": 16,
+   "who": "S",
+   "start": 52.0,
+   "end": 53.581,
+   "text": "CONGRATULATIONS."
+  },
+  {
+   "line": 16,
+   "who": "S",
+   "start": 53.931,
+   "end": 56.566,
+   "text": "YOU WERE THE ONLY PERSON WHO PASSED THE TEST."
+  }
+ ]
+}
