@@ -1,0 +1,21 @@
+{
+  "duration": 60,
+  "vo": [
+    {"who": "N", "start": 0.12, "cards": [["In this town,", "IN THIS TOWN…"], ["everyone had a zero above their head.", "EVERYONE HAD A [g]0[/g] ABOVE THEIR HEAD."], ["Until I was born.", "UNTIL [y]I[/y] WAS BORN."]]},
+    {"who": "N", "start": 4.70, "cards": [["The number shows how many people die", "THE NUMBER SHOWS HOW MANY PEOPLE [y]DIE[/y]"], ["if you leave.", "IF YOU LEAVE."], ["Mine said", "MINE SAID…"], ["eight thousand, four hundred twelve.", "[r]8,412[/r]"], ["Everyone.", "[r]EVERYONE.[/r]"]]},
+    {"who": "N", "start": 11.42, "cards": [["Kids ran from me.", "KIDS RAN FROM ME."], ["Shops locked their doors.", "SHOPS [y]LOCKED[/y] THEIR DOORS."]]},
+    {"who": "N", "start": 14.40, "cards": [["On my twelfth birthday,", "ON MY 12TH BIRTHDAY…"], ["I tried to leave.", "I TRIED TO [y]LEAVE[/y]."]]},
+    {"who": "N", "start": 17.10, "cards": [["The guards were already waiting.", "THE GUARDS WERE [y]ALREADY[/y] WAITING."]]},
+    {"who": "N", "start": 19.00, "cards": [["In their office,", "IN THEIR OFFICE…"], ["I saw a file with my name.", "A FILE WITH [y]MY NAME[/y]."], ["Never let him leave.", "[r]“NEVER LET HIM LEAVE.”[/r]"]]},
+    {"who": "N", "start": 23.55, "cards": [["That night, Mom woke me up.", "THAT NIGHT, MOM WOKE ME UP."], ["She was shaking.", "SHE WAS [y]SHAKING[/y]."]]},
+    {"who": "M", "start": 26.60, "cards": [["Everything you know about this town...", "“EVERYTHING YOU KNOW ABOUT THIS TOWN…”"], ["is a lie.", "“…IS A [r]LIE[/r].”"]]},
+    {"who": "N", "start": 30.00, "cards": [["She took me under the old well.", "SHE TOOK ME [y]UNDER[/y] THE OLD WELL."]]},
+    {"who": "N", "start": 33.30, "cards": [["Thousands of people.", "[y]THOUSANDS[/y] OF PEOPLE."], ["Sleeping.", "SLEEPING."]]},
+    {"who": "N", "start": 36.10, "cards": [["Then I saw the baker.", "THEN I SAW THE BAKER."], ["My teacher.", "MY TEACHER."], ["The guards.", "THE GUARDS."], ["Everyone from town.", "[y]EVERYONE[/y] FROM TOWN."]]},
+    {"who": "M", "start": 41.20, "cards": [["This town isn't real.", "“THIS TOWN ISN'T [y]REAL[/y].”"], ["It's a simulation.", "“IT'S A [y]SIMULATION[/y].”"], ["And it runs on you.", "“AND IT RUNS ON [r]YOU[/r].”"]]},
+    {"who": "M", "start": 45.70, "cards": [["If you leave, it shuts down.", "“IF YOU LEAVE, IT SHUTS DOWN…”"], ["And they never wake up.", "“…AND THEY [r]NEVER[/r] WAKE UP.”"]]},
+    {"who": "M", "start": 49.30, "cards": [["I'm the only one who's awake.", "“I'M THE ONLY ONE WHO'S [y]AWAKE[/y].”"], ["Run!", "“[r]RUN![/r]”"], ["Before it resets you.", "“BEFORE IT [y]RESETS[/y] YOU.”"]]},
+    {"who": "N", "start": 54.80, "cards": [["Then I looked above my mother's head.", "THEN I LOOKED ABOVE MY MOTHER'S HEAD…"]]},
+    {"who": "N", "start": 57.05, "cards": [["Her number was", "HER NUMBER WAS…"], ["one.", "[w]1[/w]"]], "gap": 0.45}
+  ]
+}

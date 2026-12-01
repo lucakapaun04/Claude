@@ -1,0 +1,271 @@
+{
+ "duration": 60,
+ "cards": [
+  {
+   "line": 0,
+   "who": "N",
+   "start": 0.12,
+   "end": 1.006,
+   "text": "IN THIS TOWN\u2026"
+  },
+  {
+   "line": 0,
+   "who": "N",
+   "start": 1.106,
+   "end": 3.153,
+   "text": "EVERYONE HAD A [g]0[/g] ABOVE THEIR HEAD."
+  },
+  {
+   "line": 0,
+   "who": "N",
+   "start": 3.313,
+   "end": 4.517,
+   "text": "UNTIL [y]I[/y] WAS BORN."
+  },
+  {
+   "line": 1,
+   "who": "N",
+   "start": 4.7,
+   "end": 6.562,
+   "text": "THE NUMBER SHOWS HOW MANY PEOPLE [y]DIE[/y]"
+  },
+  {
+   "line": 1,
+   "who": "N",
+   "start": 6.722,
+   "end": 7.505,
+   "text": "IF YOU LEAVE."
+  },
+  {
+   "line": 1,
+   "who": "N",
+   "start": 7.665,
+   "end": 8.377,
+   "text": "MINE SAID\u2026"
+  },
+  {
+   "line": 1,
+   "who": "N",
+   "start": 8.537,
+   "end": 10.389,
+   "text": "[r]8,412[/r]"
+  },
+  {
+   "line": 1,
+   "who": "N",
+   "start": 10.549,
+   "end": 11.175,
+   "text": "[r]EVERYONE.[/r]"
+  },
+  {
+   "line": 2,
+   "who": "N",
+   "start": 11.42,
+   "end": 12.53,
+   "text": "KIDS RAN FROM ME."
+  },
+  {
+   "line": 2,
+   "who": "N",
+   "start": 12.69,
+   "end": 14.091,
+   "text": "SHOPS [y]LOCKED[/y] THEIR DOORS."
+  },
+  {
+   "line": 3,
+   "who": "N",
+   "start": 14.4,
+   "end": 15.643,
+   "text": "ON MY 12TH BIRTHDAY\u2026"
+  },
+  {
+   "line": 3,
+   "who": "N",
+   "start": 15.743,
+   "end": 16.767,
+   "text": "I TRIED TO [y]LEAVE[/y]."
+  },
+  {
+   "line": 4,
+   "who": "N",
+   "start": 17.1,
+   "end": 18.695,
+   "text": "THE GUARDS WERE [y]ALREADY[/y] WAITING."
+  },
+  {
+   "line": 5,
+   "who": "N",
+   "start": 19.0,
+   "end": 19.999,
+   "text": "IN THEIR OFFICE\u2026"
+  },
+  {
+   "line": 5,
+   "who": "N",
+   "start": 20.099,
+   "end": 21.65,
+   "text": "A FILE WITH [y]MY NAME[/y]."
+  },
+  {
+   "line": 5,
+   "who": "N",
+   "start": 21.81,
+   "end": 22.99,
+   "text": "[r]\u201cNEVER LET HIM LEAVE.\u201d[/r]"
+  },
+  {
+   "line": 6,
+   "who": "N",
+   "start": 23.55,
+   "end": 25.002,
+   "text": "THAT NIGHT, MOM WOKE ME UP."
+  },
+  {
+   "line": 6,
+   "who": "N",
+   "start": 25.162,
+   "end": 26.052,
+   "text": "SHE WAS [y]SHAKING[/y]."
+  },
+  {
+   "line": 7,
+   "who": "M",
+   "start": 26.6,
+   "end": 28.209,
+   "text": "\u201cEVERYTHING YOU KNOW ABOUT THIS TOWN\u2026\u201d"
+  },
+  {
+   "line": 7,
+   "who": "M",
+   "start": 28.509,
+   "end": 29.17,
+   "text": "\u201c\u2026IS A [r]LIE[/r].\u201d"
+  },
+  {
+   "line": 8,
+   "who": "N",
+   "start": 30.0,
+   "end": 31.662,
+   "text": "SHE TOOK ME [y]UNDER[/y] THE OLD WELL."
+  },
+  {
+   "line": 9,
+   "who": "N",
+   "start": 33.3,
+   "end": 34.395,
+   "text": "[y]THOUSANDS[/y] OF PEOPLE."
+  },
+  {
+   "line": 9,
+   "who": "N",
+   "start": 34.555,
+   "end": 35.263,
+   "text": "SLEEPING."
+  },
+  {
+   "line": 10,
+   "who": "N",
+   "start": 36.1,
+   "end": 37.285,
+   "text": "THEN I SAW THE BAKER."
+  },
+  {
+   "line": 10,
+   "who": "N",
+   "start": 37.445,
+   "end": 38.249,
+   "text": "MY TEACHER."
+  },
+  {
+   "line": 10,
+   "who": "N",
+   "start": 38.409,
+   "end": 39.176,
+   "text": "THE GUARDS."
+  },
+  {
+   "line": 10,
+   "who": "N",
+   "start": 39.336,
+   "end": 40.547,
+   "text": "[y]EVERYONE[/y] FROM TOWN."
+  },
+  {
+   "line": 11,
+   "who": "M",
+   "start": 41.2,
+   "end": 42.358,
+   "text": "\u201cTHIS TOWN ISN'T [y]REAL[/y].\u201d"
+  },
+  {
+   "line": 11,
+   "who": "M",
+   "start": 42.518,
+   "end": 43.591,
+   "text": "\u201cIT'S A [y]SIMULATION[/y].\u201d"
+  },
+  {
+   "line": 11,
+   "who": "M",
+   "start": 43.751,
+   "end": 44.736,
+   "text": "\u201cAND IT RUNS ON [r]YOU[/r].\u201d"
+  },
+  {
+   "line": 12,
+   "who": "M",
+   "start": 45.7,
+   "end": 47.102,
+   "text": "\u201cIF YOU LEAVE, IT SHUTS DOWN\u2026\u201d"
+  },
+  {
+   "line": 12,
+   "who": "M",
+   "start": 47.262,
+   "end": 48.352,
+   "text": "\u201c\u2026AND THEY [r]NEVER[/r] WAKE UP.\u201d"
+  },
+  {
+   "line": 13,
+   "who": "M",
+   "start": 49.3,
+   "end": 50.834,
+   "text": "\u201cI'M THE ONLY ONE WHO'S [y]AWAKE[/y].\u201d"
+  },
+  {
+   "line": 13,
+   "who": "M",
+   "start": 50.994,
+   "end": 51.461,
+   "text": "\u201c[r]RUN![/r]\u201d"
+  },
+  {
+   "line": 13,
+   "who": "M",
+   "start": 51.621,
+   "end": 52.693,
+   "text": "\u201cBEFORE IT [y]RESETS[/y] YOU.\u201d"
+  },
+  {
+   "line": 14,
+   "who": "N",
+   "start": 54.8,
+   "end": 56.522,
+   "text": "THEN I LOOKED ABOVE MY MOTHER'S HEAD\u2026"
+  },
+  {
+   "line": 15,
+   "who": "N",
+   "start": 57.05,
+   "end": 57.939,
+   "text": "HER NUMBER WAS\u2026"
+  },
+  {
+   "line": 15,
+   "who": "N",
+   "start": 58.389,
+   "end": 58.944,
+   "text": "[w]1[/w]"
+  }
+ ]
+}
