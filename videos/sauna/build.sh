@@ -6,7 +6,7 @@ MODELS=${MODELS:-/home/user/models}
 mkdir -p build
 python3 tts.py "$MODELS/kokoro-v1.0.onnx" "$MODELS/voices-v1.0.bin"
 python3 audio.py && python3 master.py
-END=$(python3 -c "import json; print(round(json.load(open("src/timeline_out.json"))["end"] + 1.4, 2))")
+END=$(python3 -c "import json; print(round(json.load(open('src/timeline_out.json'))['end'] + 1.4, 2))")
 B=$(python3 -c "e=$END; print(' '.join(str(round(e*i/4*30)/30) for i in range(5)))"); set -- $B
 pids=(); i=0; prev=$1; shift
 for e in "$@"; do START=$prev END=$e OUT=build/part$i.mp4 node render.cjs > build/render$i.log 2>&1 & pids+=($!); prev=$e; i=$((i+1)); done
