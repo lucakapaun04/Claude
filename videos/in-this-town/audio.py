@@ -225,10 +225,12 @@ vo = voN + voM * 1.05
 vo = vo / (np.max(np.abs(vo)) + 1e-9) * .8
 # ducking envelope from the voice
 envv = lp(np.abs(vo), 6, 1); envv = envv / (envv.max() + 1e-9)
-duck = 1 - .55 * np.clip(envv * 3, 0, 1)
+duck = 1 - .7 * np.clip(envv * 3, 0, 1)
 m = music.st() * duck[:, None]
 s = sfx.st() * (1 - .3 * np.clip(envv * 3, 0, 1))[:, None]
-mix = m * .55 + s * .7 + np.stack([vo, vo], 1) * 1.0
+bed = (m * .5 + s * .65) * .5
+mix = bed + np.stack([vo, vo], 1) * 1.0
+if __import__('os').environ.get('STEMS'): sf.write('build/bed.wav', bed.astype(np.float32), SR); sf.write('build/vomix.wav', vo.astype(np.float32), SR)
 # hard cut at 59.25 (only the end-card glitch remains)
 cut = int(59.25 * SR); g = np.ones(N); g[cut:] = 0; mix[:, 0] *= g; mix[:, 1] *= g
 mix += sfx.st() * .7 * (1 - g)[:, None]
