@@ -4,6 +4,7 @@ formants preserved, warm EQ, NO reverb. Subtitle card boundaries inside a line a
 at the real pauses in the audio (nearest silence to the proportional text position).
 Writes build/vo_N.wav and src/timeline_out.json."""
 import json, sys, os, subprocess, tempfile, numpy as np, soundfile as sf
+sys.path.insert(0, os.path.abspath('..')); from voice import narrate
 from kokoro_onnx import Kokoro
 k = Kokoro(sys.argv[1], sys.argv[2])
 tl = json.load(open('src/timeline.json'))
@@ -30,9 +31,7 @@ t = 0.0
 for line in tl['vo']:
     t += line.get('pause', 0.25); lines[line['id']] = round(t, 3)
     texts = [c[0] for c in line['cards']]
-    s, _ = k.create(' '.join(texts), voice=VOICE, speed=SPEED * line.get('speed', 1), lang='en-us')
-    a = np.abs(s); idx = np.where(a > 0.008)[0]; s = s[max(0, idx[0] - 240): idx[-1] + 720]
-    s = process(s); d = len(s) / SR
+    s = narrate(k, ' '.join(texts), SPEED * line.get('speed', 1)); d = len(s) / SR
     i0 = int(t * SR); n = min(len(s), len(out) - i0); out[i0:i0 + n] += s[:n]
     # card boundaries at real pauses
     gaps = [g for g in pauses(s) if .15 < g[0] < d - .15]; total = sum(len(x) for x in texts); acc = 0; bounds = [0.0]
