@@ -1,0 +1,307 @@
+{
+ "duration": 71,
+ "lines": {
+  "hook": 0.1,
+  "hour": 4.715,
+  "back": 5.87,
+  "leo": 9.473,
+  "follow": 13.65,
+  "sat": 16.087,
+  "gone": 18.7,
+  "street": 20.086,
+  "kinds": 25.248,
+  "route": 28.385,
+  "closed": 32.18,
+  "window": 34.569,
+  "believe": 36.873,
+  "desks": 38.397,
+  "higgins": 40.492,
+  "teaching": 45.139,
+  "subjects": 46.448,
+  "bored": 48.036,
+  "saw": 49.823,
+  "embarrassed": 51.955,
+  "backpack": 53.271,
+  "report": 55.46,
+  "grades": 57.374,
+  "homework": 59.654,
+  "terrible": 62.963,
+  "bone": 64.728
+ },
+ "end": 67.154,
+ "cards": [
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 0.1,
+   "end": 2.565,
+   "text": "IN THIS TOWN, EVERY MORNING AT EXACTLY [y]8:00[/y],"
+  },
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 2.615,
+   "end": 4.415,
+   "text": "[y]EVERY SINGLE DOG[/y] DISAPPEARS."
+  },
+  {
+   "id": "hour",
+   "who": "N",
+   "start": 4.715,
+   "end": 5.52,
+   "text": "FOR [y]ONE HOUR[/y]."
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "start": 5.87,
+   "end": 6.51,
+   "text": "THEN THEY COME BACK."
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "start": 6.56,
+   "end": 7.505,
+   "text": "TIRED. HAPPY."
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "start": 7.555,
+   "end": 9.073,
+   "text": "AND [r]NOBODY KNOWS[/r] WHERE THEY'VE BEEN."
+  },
+  {
+   "id": "leo",
+   "who": "N",
+   "start": 9.473,
+   "end": 10.508,
+   "text": "MY NAME IS [y]LEO[/y],"
+  },
+  {
+   "id": "leo",
+   "who": "N",
+   "start": 10.558,
+   "end": 13.35,
+   "text": "AND MY DOG [y]BISCUIT[/y] HAS DONE THIS EVERY DAY FOR 3 YEARS."
+  },
+  {
+   "id": "follow",
+   "who": "N",
+   "start": 13.65,
+   "end": 15.737,
+   "text": "SO LAST MONDAY, I DECIDED TO [y]FOLLOW HIM[/y]."
+  },
+  {
+   "id": "sat",
+   "who": "N",
+   "start": 16.087,
+   "end": 18.3,
+   "text": "AT 7:59, [y]BISCUIT[/y] SAT BY THE DOOR."
+  },
+  {
+   "id": "gone",
+   "who": "N",
+   "start": 18.7,
+   "end": 19.736,
+   "text": "AT EIGHT, HE WAS [r]GONE[/r]."
+  },
+  {
+   "id": "street",
+   "who": "N",
+   "start": 20.086,
+   "end": 20.976,
+   "text": "I RAN OUTSIDE."
+  },
+  {
+   "id": "street",
+   "who": "N",
+   "start": 21.026,
+   "end": 22.561,
+   "text": "THE WHOLE STREET WAS [y]FULL OF DOGS[/y]."
+  },
+  {
+   "id": "street",
+   "who": "N",
+   "start": 22.611,
+   "end": 23.316,
+   "text": "[y]HUNDREDS[/y] OF THEM."
+  },
+  {
+   "id": "street",
+   "who": "N",
+   "start": 23.366,
+   "end": 24.948,
+   "text": "ALL RUNNING IN THE SAME DIRECTION."
+  },
+  {
+   "id": "kinds",
+   "who": "N",
+   "start": 25.248,
+   "end": 26.578,
+   "text": "BIG DOGS. SMALL DOGS."
+  },
+  {
+   "id": "kinds",
+   "who": "N",
+   "start": 26.628,
+   "end": 28.085,
+   "text": "EVEN THE MAYOR'S [y]GRUMPY POODLE[/y]."
+  },
+  {
+   "id": "route",
+   "who": "N",
+   "start": 28.385,
+   "end": 29.55,
+   "text": "THEY RAN PAST THE [y]BAKERY[/y],"
+  },
+  {
+   "id": "route",
+   "who": "N",
+   "start": 29.6,
+   "end": 30.22,
+   "text": "THROUGH THE [g]PARK[/g],"
+  },
+  {
+   "id": "route",
+   "who": "N",
+   "start": 30.27,
+   "end": 31.83,
+   "text": "AND STRAIGHT INTO THE [y]OLD LIBRARY[/y]."
+  },
+  {
+   "id": "closed",
+   "who": "N",
+   "start": 32.18,
+   "end": 34.219,
+   "text": "THE LIBRARY HAS BEEN CLOSED FOR [r]20 YEARS[/r]."
+  },
+  {
+   "id": "window",
+   "who": "N",
+   "start": 34.569,
+   "end": 36.573,
+   "text": "I CLIMBED UP TO THE [y]WINDOW[/y] AND LOOKED INSIDE."
+  },
+  {
+   "id": "believe",
+   "who": "N",
+   "start": 36.873,
+   "end": 37.947,
+   "text": "AND I [y]COULDN'T BELIEVE IT[/y]."
+  },
+  {
+   "id": "desks",
+   "who": "N",
+   "start": 38.397,
+   "end": 40.142,
+   "text": "EVERY DOG WAS SITTING AT A [y]TINY DESK[/y]."
+  },
+  {
+   "id": "higgins",
+   "who": "N",
+   "start": 40.492,
+   "end": 42.487,
+   "text": "IN FRONT OF THEM STOOD [y]MRS. HIGGINS[/y],"
+  },
+  {
+   "id": "higgins",
+   "who": "N",
+   "start": 42.537,
+   "end": 44.839,
+   "text": "THE OLD LIBRARIAN EVERYONE THOUGHT HAD [y]RETIRED[/y]."
+  },
+  {
+   "id": "teaching",
+   "who": "N",
+   "start": 45.139,
+   "end": 46.148,
+   "text": "SHE WAS [g]TEACHING THEM[/g]."
+  },
+  {
+   "id": "subjects",
+   "who": "N",
+   "start": 46.448,
+   "end": 47.636,
+   "text": "[g]READING[/g]. WRITING. [r]MATH[/r]."
+  },
+  {
+   "id": "bored",
+   "who": "N",
+   "start": 48.036,
+   "end": 49.473,
+   "text": "TURNS OUT, SHE JUST GOT [y]BORED[/y]."
+  },
+  {
+   "id": "saw",
+   "who": "N",
+   "start": 49.823,
+   "end": 51.505,
+   "text": "THEN [y]BISCUIT[/y] TURNED AROUND AND [r]SAW ME[/r]."
+  },
+  {
+   "id": "embarrassed",
+   "who": "N",
+   "start": 51.955,
+   "end": 52.921,
+   "text": "HE LOOKED [y]EMBARRASSED[/y]."
+  },
+  {
+   "id": "backpack",
+   "who": "N",
+   "start": 53.271,
+   "end": 55.11,
+   "text": "THAT EVENING, HE CAME HOME WITH A [y]BACKPACK[/y]."
+  },
+  {
+   "id": "report",
+   "who": "N",
+   "start": 55.46,
+   "end": 57.024,
+   "text": "INSIDE WAS HIS [y]REPORT CARD[/y]."
+  },
+  {
+   "id": "grades",
+   "who": "N",
+   "start": 57.374,
+   "end": 58.279,
+   "text": "[g]READING[/g]: A."
+  },
+  {
+   "id": "grades",
+   "who": "N",
+   "start": 58.329,
+   "end": 58.809,
+   "text": "[g]WRITING[/g]: B."
+  },
+  {
+   "id": "grades",
+   "who": "N",
+   "start": 58.859,
+   "end": 59.204,
+   "text": "[r]MATH[/r]: F."
+  },
+  {
+   "id": "homework",
+   "who": "N",
+   "start": 59.654,
+   "end": 62.413,
+   "text": "SO NOW, EVERY NIGHT, I HELP MY DOG WITH HIS [y]HOMEWORK[/y]."
+  },
+  {
+   "id": "terrible",
+   "who": "N",
+   "start": 62.963,
+   "end": 64.228,
+   "text": "HE'S STILL TERRIBLE AT [r]MATH[/r]."
+  },
+  {
+   "id": "bone",
+   "who": "N",
+   "start": 64.728,
+   "end": 67.154,
+   "text": "YESTERDAY HE WROTE THAT 2 + 2 = [y]BONE[/y]."
+  }
+ ]
+}

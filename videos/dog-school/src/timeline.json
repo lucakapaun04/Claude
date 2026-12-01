@@ -1,0 +1,343 @@
+{
+ "duration": 71,
+ "vo": [
+  {
+   "id": "hook",
+   "who": "N",
+   "pause": 0.1,
+   "cards": [
+    [
+     "In this town, every morning at exactly eight o'clock,",
+     "IN THIS TOWN, EVERY MORNING AT EXACTLY [y]8:00[/y],"
+    ],
+    [
+     "every single dog disappears.",
+     "[y]EVERY SINGLE DOG[/y] DISAPPEARS."
+    ]
+   ]
+  },
+  {
+   "id": "hour",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "For one hour.",
+     "FOR [y]ONE HOUR[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Then they come back.",
+     "THEN THEY COME BACK."
+    ],
+    [
+     "Tired. Happy.",
+     "TIRED. HAPPY."
+    ],
+    [
+     "And nobody knows where they've been.",
+     "AND [r]NOBODY KNOWS[/r] WHERE THEY'VE BEEN."
+    ]
+   ]
+  },
+  {
+   "id": "leo",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "My name is Leo,",
+     "MY NAME IS [y]LEO[/y],"
+    ],
+    [
+     "and my dog Biscuit has done this every day for three years.",
+     "AND MY DOG [y]BISCUIT[/y] HAS DONE THIS EVERY DAY FOR 3 YEARS."
+    ]
+   ]
+  },
+  {
+   "id": "follow",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "So last Monday, I decided to follow him.",
+     "SO LAST MONDAY, I DECIDED TO [y]FOLLOW HIM[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "sat",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "At seven fifty-nine, Biscuit sat by the door.",
+     "AT 7:59, [y]BISCUIT[/y] SAT BY THE DOOR."
+    ]
+   ]
+  },
+  {
+   "id": "gone",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "At eight, he was gone.",
+     "AT EIGHT, HE WAS [r]GONE[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "street",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "I ran outside.",
+     "I RAN OUTSIDE."
+    ],
+    [
+     "The whole street was full of dogs.",
+     "THE WHOLE STREET WAS [y]FULL OF DOGS[/y]."
+    ],
+    [
+     "Hundreds of them.",
+     "[y]HUNDREDS[/y] OF THEM."
+    ],
+    [
+     "All running in the same direction.",
+     "ALL RUNNING IN THE SAME DIRECTION."
+    ]
+   ]
+  },
+  {
+   "id": "kinds",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Big dogs. Small dogs.",
+     "BIG DOGS. SMALL DOGS."
+    ],
+    [
+     "Even the mayor's grumpy poodle.",
+     "EVEN THE MAYOR'S [y]GRUMPY POODLE[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "route",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "They ran past the bakery,",
+     "THEY RAN PAST THE [y]BAKERY[/y],"
+    ],
+    [
+     "through the park,",
+     "THROUGH THE [g]PARK[/g],"
+    ],
+    [
+     "and straight into the old library.",
+     "AND STRAIGHT INTO THE [y]OLD LIBRARY[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "closed",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "The library has been closed for twenty years.",
+     "THE LIBRARY HAS BEEN CLOSED FOR [r]20 YEARS[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "window",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "I climbed up to the window and looked inside.",
+     "I CLIMBED UP TO THE [y]WINDOW[/y] AND LOOKED INSIDE."
+    ]
+   ]
+  },
+  {
+   "id": "believe",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "And I couldn't believe it.",
+     "AND I [y]COULDN'T BELIEVE IT[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "desks",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Every dog was sitting at a tiny desk.",
+     "EVERY DOG WAS SITTING AT A [y]TINY DESK[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "higgins",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "In front of them stood Mrs. Higgins,",
+     "IN FRONT OF THEM STOOD [y]MRS. HIGGINS[/y],"
+    ],
+    [
+     "the old librarian everyone thought had retired.",
+     "THE OLD LIBRARIAN EVERYONE THOUGHT HAD [y]RETIRED[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "teaching",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "She was teaching them.",
+     "SHE WAS [g]TEACHING THEM[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "subjects",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Reading. Writing. Math.",
+     "[g]READING[/g]. WRITING. [r]MATH[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "bored",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "Turns out, she just got bored.",
+     "TURNS OUT, SHE JUST GOT [y]BORED[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "saw",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Then Biscuit turned around and saw me.",
+     "THEN [y]BISCUIT[/y] TURNED AROUND AND [r]SAW ME[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "embarrassed",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "He looked embarrassed.",
+     "HE LOOKED [y]EMBARRASSED[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "backpack",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "That evening, he came home with a backpack.",
+     "THAT EVENING, HE CAME HOME WITH A [y]BACKPACK[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "report",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Inside was his report card.",
+     "INSIDE WAS HIS [y]REPORT CARD[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "grades",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Reading: A.",
+     "[g]READING[/g]: A."
+    ],
+    [
+     "Writing: B.",
+     "[g]WRITING[/g]: B."
+    ],
+    [
+     "Math: F.",
+     "[r]MATH[/r]: F."
+    ]
+   ]
+  },
+  {
+   "id": "homework",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "So now, every night, I help my dog with his homework.",
+     "SO NOW, EVERY NIGHT, I HELP MY DOG WITH HIS [y]HOMEWORK[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "terrible",
+   "who": "N",
+   "pause": 0.55,
+   "cards": [
+    [
+     "He's still terrible at math.",
+     "HE'S STILL TERRIBLE AT [r]MATH[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "bone",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "Yesterday, he wrote that two plus two equals bone.",
+     "YESTERDAY HE WROTE THAT 2 + 2 = [y]BONE[/y]."
+    ]
+   ]
+  }
+ ]
+}
