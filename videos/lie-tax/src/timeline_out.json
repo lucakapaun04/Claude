@@ -1,0 +1,300 @@
+{
+ "duration": 73.5,
+ "lines": {
+  "rule": 0.1,
+  "why": 5.099,
+  "politicians": 6.456,
+  "jake": 11.527,
+  "mom": 15.692,
+  "yes": 18.599,
+  "ten1": 19.866,
+  "cleanest": 21.443,
+  "ten2": 24.824,
+  "idea": 26.824,
+  "others": 28.298,
+  "bank": 30.95,
+  "no": 35.064,
+  "ten3": 36.662,
+  "smiled": 38.339,
+  "three": 40.846,
+  "offer": 44.153,
+  "business": 48.087,
+  "interviews": 51.292,
+  "richest": 55.219,
+  "perfect": 58.458,
+  "haircut": 60.481,
+  "account": 63.679,
+  "her": 65.662,
+  "worth": 67.179,
+  "love": 69.891
+ },
+ "end": 70.546,
+ "cards": [
+  {
+   "id": "rule",
+   "who": "N",
+   "start": 0.1,
+   "end": 2.095,
+   "text": "IN THIS TOWN, EVERY TIME YOU TELL A [r]LIE[/r]\u2026"
+  },
+  {
+   "id": "rule",
+   "who": "N",
+   "start": 2.145,
+   "end": 4.799,
+   "text": "[r]$10[/r] MAGICALLY DISAPPEAR FROM YOUR BANK ACCOUNT."
+  },
+  {
+   "id": "why",
+   "who": "N",
+   "start": 5.099,
+   "end": 6.156,
+   "text": "NOBODY KNOWS WHY."
+  },
+  {
+   "id": "politicians",
+   "who": "N",
+   "start": 6.456,
+   "end": 8.381,
+   "text": "POLITICIANS MOVED AWAY [y]WITHIN A WEEK[/y],"
+  },
+  {
+   "id": "politicians",
+   "who": "N",
+   "start": 8.431,
+   "end": 11.177,
+   "text": "AND THE CAR DEALERSHIP WENT [r]BANKRUPT[/r] BY TUESDAY."
+  },
+  {
+   "id": "jake",
+   "who": "N",
+   "start": 11.527,
+   "end": 13.202,
+   "text": "BUT ONE 17-YEAR-OLD BOY NAMED [y]JAKE[/y]"
+  },
+  {
+   "id": "jake",
+   "who": "N",
+   "start": 13.252,
+   "end": 15.342,
+   "text": "FIGURED OUT HOW TO [y]BREAK THE SYSTEM[/y]."
+  },
+  {
+   "id": "mom",
+   "who": "N",
+   "start": 15.692,
+   "end": 17.492,
+   "text": "ONE MORNING, HIS MOM ASKED HIM"
+  },
+  {
+   "id": "mom",
+   "who": "N",
+   "start": 17.542,
+   "end": 18.349,
+   "text": "IF HE HAD CLEANED HIS ROOM."
+  },
+  {
+   "id": "yes",
+   "who": "N",
+   "start": 18.599,
+   "end": 19.416,
+   "text": "HE SAID [g]YES[/g]."
+  },
+  {
+   "id": "ten1",
+   "who": "N",
+   "start": 19.866,
+   "end": 21.143,
+   "text": "[r]$10[/r] DISAPPEARED."
+  },
+  {
+   "id": "cleanest",
+   "who": "N",
+   "start": 21.443,
+   "end": 22.653,
+   "text": "THEN HE SAID HIS ROOM WAS"
+  },
+  {
+   "id": "cleanest",
+   "who": "N",
+   "start": 22.703,
+   "end": 24.374,
+   "text": "THE [y]CLEANEST ROOM[/y] IN THE ENTIRE WORLD."
+  },
+  {
+   "id": "ten2",
+   "who": "N",
+   "start": 24.824,
+   "end": 26.424,
+   "text": "ANOTHER [r]$10[/r] DISAPPEARED."
+  },
+  {
+   "id": "idea",
+   "who": "N",
+   "start": 26.824,
+   "end": 27.998,
+   "text": "THAT'S WHEN HE HAD AN [y]IDEA[/y]."
+  },
+  {
+   "id": "others",
+   "who": "N",
+   "start": 28.298,
+   "end": 30.6,
+   "text": "WHAT IF HE COULD MAKE [y]OTHER PEOPLE[/y] LOSE MONEY INSTEAD?"
+  },
+  {
+   "id": "bank",
+   "who": "N",
+   "start": 30.95,
+   "end": 32.235,
+   "text": "HE WALKED INTO THE LOCAL [y]BANK[/y]"
+  },
+  {
+   "id": "bank",
+   "who": "N",
+   "start": 32.285,
+   "end": 34.764,
+   "text": "AND ASKED THE MANAGER IF THERE WERE ANY [y]HIDDEN FEES[/y]."
+  },
+  {
+   "id": "no",
+   "who": "N",
+   "start": 35.064,
+   "end": 36.212,
+   "text": "THE MANAGER SAID [g]NO[/g]."
+  },
+  {
+   "id": "ten3",
+   "who": "N",
+   "start": 36.662,
+   "end": 37.939,
+   "text": "[r]$10[/r] DISAPPEARED."
+  },
+  {
+   "id": "smiled",
+   "who": "N",
+   "start": 38.339,
+   "end": 40.546,
+   "text": "JAKE SMILED\u2026 AND STARTED ASKING [y]MORE QUESTIONS[/y]."
+  },
+  {
+   "id": "three",
+   "who": "N",
+   "start": 40.846,
+   "end": 41.756,
+   "text": "WITHIN 20 MINUTES,"
+  },
+  {
+   "id": "three",
+   "who": "N",
+   "start": 41.806,
+   "end": 43.853,
+   "text": "THE MANAGER HAD LOST [r]$300[/r]."
+  },
+  {
+   "id": "offer",
+   "who": "N",
+   "start": 44.153,
+   "end": 45.283,
+   "text": "DESPERATE TO MAKE HIM LEAVE,"
+  },
+  {
+   "id": "offer",
+   "who": "N",
+   "start": 45.333,
+   "end": 47.737,
+   "text": "THE MANAGER OFFERED JAKE [g]$500[/g]."
+  },
+  {
+   "id": "business",
+   "who": "N",
+   "start": 48.087,
+   "end": 49.527,
+   "text": "JAKE REALIZED HE HAD DISCOVERED"
+  },
+  {
+   "id": "business",
+   "who": "N",
+   "start": 49.577,
+   "end": 50.992,
+   "text": "THE [y]EASIEST BUSINESS[/y] IN THE WORLD."
+  },
+  {
+   "id": "interviews",
+   "who": "N",
+   "start": 51.292,
+   "end": 53.602,
+   "text": "HE STARTED INTERVIEWING [y]POLITICIANS[/y], [y]SALESMEN[/y],"
+  },
+  {
+   "id": "interviews",
+   "who": "N",
+   "start": 53.652,
+   "end": 54.919,
+   "text": "AND EVEN HIS OWN [y]TEACHERS[/y]."
+  },
+  {
+   "id": "richest",
+   "who": "N",
+   "start": 55.219,
+   "end": 56.069,
+   "text": "WITHIN 3 MONTHS,"
+  },
+  {
+   "id": "richest",
+   "who": "N",
+   "start": 56.119,
+   "end": 58.108,
+   "text": "HE BECAME THE [g]RICHEST TEENAGER[/g] IN TOWN."
+  },
+  {
+   "id": "perfect",
+   "who": "N",
+   "start": 58.458,
+   "end": 59.981,
+   "text": "EVERYTHING WAS GOING [g]PERFECTLY[/g]."
+  },
+  {
+   "id": "haircut",
+   "who": "N",
+   "start": 60.481,
+   "end": 61.826,
+   "text": "UNTIL HIS GIRLFRIEND ASKED HIM"
+  },
+  {
+   "id": "haircut",
+   "who": "N",
+   "start": 61.876,
+   "end": 63.079,
+   "text": "IF HE LIKED HER [y]NEW HAIRCUT[/y]."
+  },
+  {
+   "id": "account",
+   "who": "N",
+   "start": 63.679,
+   "end": 65.062,
+   "text": "JAKE LOOKED AT HIS BANK ACCOUNT."
+  },
+  {
+   "id": "her",
+   "who": "N",
+   "start": 65.662,
+   "end": 66.579,
+   "text": "THEN HE LOOKED AT HER."
+  },
+  {
+   "id": "worth",
+   "who": "N",
+   "start": 67.179,
+   "end": 69.291,
+   "text": "HE DECIDED SOME THINGS WERE WORTH [r]$10[/r]."
+  },
+  {
+   "id": "love",
+   "who": "N",
+   "start": 69.891,
+   "end": 70.546,
+   "text": "\u201cI [g]LOVE[/g] IT!\u201d"
+  }
+ ]
+}

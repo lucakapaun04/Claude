@@ -1,0 +1,339 @@
+{
+ "duration": 73.5,
+ "vo": [
+  {
+   "id": "rule",
+   "who": "N",
+   "pause": 0.1,
+   "cards": [
+    [
+     "In this town, every time you tell a lie,",
+     "IN THIS TOWN, EVERY TIME YOU TELL A [r]LIE[/r]\u2026"
+    ],
+    [
+     "ten dollars magically disappear from your bank account.",
+     "[r]$10[/r] MAGICALLY DISAPPEAR FROM YOUR BANK ACCOUNT."
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Nobody knows why.",
+     "NOBODY KNOWS WHY."
+    ]
+   ]
+  },
+  {
+   "id": "politicians",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Politicians moved away within a week,",
+     "POLITICIANS MOVED AWAY [y]WITHIN A WEEK[/y],"
+    ],
+    [
+     "and the local car dealership went bankrupt by Tuesday.",
+     "AND THE CAR DEALERSHIP WENT [r]BANKRUPT[/r] BY TUESDAY."
+    ]
+   ]
+  },
+  {
+   "id": "jake",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "But one seventeen-year-old boy named Jake",
+     "BUT ONE 17-YEAR-OLD BOY NAMED [y]JAKE[/y]"
+    ],
+    [
+     "figured out how to break the system.",
+     "FIGURED OUT HOW TO [y]BREAK THE SYSTEM[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "mom",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "One morning, his mother asked him",
+     "ONE MORNING, HIS MOM ASKED HIM"
+    ],
+    [
+     "if he had cleaned his room.",
+     "IF HE HAD CLEANED HIS ROOM."
+    ]
+   ]
+  },
+  {
+   "id": "yes",
+   "who": "N",
+   "pause": 0.25,
+   "cards": [
+    [
+     "He said yes.",
+     "HE SAID [g]YES[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "ten1",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Ten dollars disappeared.",
+     "[r]$10[/r] DISAPPEARED."
+    ]
+   ]
+  },
+  {
+   "id": "cleanest",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Then he said his room was",
+     "THEN HE SAID HIS ROOM WAS"
+    ],
+    [
+     "the cleanest room in the entire world.",
+     "THE [y]CLEANEST ROOM[/y] IN THE ENTIRE WORLD."
+    ]
+   ]
+  },
+  {
+   "id": "ten2",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Another ten dollars disappeared.",
+     "ANOTHER [r]$10[/r] DISAPPEARED."
+    ]
+   ]
+  },
+  {
+   "id": "idea",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "That's when he had an idea.",
+     "THAT'S WHEN HE HAD AN [y]IDEA[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "others",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "What if he could make other people lose money instead?",
+     "WHAT IF HE COULD MAKE [y]OTHER PEOPLE[/y] LOSE MONEY INSTEAD?"
+    ]
+   ]
+  },
+  {
+   "id": "bank",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "He walked into the local bank",
+     "HE WALKED INTO THE LOCAL [y]BANK[/y]"
+    ],
+    [
+     "and asked the manager if there were any hidden fees.",
+     "AND ASKED THE MANAGER IF THERE WERE ANY [y]HIDDEN FEES[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "no",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "The manager said no.",
+     "THE MANAGER SAID [g]NO[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "ten3",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Ten dollars disappeared.",
+     "[r]$10[/r] DISAPPEARED."
+    ]
+   ]
+  },
+  {
+   "id": "smiled",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "Jake smiled and started asking more questions.",
+     "JAKE SMILED\u2026 AND STARTED ASKING [y]MORE QUESTIONS[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "three",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Within twenty minutes,",
+     "WITHIN 20 MINUTES,"
+    ],
+    [
+     "the manager had lost three hundred dollars.",
+     "THE MANAGER HAD LOST [r]$300[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "offer",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Desperate to make him leave,",
+     "DESPERATE TO MAKE HIM LEAVE,"
+    ],
+    [
+     "the manager offered Jake five hundred dollars.",
+     "THE MANAGER OFFERED JAKE [g]$500[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "business",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Jake realized he had discovered",
+     "JAKE REALIZED HE HAD DISCOVERED"
+    ],
+    [
+     "the easiest business in the world.",
+     "THE [y]EASIEST BUSINESS[/y] IN THE WORLD."
+    ]
+   ]
+  },
+  {
+   "id": "interviews",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "He started interviewing politicians, salesmen,",
+     "HE STARTED INTERVIEWING [y]POLITICIANS[/y], [y]SALESMEN[/y],"
+    ],
+    [
+     "and even his own teachers.",
+     "AND EVEN HIS OWN [y]TEACHERS[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "richest",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Within three months,",
+     "WITHIN 3 MONTHS,"
+    ],
+    [
+     "he became the richest teenager in town.",
+     "HE BECAME THE [g]RICHEST TEENAGER[/g] IN TOWN."
+    ]
+   ]
+  },
+  {
+   "id": "perfect",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Everything was going perfectly.",
+     "EVERYTHING WAS GOING [g]PERFECTLY[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "haircut",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "Until his girlfriend asked him",
+     "UNTIL HIS GIRLFRIEND ASKED HIM"
+    ],
+    [
+     "if he liked her new haircut.",
+     "IF HE LIKED HER [y]NEW HAIRCUT[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "account",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "Jake looked at his bank account.",
+     "JAKE LOOKED AT HIS BANK ACCOUNT."
+    ]
+   ]
+  },
+  {
+   "id": "her",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "Then he looked at her.",
+     "THEN HE LOOKED AT HER."
+    ]
+   ]
+  },
+  {
+   "id": "worth",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "He decided some things were worth ten dollars.",
+     "HE DECIDED SOME THINGS WERE WORTH [r]$10[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "love",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "I love it!",
+     "\u201cI [g]LOVE[/g] IT!\u201d"
+    ]
+   ]
+  }
+ ]
+}
