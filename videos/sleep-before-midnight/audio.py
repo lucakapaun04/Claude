@@ -219,7 +219,7 @@ HARDCUT = END_KNOCK + 1.6
 def load_vo(path, wet, rsec):
     v, sr = sf.read(path); v = resample_poly(v, SR, sr)[:N]; v = np.pad(v, (0, N - len(v))); v = hp(v, 80)
     return reverb(v, rsec, wet) if wet else v
-voN = load_vo('build/vo_N.wav', .12, 1.4)
+voN = load_vo('build/vo_N.wav', 0, 0)  # dry narrator: no reverb
 vo = voN
 vo = vo / (np.max(np.abs(vo)) + 1e-9) * .8
 envv = lp(np.abs(vo), 6, 1); envv = envv / (envv.max() + 1e-9)
