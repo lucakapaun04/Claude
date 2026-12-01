@@ -1,22 +1,322 @@
 {
-  "duration": 59,
-  "vo": [
-    {"who": "N", "start": 0.10, "cards": [["In this town,", "IN THIS TOWN…"], ["everyone gets free money every morning.", "EVERYONE GETS [y]FREE MONEY[/y] EVERY MORNING."]]},
-    {"who": "N", "start": 3.35, "cards": [["But I only ever got one dollar.", "BUT I ONLY GOT… [s]$1[/s]"]]},
-    {"who": "N", "start": 5.45, "cards": [["My neighbor got ten thousand.", "MY NEIGHBOR GOT [y]$10,000[/y]"]]},
-    {"who": "N", "start": 8.00, "cards": [["Kids laughed at me.", "KIDS [r]LAUGHED[/r] AT ME."], ["They called me, One Dollar Boy.", "THEY CALLED ME… “[s]ONE DOLLAR BOY[/s]”"]]},
-    {"who": "N", "start": 11.70, "cards": [["Every single morning.", "EVERY SINGLE MORNING…"], ["One dollar.", "[s]$1.[/s]"]]},
-    {"who": "N", "start": 15.00, "cards": [["So I saved it.", "SO I [g]SAVED[/g] IT."], ["Every dollar.", "EVERY DOLLAR."]]},
-    {"who": "N", "start": 18.00, "cards": [["Everyone else spent everything.", "EVERYONE ELSE [r]SPENT[/r] EVERYTHING."]]},
-    {"who": "N", "start": 21.60, "cards": [["They never saved.", "THEY NEVER SAVED."], ["Not once.", "NOT ONCE."]]},
-    {"who": "N", "start": 25.00, "cards": [["Then, one morning...", "THEN, ONE MORNING…"]]},
-    {"who": "N", "start": 28.00, "cards": [["I woke up with one million dollars.", "I WOKE UP WITH [y]$1,000,000[/y]"]]},
-    {"who": "N", "start": 32.00, "cards": [["But the town was quiet.", "BUT THE TOWN WAS… QUIET."]]},
-    {"who": "N", "start": 35.00, "cards": [["Everyone else got zero.", "EVERYONE ELSE GOT [s]$0[/s]"]]},
-    {"who": "N", "start": 38.00, "cards": [["Suddenly, everyone wanted my money.", "SUDDENLY, EVERYONE WANTED [y]MY[/y] MONEY."], ["Even the kids who laughed at me.", "EVEN THE KIDS WHO [r]LAUGHED[/r] AT ME."]]},
-    {"who": "N", "start": 42.30, "cards": [["I could keep it all.", "I COULD KEEP IT ALL…"], ["But I didn't.", "…BUT I [g]DIDN'T[/g]."]]},
-    {"who": "N", "start": 45.30, "cards": [["I shared it.", "I [g]SHARED[/g] IT."], ["With everyone.", "WITH [g]EVERYONE[/g]."]]},
-    {"who": "N", "start": 48.60, "cards": [["Then a message appeared above my head.", "THEN A MESSAGE APPEARED ABOVE MY HEAD…"]]},
-    {"who": "S", "start": 52.00, "cards": [["Congratulations.", "CONGRATULATIONS."], ["You were the only person who passed the test.", "YOU WERE THE ONLY PERSON WHO PASSED THE TEST."]], "gap": 0.35}
-  ]
+ "duration": 64,
+ "vo": [
+  {
+   "id": "rule",
+   "who": "N",
+   "pause": 0.08,
+   "cards": [
+    [
+     "In this town, everyone gets free money every morning.",
+     "IN THIS TOWN, EVERYONE GETS [y]FREE MONEY[/y] EVERY MORNING."
+    ]
+   ]
+  },
+  {
+   "id": "one",
+   "who": "N",
+   "cards": [
+    [
+     "But I only ever got one dollar.",
+     "BUT I ONLY GOT\u2026 [s]$1[/s]"
+    ]
+   ]
+  },
+  {
+   "id": "neighbor",
+   "who": "N",
+   "cards": [
+    [
+     "My neighbor got ten thousand.",
+     "MY NEIGHBOR GOT [y]$10,000[/y]"
+    ]
+   ]
+  },
+  {
+   "id": "kids",
+   "who": "N",
+   "cards": [
+    [
+     "Kids laughed at me.",
+     "KIDS [r]LAUGHED[/r] AT ME."
+    ],
+    [
+     "They called me, One Dollar Boy.",
+     "THEY CALLED ME \u201c[s]ONE DOLLAR BOY[/s]\u201d"
+    ]
+   ]
+  },
+  {
+   "id": "cried",
+   "who": "N",
+   "cards": [
+    [
+     "I cried all the way home.",
+     "I [s]CRIED[/s] ALL THE WAY HOME."
+    ]
+   ]
+  },
+  {
+   "id": "every",
+   "who": "N",
+   "cards": [
+    [
+     "Every single morning.",
+     "EVERY SINGLE MORNING\u2026"
+    ],
+    [
+     "One dollar.",
+     "[s]$1.[/s]"
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "who": "N",
+   "cards": [
+    [
+     "So I saved it.",
+     "SO I [g]SAVED[/g] IT."
+    ],
+    [
+     "Every dollar.",
+     "EVERY DOLLAR."
+    ]
+   ]
+  },
+  {
+   "id": "spent",
+   "who": "N",
+   "cards": [
+    [
+     "Everyone else spent everything.",
+     "EVERYONE ELSE [r]SPENT[/r] EVERYTHING."
+    ]
+   ]
+  },
+  {
+   "id": "buys",
+   "who": "N",
+   "cards": [
+    [
+     "My neighbor bought a gold car.",
+     "A [y]GOLD CAR[/y]."
+    ],
+    [
+     "A giant TV.",
+     "A [y]GIANT TV[/y]."
+    ],
+    [
+     "Gold shoes.",
+     "[y]GOLD SHOES[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "never",
+   "who": "N",
+   "cards": [
+    [
+     "They never saved. Not once.",
+     "THEY NEVER SAVED. [r]NOT ONCE.[/r]"
+    ]
+   ]
+  },
+  {
+   "id": "jarlaugh",
+   "who": "N",
+   "cards": [
+    [
+     "They laughed at my jar.",
+     "THEY LAUGHED AT MY [g]JAR[/g]."
+    ],
+    [
+     "Why save? Tomorrow we get more!",
+     "\u201cWHY SAVE? TOMORROW WE GET MORE!\u201d"
+    ]
+   ]
+  },
+  {
+   "id": "days",
+   "who": "N",
+   "cards": [
+    [
+     "One hundred days.",
+     "[g]100[/g] DAYS."
+    ],
+    [
+     "Three hundred days.",
+     "[g]300[/g] DAYS."
+    ]
+   ]
+  },
+  {
+   "id": "morning",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "Then, one morning...",
+     "THEN, ONE MORNING\u2026"
+    ]
+   ]
+  },
+  {
+   "id": "million",
+   "who": "N",
+   "cards": [
+    [
+     "I woke up with one million dollars.",
+     "I WOKE UP WITH [y]$1,000,000[/y]"
+    ]
+   ]
+  },
+  {
+   "id": "check",
+   "who": "N",
+   "cards": [
+    [
+     "I checked again.",
+     "I CHECKED AGAIN\u2026"
+    ],
+    [
+     "One million!",
+     "[y]ONE MILLION![/y]"
+    ]
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "quiet",
+   "who": "N",
+   "pause": 0.8,
+   "cards": [
+    [
+     "But the town was quiet.",
+     "BUT THE TOWN WAS\u2026 QUIET."
+    ]
+   ]
+  },
+  {
+   "id": "zero",
+   "who": "N",
+   "cards": [
+    [
+     "Everyone else got zero.",
+     "EVERYONE ELSE GOT [s]$0[/s]"
+    ]
+   ]
+  },
+  {
+   "id": "noteven",
+   "who": "N",
+   "cards": [
+    [
+     "Not even one dollar.",
+     "NOT EVEN [s]$1[/s]."
+    ]
+   ]
+  },
+  {
+   "id": "want",
+   "who": "N",
+   "cards": [
+    [
+     "Suddenly, everyone wanted my money.",
+     "SUDDENLY, EVERYONE WANTED [y]MY[/y] MONEY."
+    ],
+    [
+     "Even the kids who laughed at me.",
+     "EVEN THE KIDS WHO [r]LAUGHED[/r] AT ME."
+    ]
+   ]
+  },
+  {
+   "id": "gifts",
+   "who": "N",
+   "cards": [
+    [
+     "They brought gifts.",
+     "THEY BROUGHT [y]GIFTS[/y]."
+    ],
+    [
+     "They said sorry.",
+     "THEY SAID [y]SORRY[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "keep",
+   "who": "N",
+   "cards": [
+    [
+     "I could keep it all.",
+     "I COULD KEEP IT ALL\u2026"
+    ],
+    [
+     "But I didn't.",
+     "\u2026BUT I [g]DIDN'T[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "share",
+   "who": "N",
+   "cards": [
+    [
+     "I shared it. With everyone.",
+     "I [g]SHARED[/g] IT. WITH [g]EVERYONE[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "evenhim",
+   "who": "N",
+   "cards": [
+    [
+     "Even with my neighbor.",
+     "EVEN WITH MY [y]NEIGHBOR[/y]."
+    ]
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "message",
+   "who": "N",
+   "pause": 0.55,
+   "cards": [
+    [
+     "Then a message appeared above my head.",
+     "THEN A MESSAGE APPEARED ABOVE MY HEAD\u2026"
+    ]
+   ]
+  },
+  {
+   "id": "system",
+   "who": "S",
+   "pause": 0.9,
+   "cards": [
+    [
+     "Congratulations.",
+     "CONGRATULATIONS."
+    ],
+    [
+     "You were the only person who passed the test.",
+     "YOU WERE THE ONLY PERSON WHO PASSED THE TEST."
+    ]
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "end",
+   "who": "N",
+   "pause": 0.8,
+   "cards": [
+    [
+     "The test was never about money.",
+     "THE TEST WAS NEVER ABOUT [y]MONEY[/y]."
+    ]
+   ]
+  }
+ ]
 }

@@ -1,187 +1,338 @@
 {
- "duration": 59,
+ "duration": 64,
+ "lines": {
+  "rule": 0.08,
+  "one": 2.986,
+  "neighbor": 5.039,
+  "kids": 6.858,
+  "cried": 9.751,
+  "every": 11.421,
+  "save": 13.605,
+  "spent": 15.704,
+  "buys": 17.442,
+  "never": 21.229,
+  "jarlaugh": 22.958,
+  "days": 26.197,
+  "morning": 29.037,
+  "million": 30.338,
+  "check": 33.084,
+  "quiet": 35.718,
+  "zero": 37.182,
+  "noteven": 38.821,
+  "want": 40.238,
+  "gifts": 43.916,
+  "keep": 46.173,
+  "share": 48.331,
+  "evenhim": 49.98,
+  "message": 51.756,
+  "system": 54.541,
+  "end": 59.893
+ },
+ "end": 61.627,
  "cards": [
   {
    "line": 0,
+   "id": "rule",
    "who": "N",
-   "start": 0.1,
-   "end": 0.996,
-   "text": "IN THIS TOWN\u2026"
-  },
-  {
-   "line": 0,
-   "who": "N",
-   "start": 1.096,
-   "end": 3.21,
-   "text": "EVERYONE GETS [y]FREE MONEY[/y] EVERY MORNING."
+   "start": 0.08,
+   "end": 2.646,
+   "text": "IN THIS TOWN, EVERYONE GETS [y]FREE MONEY[/y] EVERY MORNING."
   },
   {
    "line": 1,
+   "id": "one",
    "who": "N",
-   "start": 3.35,
-   "end": 5.124,
+   "start": 2.986,
+   "end": 4.699,
    "text": "BUT I ONLY GOT\u2026 [s]$1[/s]"
   },
   {
    "line": 2,
+   "id": "neighbor",
    "who": "N",
-   "start": 5.45,
-   "end": 7.042,
+   "start": 5.039,
+   "end": 6.518,
    "text": "MY NEIGHBOR GOT [y]$10,000[/y]"
   },
   {
    "line": 3,
+   "id": "kids",
    "who": "N",
-   "start": 8.0,
-   "end": 9.051,
+   "start": 6.858,
+   "end": 7.793,
    "text": "KIDS [r]LAUGHED[/r] AT ME."
   },
   {
    "line": 3,
+   "id": "kids",
    "who": "N",
-   "start": 9.211,
-   "end": 10.826,
-   "text": "THEY CALLED ME\u2026 \u201c[s]ONE DOLLAR BOY[/s]\u201d"
+   "start": 7.913,
+   "end": 9.411,
+   "text": "THEY CALLED ME \u201c[s]ONE DOLLAR BOY[/s]\u201d"
   },
   {
    "line": 4,
+   "id": "cried",
    "who": "N",
-   "start": 11.7,
-   "end": 12.864,
+   "start": 9.751,
+   "end": 11.081,
+   "text": "I [s]CRIED[/s] ALL THE WAY HOME."
+  },
+  {
+   "line": 5,
+   "id": "every",
+   "who": "N",
+   "start": 11.421,
+   "end": 12.44,
    "text": "EVERY SINGLE MORNING\u2026"
   },
   {
-   "line": 4,
+   "line": 5,
+   "id": "every",
    "who": "N",
-   "start": 13.024,
-   "end": 13.801,
+   "start": 12.56,
+   "end": 13.265,
    "text": "[s]$1.[/s]"
   },
   {
-   "line": 5,
+   "line": 6,
+   "id": "save",
    "who": "N",
-   "start": 15.0,
-   "end": 15.987,
+   "start": 13.605,
+   "end": 14.48,
    "text": "SO I [g]SAVED[/g] IT."
   },
   {
-   "line": 5,
+   "line": 6,
+   "id": "save",
    "who": "N",
-   "start": 16.147,
-   "end": 16.96,
+   "start": 14.6,
+   "end": 15.364,
    "text": "EVERY DOLLAR."
   },
   {
-   "line": 6,
+   "line": 7,
+   "id": "spent",
    "who": "N",
-   "start": 18.0,
-   "end": 19.468,
+   "start": 15.704,
+   "end": 17.102,
    "text": "EVERYONE ELSE [r]SPENT[/r] EVERYTHING."
   },
   {
-   "line": 7,
+   "line": 8,
+   "id": "buys",
    "who": "N",
-   "start": 21.6,
-   "end": 22.587,
-   "text": "THEY NEVER SAVED."
-  },
-  {
-   "line": 7,
-   "who": "N",
-   "start": 22.747,
-   "end": 23.486,
-   "text": "NOT ONCE."
+   "start": 17.442,
+   "end": 18.849,
+   "text": "A [y]GOLD CAR[/y]."
   },
   {
    "line": 8,
+   "id": "buys",
    "who": "N",
-   "start": 25.0,
-   "end": 26.087,
-   "text": "THEN, ONE MORNING\u2026"
+   "start": 18.969,
+   "end": 19.972,
+   "text": "A [y]GIANT TV[/y]."
+  },
+  {
+   "line": 8,
+   "id": "buys",
+   "who": "N",
+   "start": 20.092,
+   "end": 20.889,
+   "text": "[y]GOLD SHOES[/y]."
   },
   {
    "line": 9,
+   "id": "never",
    "who": "N",
-   "start": 28.0,
-   "end": 29.884,
-   "text": "I WOKE UP WITH [y]$1,000,000[/y]"
+   "start": 21.229,
+   "end": 22.618,
+   "text": "THEY NEVER SAVED. [r]NOT ONCE.[/r]"
   },
   {
    "line": 10,
+   "id": "jarlaugh",
    "who": "N",
-   "start": 32.0,
-   "end": 33.216,
-   "text": "BUT THE TOWN WAS\u2026 QUIET."
+   "start": 22.958,
+   "end": 24.131,
+   "text": "THEY LAUGHED AT MY [g]JAR[/g]."
+  },
+  {
+   "line": 10,
+   "id": "jarlaugh",
+   "who": "N",
+   "start": 24.251,
+   "end": 25.857,
+   "text": "\u201cWHY SAVE? TOMORROW WE GET MORE!\u201d"
   },
   {
    "line": 11,
+   "id": "days",
    "who": "N",
-   "start": 35.0,
-   "end": 36.406,
-   "text": "EVERYONE ELSE GOT [s]$0[/s]"
+   "start": 26.197,
+   "end": 27.26,
+   "text": "[g]100[/g] DAYS."
+  },
+  {
+   "line": 11,
+   "id": "days",
+   "who": "N",
+   "start": 27.38,
+   "end": 28.417,
+   "text": "[g]300[/g] DAYS."
   },
   {
    "line": 12,
+   "id": "morning",
    "who": "N",
-   "start": 38.0,
-   "end": 40.016,
-   "text": "SUDDENLY, EVERYONE WANTED [y]MY[/y] MONEY."
-  },
-  {
-   "line": 12,
-   "who": "N",
-   "start": 40.176,
-   "end": 41.659,
-   "text": "EVEN THE KIDS WHO [r]LAUGHED[/r] AT ME."
+   "start": 29.037,
+   "end": 29.998,
+   "text": "THEN, ONE MORNING\u2026"
   },
   {
    "line": 13,
+   "id": "million",
    "who": "N",
-   "start": 42.3,
-   "end": 43.349,
-   "text": "I COULD KEEP IT ALL\u2026"
-  },
-  {
-   "line": 13,
-   "who": "N",
-   "start": 43.509,
-   "end": 44.338,
-   "text": "\u2026BUT I [g]DIDN'T[/g]."
+   "start": 30.338,
+   "end": 32.064,
+   "text": "I WOKE UP WITH [y]$1,000,000[/y]"
   },
   {
    "line": 14,
+   "id": "check",
    "who": "N",
-   "start": 45.3,
-   "end": 46.07,
-   "text": "I [g]SHARED[/g] IT."
+   "start": 33.084,
+   "end": 33.958,
+   "text": "I CHECKED AGAIN\u2026"
   },
   {
    "line": 14,
+   "id": "check",
    "who": "N",
-   "start": 46.23,
-   "end": 47.081,
-   "text": "WITH [g]EVERYONE[/g]."
+   "start": 34.078,
+   "end": 34.798,
+   "text": "[y]ONE MILLION![/y]"
   },
   {
    "line": 15,
+   "id": "quiet",
    "who": "N",
-   "start": 48.6,
-   "end": 50.454,
+   "start": 35.718,
+   "end": 36.842,
+   "text": "BUT THE TOWN WAS\u2026 QUIET."
+  },
+  {
+   "line": 16,
+   "id": "zero",
+   "who": "N",
+   "start": 37.182,
+   "end": 38.481,
+   "text": "EVERYONE ELSE GOT [s]$0[/s]"
+  },
+  {
+   "line": 17,
+   "id": "noteven",
+   "who": "N",
+   "start": 38.821,
+   "end": 39.898,
+   "text": "NOT EVEN [s]$1[/s]."
+  },
+  {
+   "line": 18,
+   "id": "want",
+   "who": "N",
+   "start": 40.238,
+   "end": 42.041,
+   "text": "SUDDENLY, EVERYONE WANTED [y]MY[/y] MONEY."
+  },
+  {
+   "line": 18,
+   "id": "want",
+   "who": "N",
+   "start": 42.161,
+   "end": 43.576,
+   "text": "EVEN THE KIDS WHO [r]LAUGHED[/r] AT ME."
+  },
+  {
+   "line": 19,
+   "id": "gifts",
+   "who": "N",
+   "start": 43.916,
+   "end": 44.814,
+   "text": "THEY BROUGHT [y]GIFTS[/y]."
+  },
+  {
+   "line": 19,
+   "id": "gifts",
+   "who": "N",
+   "start": 44.934,
+   "end": 45.833,
+   "text": "THEY SAID [y]SORRY[/y]."
+  },
+  {
+   "line": 20,
+   "id": "keep",
+   "who": "N",
+   "start": 46.173,
+   "end": 47.135,
+   "text": "I COULD KEEP IT ALL\u2026"
+  },
+  {
+   "line": 20,
+   "id": "keep",
+   "who": "N",
+   "start": 47.255,
+   "end": 47.991,
+   "text": "\u2026BUT I [g]DIDN'T[/g]."
+  },
+  {
+   "line": 21,
+   "id": "share",
+   "who": "N",
+   "start": 48.331,
+   "end": 49.56,
+   "text": "I [g]SHARED[/g] IT. WITH [g]EVERYONE[/g]."
+  },
+  {
+   "line": 22,
+   "id": "evenhim",
+   "who": "N",
+   "start": 49.98,
+   "end": 51.086,
+   "text": "EVEN WITH MY [y]NEIGHBOR[/y]."
+  },
+  {
+   "line": 23,
+   "id": "message",
+   "who": "N",
+   "start": 51.756,
+   "end": 53.521,
    "text": "THEN A MESSAGE APPEARED ABOVE MY HEAD\u2026"
   },
   {
-   "line": 16,
+   "line": 24,
+   "id": "system",
    "who": "S",
-   "start": 52.0,
-   "end": 53.581,
+   "start": 54.541,
+   "end": 55.951,
    "text": "CONGRATULATIONS."
   },
   {
-   "line": 16,
+   "line": 24,
+   "id": "system",
    "who": "S",
-   "start": 53.931,
-   "end": 56.566,
+   "start": 56.251,
+   "end": 58.793,
    "text": "YOU WERE THE ONLY PERSON WHO PASSED THE TEST."
+  },
+  {
+   "line": 25,
+   "id": "end",
+   "who": "N",
+   "start": 59.893,
+   "end": 61.507,
+   "text": "THE TEST WAS NEVER ABOUT [y]MONEY[/y]."
   }
  ]
 }

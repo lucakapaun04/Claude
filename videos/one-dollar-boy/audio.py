@@ -4,7 +4,7 @@ import json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve, resample_poly
 
 SR = 48000
-DUR = 59.0
+DUR = 64.0
 N = int(SR * DUR)
 rng = np.random.default_rng(7)
 tl = json.load(open('src/timeline_out.json'))
@@ -159,82 +159,93 @@ def chime(fs=(1046, 1318, 1568, 2093)):
 def vwoom():
     t = T(1.0); f = 400 * np.exp(-t * 3) + 40; ph = 2 * np.pi * np.cumsum(f) / SR; return np.sin(ph) * np.exp(-t * 1.5) * .7 + whoosh(1.0, 3000, 200) * .4
 
+
+L = tl['lines']; CARDS = tl['cards']
+def C(i, n=0): return [c for c in CARDS if c['id'] == i][n]['start']
+ids = list(L); nxt = lambda i: L[ids[ids.index(i) + 1]] if ids.index(i) + 1 < len(ids) else DUR
 # ---------------- SFX
-sfx.add(chime((784, 988, 1175, 1568)), 0.02, .7)
-for j in range(9): sfx.add(kaching(), .25 + j * .22 + .35, .45, pan=rng.uniform(-.6, .6))
-for n, at, p in (('cheer1', .9, -.4), ('cheer2', 1.3, .4), ('cheer3', 1.8, -.2), ('cheer4', 2.3, .3)): sfx.add(clip(n), at, .45, pan=p)
-sfx.add(murmur(3.3) * 2.5, 0.2, .5)
-sfx.add(whoosh(.3, 500, 4000), 3.5, .3)
-sfx.add(piano(1046, 1.5) * .6, 4.75, .55)            # sad little plink
-sfx.add(whoosh(.35, 400, 6000), 5.4, .45); sfx.add(kaching(1.2), 5.6, .6); sfx.add(clip('richlaugh'), 7.05, .55, pan=-.2)
-for n, at, p in (('kidlaugh1', 8.05, -.5), ('kidlaugh2', 8.35, .5), ('kidlaugh3', 8.8, 0), ('kidtease', 9.25, .3), ('kidlaugh1', 10.3, .5), ('kidlaugh2', 10.7, -.4)): sfx.add(reverb(clip(n), .8, .25), at, .4, pan=p)
-sfx.add(trombone(), 10.0, .5)
-for n in range(18):
-    at = 11.7 + n / 5.5
-    if at < 15: sfx.add(piano(1046, .6) * .5, at, .35)
-sfx.add(bp(noise(.4), 1500, 7000) * np.sin(np.pi * T(.4) / .4) * .3, 15.1, .6)
-sfx.add(click(3800, .08, 1.5), 16.2, .5)
-for i, at in enumerate((18.0, 19.2, 20.4)):
-    sfx.add(kaching(), at + .05, .55); sfx.add(whoosh(.55, 3000, 300), at + .4, .4)
-sfx.add(bonk(), 21.2, .5)
-t = 21.6
-while t < 23.4: sfx.add(click(2200, .03), t, .25); t += .12
-for k in range(8): sfx.add(click(4000 + k * 200, .04, 1.2), 21.7 + k * .2, .25)
-for k in range(10): sfx.add(footstep(), 23.45 + k * .16, .3, pan=rng.uniform(-.5, .5))
-sfx.add(hp(noise(2.0), 5000) * np.linspace(0, 1, int(SR * 2.0)) ** 2 * .3, 25.5, .6)   # shimmer rise
-sfx.add(clip('gasp'), 27.4, .3)
-sfx.add(boom(2.5, 90, 30), 28.0, .7); sfx.add(slot_jingle(), 28.05, .4); sfx.add(shimmer(2.5), 28.0, .6)
-for k in range(6): sfx.add(click(1500 + k * 300, .05, 1.0), 28.1 + k * .07, .3, pan=rng.uniform(-.7, .7))
-sfx.add(lp(noise(3.0), 600) * .3, 32.0, .5)
-tb = T(.3); sfx.add(np.sin(2 * np.pi * (3000 + 800 * np.sin(2 * np.pi * 14 * tb)) * tb) * np.exp(-tb * 8) * .2, 32.6, .6)
-sfx.add(scratch(), 34.95, .6)
-for at in (35.0, 36.0, 37.0): sfx.add(bonk(), at, .7); sfx.add(whoosh(.2, 800, 6000), at - .12, .25)
-sfx.add(whoosh(.3, 3000, 500), 37.35, .3); sfx.add(click(2500, .05, 1.3), 37.85, .45)
-for k in range(24): sfx.add(footstep(), 38.0 + k * .07 + rng.uniform(0, .04), .35, pan=rng.uniform(-.7, .7))
-for n, at, p in (('please1', 39.0, -.4), ('please2', 39.4, .5), ('please3', 39.9, -.1), ('please4', 40.6, .4), ('please5', 41.2, -.5), ('please1', 41.7, .3)): sfx.add(clip(n), at, .32, pan=p)
-for k in range(4): sfx.add(thump(110, .2), 40.4 + k * .18, .5)
-sfx.add(piano(523, 3.0) + piano(659, 3.0) + piano(784, 3.0), 43.9, .35)
-sfx.add(whoosh(.5, 300, 5000), 45.25, .45)
-for i in range(13): sfx.add(kaching(.8), 45.7 + i * .07, .22, pan=rng.uniform(-.7, .7))
-for n, at, p in (('cheer2', 45.9, -.4), ('cheer1', 46.2, .5), ('cheer4', 46.6, 0), ('cheer3', 47.1, -.3), ('cheer1', 47.6, .3)): sfx.add(clip(n), at, .4, pan=p)
-sfx.add(vwoom(), 48.6, .7)
+sfx.add(chime((784, 988, 1175, 1568)), 0.0, .7)
+for j in range(9): sfx.add(kaching(), .15 + j * .2 + .3, .4, pan=rng.uniform(-.6, .6))
+for n, at, p in (('cheer1', .7, -.4), ('cheer2', 1.1, .4), ('cheer3', 1.6, -.2), ('cheer4', 2.1, .3)): sfx.add(clip(n), at, .4, pan=p)
+sfx.add(murmur(2.9) * 2.5, 0.1, .45)
+sfx.add(whoosh(.25, 500, 4000), L['one'] + .15, .3)
+sfx.add(piano(1046, 1.5) * .6, L['one'] + 1.3, .55)
+sfx.add(whoosh(.3, 400, 6000), L['neighbor'] - .05, .45); sfx.add(kaching(1.2), L['neighbor'] + .1, .6); sfx.add(clip('richlaugh'), L['neighbor'] + 1.1, .5, pan=-.2)
+k0 = L['kids']
+for n, dt, p in (('kidlaugh1', .05, -.5), ('kidlaugh2', .3, .5), ('kidlaugh3', .7, 0), ('kidtease', C('kids', 1) - k0 + .1, .3), ('kidlaugh1', 2.2, .5)): sfx.add(reverb(clip(n), .8, .25), k0 + dt, .38, pan=p)
+sfx.add(trombone(), C('kids', 1) + .6, .45)
+for k in range(5): sfx.add(footstep(), L['cried'] + .1 + k * .3, .2)
+for n in range(14):
+    at = L['every'] + n / 6.5
+    if at < L['save']: sfx.add(piano(1046, .5) * .5, at, .32)
+sfx.add(bp(noise(.4), 1500, 7000) * np.sin(np.pi * T(.4) / .4) * .3, L['save'] + .05, .6)
+sfx.add(click(3800, .08, 1.5), C('save', 1) - .1, .5)
+for k in range(8): sfx.add(footstep(), L['spent'] + k * .17, .25, pan=rng.uniform(-.5, .5))
+sfx.add(whoosh(.8, 3000, 300), L['spent'] + .3, .3)
+for i in range(3):
+    at = C('buys', i); sfx.add(kaching(), at + .03, .55); sfx.add(whoosh(.45, 3000, 300), at + .3, .35)
+sfx.add(bonk(), C('buys', 2) + .8, .5)
+sfx.add(whoosh(.3, 6000, 800), L['never'] + .85, .3); sfx.add(kaching(1.2), L['never'] + 1.2, .5)
+for n, dt, p in (('kidlaugh2', .1, .4), ('richlaugh', .4, -.2), ('kidlaugh3', .9, .5)): sfx.add(clip(n), L['jarlaugh'] + dt, .4, pan=p)
+t = L['days']
+while t < L['morning'] - .3: sfx.add(click(2200, .03), t, .22); t += .1
+for k in range(10): sfx.add(click(4000 + k * 150, .04, 1.2), L['days'] + .1 + k * .2, .22)
+sfx.add(hp(noise(1.2), 5000) * np.linspace(0, 1, int(SR * 1.2)) ** 2 * .3, L['morning'], .6)
+sfx.add(clip('gasp'), L['million'] - .3, .3)
+M = L['million']
+sfx.add(boom(2.5, 90, 30), M, .7); sfx.add(slot_jingle(), M + .05, .4); sfx.add(shimmer(2.5), M, .6)
+for k in range(6): sfx.add(click(1500 + k * 300, .05, 1.0), M + .1 + k * .07, .3, pan=rng.uniform(-.7, .7))
+sfx.add(whoosh(.25, 600, 4000), C('check', 1) - .1, .3); sfx.add(kaching(1.3), C('check', 1), .6); sfx.add(clip('cheer2'), C('check', 1) + .15, .35)
+sfx.add(lp(noise(2.0), 600) * .3, L['quiet'], .5)
+tb = T(.3); sfx.add(np.sin(2 * np.pi * (3000 + 800 * np.sin(2 * np.pi * 14 * tb)) * tb) * np.exp(-tb * 8) * .2, L['quiet'] + .5, .6)
+sfx.add(scratch(), L['zero'] - .05, .55)
+half = (nxt('zero') - L['zero']) / 2
+for at in (L['zero'], L['zero'] + half, L['noteven']): sfx.add(bonk(), at, .65); sfx.add(whoosh(.2, 800, 6000), at - .12, .22)
+sfx.add(whoosh(.3, 3000, 500), L['noteven'] + .15, .3); sfx.add(click(2500, .05, 1.3), L['noteven'] + .6, .45)
+for k in range(22): sfx.add(footstep(), L['want'] + k * .065 + rng.uniform(0, .04), .33, pan=rng.uniform(-.7, .7))
+for n, dt, p in (('please1', .8, -.4), ('please2', 1.2, .5), ('please3', 1.7, -.1), ('please4', 2.4, .4), ('please5', 3.0, -.5)): sfx.add(clip(n), L['want'] + dt, .3, pan=p)
+for k in range(4): sfx.add(thump(110, .2), L['want'] + 2.0 + k * .16, .45)
+sfx.add(shimmer(1.0) * .6, L['gifts'], .4)
+sfx.add(piano(523, 3.0) + piano(659, 3.0) + piano(784, 3.0), C('keep', 1), .35)
+sfx.add(whoosh(.45, 300, 5000), L['share'] - .05, .45)
+for i in range(13): sfx.add(kaching(.8), L['share'] + .3 + i * .06, .22, pan=rng.uniform(-.7, .7))
+for n, dt, p in (('cheer2', .4, -.4), ('cheer1', .7, .5), ('cheer4', 1.1, 0), ('cheer3', 1.6, -.3), ('cheer1', 2.2, .3)): sfx.add(clip(n), L['share'] + dt, .38, pan=p)
+sfx.add(vwoom(), L['message'], .7)
 hum = lambda d: (np.sin(2 * np.pi * 55 * T(d)) + .5 * np.sin(2 * np.pi * 110 * T(d))) * .25 * np.minimum(1, T(d) / .6)
-sfx.add(hum(3.4), 48.7, .5)
-sfx.add(shimmer(2.0), 49.6, .5)
-sfx.add(chime(), 52.0, .8); sfx.add(boom(2.5, 60, 30), 52.0, .4)
-sfx.add(shimmer(3.0), 54.0, .5)
+sfx.add(hum(L['system'] - L['message']), L['message'] + .1, .5)
+sfx.add(shimmer(2.0), L['message'] + .8, .5)
+sfx.add(chime(), L['system'], .8); sfx.add(boom(2.5, 60, 30), L['system'], .4)
+sfx.add(shimmer(3.0), C('system', 1) + .2, .5)
+sfx.add(chime((523, 659, 784, 1046)), L['end'] + .1, .4)
 
 # ---------------- music
-C3, D3, E3, F3, G3, A3, B3 = 130.8, 146.8, 164.8, 174.6, 196.0, 220.0, 246.9
 CH = {'C': [261.6, 329.6, 392.0, 523.3], 'G': [196.0, 293.7, 392.0, 493.9], 'Am': [220.0, 329.6, 440.0, 523.3], 'F': [174.6, 261.6, 349.2, 440.0]}
-beat = 60 / 112
-t = 0.0; seq = ['C', 'G', 'Am', 'F']
-while t < 3.3:
+seq = ['C', 'G', 'Am', 'F']
+beat = 60 / 120; t = 0.0
+while t < L['one'] - .1:
     ch = CH[seq[int(t / (beat * 2)) % 4]]; strum(ch, t, music, .3, True); strum(ch, t + beat * .5, music, .18, False); t += beat
-# sad ukulele 5.45 - 15
-beat2 = 60 / 84; t = 5.45; seq2 = ['Am', 'F', 'C', 'G']
-while t < 14.9:
-    ch = CH[seq2[int((t - 5.45) / (beat2 * 2)) % 4]]; strum(ch, t, music, .18, True); t += beat2
-# hopeful piano 15 - 25 with soft beat
-beat3 = 60 / 96; t = 15.0; i = 0
-while t < 24.9:
+beat2 = 60 / 92; t = L['neighbor']; seq2 = ['Am', 'F', 'C', 'G']
+while t < L['save'] - .1:
+    ch = CH[seq2[int((t - L['neighbor']) / (beat2 * 2)) % 4]]; strum(ch, t, music, .18, True); t += beat2
+beat3 = 60 / 104; t = L['save']; i = 0
+while t < L['morning'] - .1:
     ch = CH[seq[(i // 2) % 4]]
     if i % 2 == 0: music.add(sum(piano(f, 2.0) for f in ch[:3]) * .5, t, .3); music.add(thump(55, .3), t, .5)
     music.add(piano(ch[i % 3 + 1] * 2, 1.0) * .5, t + beat3 * .5, .2)
     if i % 2 == 1: music.add(bp(noise(.15), 800, 5000) * np.exp(-T(.15) * 30), t, .25)
     t += beat3; i += 1
-# jackpot orchestra 28 - 32
-for k, (at, ch) in enumerate(((28.0, 'C'), (28.6, 'C'), (29.4, 'F'), (30.2, 'G'), (31.0, 'C'))):
-    x = pad([f / 2 for f in CH[ch]] + CH[ch], .9 if k < 4 else 1.4, 3500, .006); music.add(x * 1.2, at, .32)
-music.add(boom(1.5, 70, 40), 29.4, .4); music.add(boom(1.5, 70, 40), 31.0, .5)
-# tense strings 38 - 45
-tt = T(7.0); trem = (1 + .5 * np.sin(2 * np.pi * 9 * tt))
-music.add(pad([A3 / 2, C3, E3, A3], 7.0, 1200) * trem, 38.0, .45)
-# uplifting 45.3 - 48.6 and choir from 52
-for at, ch in ((45.3, 'C'), (46.1, 'G'), (46.9, 'Am'), (47.7, 'F')):
-    music.add(pad([f / 2 for f in CH[ch]] + CH[ch], 1.0, 2800), at, .5); strum(CH[ch], at, music, .3)
-music.add(choir([261.6, 329.6, 392.0], 3.4), 48.6, .2)
-music.add(choir([261.6, 329.6, 392.0, 523.3], 7.0), 52.0, .4); music.add(pad([65.4, 130.8, 196.0], 7.0, 900), 52.0, .45)
+for k, (dt, ch) in enumerate(((0, 'C'), (.6, 'C'), (1.3, 'F'), (2.0, 'G'), (2.8, 'C'), (3.6, 'G'), (4.3, 'C'))):
+    if M + dt < L['quiet'] - .3:
+        x = pad([f / 2 for f in CH[ch]] + CH[ch], .8 if k < 6 else 1.2, 3500, .006); music.add(x * 1.2, M + dt, .32)
+music.add(boom(1.5, 70, 40), M + 1.3, .35)
+dur = L['share'] - L['want']; tt = T(dur); trem = (1 + .5 * np.sin(2 * np.pi * 9 * tt))
+music.add(pad([110, 130.8, 164.8, 220], dur, 1200) * trem, L['want'], .45)
+step = (L['message'] - L['share']) / 4
+for k, ch in enumerate(('C', 'G', 'Am', 'F')):
+    at = L['share'] + k * step; music.add(pad([f / 2 for f in CH[ch]] + CH[ch], step + .1, 2800), at, .5); strum(CH[ch], at, music, .3)
+music.add(choir([261.6, 329.6, 392.0], L['system'] - L['message'] + .2), L['message'], .2)
+fin = DUR - L['system']
+music.add(choir([261.6, 329.6, 392.0, 523.3], fin), L['system'], .4); music.add(pad([65.4, 130.8, 196.0], fin, 900), L['system'], .45)
 
 # ---------------- voice + mix
 def load_vo(path, wet, rsec):
@@ -246,10 +257,10 @@ vo = voN + voS * 1.1
 vo = vo / (np.max(np.abs(vo)) + 1e-9) * .8
 envv = lp(np.abs(vo), 6, 1); envv = envv / (envv.max() + 1e-9)
 duck = 1 - .65 * np.clip(envv * 3, 0, 1)
-bed = (music.st() * duck[:, None] * .55 + sfx.st() * (1 - .3 * np.clip(envv * 3, 0, 1))[:, None] * .7) * .5
+bed = (music.st() * duck[:, None] * .55 + sfx.st() * (1 - .3 * np.clip(envv * 3, 0, 1))[:, None] * .7) * .7
 mix = bed + np.stack([vo, vo], 1)
-fade = np.ones(N); i0 = int(57.8 * SR); fade[i0:] = np.linspace(1, 0, N - i0) ** 1.5; mix *= fade[:, None]
-mix = np.tanh(mix * 1.1) / np.tanh(1.1); mix /= np.max(np.abs(mix)) / .95
+fade = np.ones(N); i0 = int((DUR - 1.3) * SR); fade[i0:] = np.linspace(1, 0, N - i0) ** 1.5; mix *= fade[:, None]
+mix /= np.max(np.abs(mix)) / .95  # no saturation: loudnorm handles peaks
 sf.write('build/mix.wav', mix.astype(np.float32), SR)
 sf.write('build/bed.wav', bed.astype(np.float32), SR); sf.write('build/vomix.wav', vo.astype(np.float32), SR)
 print('mix ok')
