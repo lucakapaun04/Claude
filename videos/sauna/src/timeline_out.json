@@ -1,0 +1,445 @@
+{
+ "end": 62.094,
+ "lines": {
+  "hook": 0.2,
+  "found": 3.661,
+  "frame": 7.12,
+  "congrats1": 8.941,
+  "coop": 10.126,
+  "warm": 12.228,
+  "insul": 14.84,
+  "foil": 17.575,
+  "wood": 21.415,
+  "roof": 25.116,
+  "problem": 27.211,
+  "cold": 28.329,
+  "stove": 29.67,
+  "stones": 32.289,
+  "benches": 34.957,
+  "stuffy": 38.338,
+  "vents": 39.851,
+  "air": 44.195,
+  "door": 45.84,
+  "light": 49.527,
+  "water": 53.294,
+  "congrats2": 57.048,
+  "reveal": 58.335,
+  "outro": 59.825
+ },
+ "cards": [
+  {
+   "id": "hook",
+   "start": 0.2,
+   "end": 0.875,
+   "text": "Here's how to build"
+  },
+  {
+   "id": "hook",
+   "start": 0.875,
+   "end": 1.995,
+   "text": "a tiny [y]wooden house[/y]"
+  },
+  {
+   "id": "hook",
+   "start": 1.995,
+   "end": 2.89,
+   "text": "that's way too [r]hot[/r]"
+  },
+  {
+   "id": "hook",
+   "start": 2.89,
+   "end": 3.401,
+   "text": "to live in."
+  },
+  {
+   "id": "found",
+   "start": 3.661,
+   "end": 3.906,
+   "text": "First,"
+  },
+  {
+   "id": "found",
+   "start": 3.906,
+   "end": 4.821,
+   "text": "pour a solid, flat"
+  },
+  {
+   "id": "found",
+   "start": 4.821,
+   "end": 5.511,
+   "text": "[y]foundation,[/y]"
+  },
+  {
+   "id": "found",
+   "start": 5.511,
+   "end": 6.98,
+   "text": "so nothing rots or sinks."
+  },
+  {
+   "id": "frame",
+   "start": 7.12,
+   "end": 8.035,
+   "text": "Then, build a simple"
+  },
+  {
+   "id": "frame",
+   "start": 8.035,
+   "end": 8.681,
+   "text": "[y]wooden frame.[/y]"
+  },
+  {
+   "id": "congrats1",
+   "start": 8.941,
+   "end": 9.986,
+   "text": "Congratulations."
+  },
+  {
+   "id": "coop",
+   "start": 10.126,
+   "end": 10.981,
+   "text": "You've built a very"
+  },
+  {
+   "id": "coop",
+   "start": 10.981,
+   "end": 11.968,
+   "text": "expensive [y]chicken coop.[/y]"
+  },
+  {
+   "id": "warm",
+   "start": 12.228,
+   "end": 13.155,
+   "text": "But this room needs"
+  },
+  {
+   "id": "warm",
+   "start": 13.155,
+   "end": 13.728,
+   "text": "to stay warm."
+  },
+  {
+   "id": "warm",
+   "start": 13.728,
+   "end": 14.7,
+   "text": "Like, [r]really[/r] warm."
+  },
+  {
+   "id": "insul",
+   "start": 14.84,
+   "end": 15.76,
+   "text": "So stuff the walls"
+  },
+  {
+   "id": "insul",
+   "start": 15.76,
+   "end": 16.58,
+   "text": "and the ceiling"
+  },
+  {
+   "id": "insul",
+   "start": 16.58,
+   "end": 17.435,
+   "text": "with thick [y]insulation.[/y]"
+  },
+  {
+   "id": "foil",
+   "start": 17.575,
+   "end": 18.69,
+   "text": "Then cover it with"
+  },
+  {
+   "id": "foil",
+   "start": 18.69,
+   "end": 19.38,
+   "text": "a shiny [b]foil[/b] layer,"
+  },
+  {
+   "id": "foil",
+   "start": 19.38,
+   "end": 20.568,
+   "text": "so the steam can't sneak"
+  },
+  {
+   "id": "foil",
+   "start": 20.568,
+   "end": 21.275,
+   "text": "into the walls."
+  },
+  {
+   "id": "wood",
+   "start": 21.415,
+   "end": 22.21,
+   "text": "Now line everything"
+  },
+  {
+   "id": "wood",
+   "start": 22.21,
+   "end": 22.845,
+   "text": "with [y]soft wood,[/y]"
+  },
+  {
+   "id": "wood",
+   "start": 22.845,
+   "end": 24.07,
+   "text": "because it doesn't get"
+  },
+  {
+   "id": "wood",
+   "start": 24.07,
+   "end": 24.976,
+   "text": "too hot to touch."
+  },
+  {
+   "id": "roof",
+   "start": 25.116,
+   "end": 25.536,
+   "text": "Add a [y]roof,[/y]"
+  },
+  {
+   "id": "roof",
+   "start": 25.536,
+   "end": 26.951,
+   "text": "so the [b]rain[/b] stays outside."
+  },
+  {
+   "id": "problem",
+   "start": 27.211,
+   "end": 28.189,
+   "text": "But there's a [r]problem.[/r]"
+  },
+  {
+   "id": "cold",
+   "start": 28.329,
+   "end": 29.53,
+   "text": "It's still [b]freezing[/b] in here."
+  },
+  {
+   "id": "stove",
+   "start": 29.67,
+   "end": 30.515,
+   "text": "So bring in a [y]stove,[/y]"
+  },
+  {
+   "id": "stove",
+   "start": 30.515,
+   "end": 31.341,
+   "text": "and pile heavy"
+  },
+  {
+   "id": "stove",
+   "start": 31.341,
+   "end": 32.149,
+   "text": "[y]stones[/y] on top."
+  },
+  {
+   "id": "stones",
+   "start": 32.289,
+   "end": 33.024,
+   "text": "The stones soak up"
+  },
+  {
+   "id": "stones",
+   "start": 33.024,
+   "end": 33.419,
+   "text": "the [r]heat,[/r]"
+  },
+  {
+   "id": "stones",
+   "start": 33.419,
+   "end": 34.118,
+   "text": "and keep it"
+  },
+  {
+   "id": "stones",
+   "start": 34.118,
+   "end": 34.817,
+   "text": "for a long time."
+  },
+  {
+   "id": "benches",
+   "start": 34.957,
+   "end": 35.967,
+   "text": "Hot air [r]rises.[/r]"
+  },
+  {
+   "id": "benches",
+   "start": 35.967,
+   "end": 36.852,
+   "text": "So build the [y]benches[/y]"
+  },
+  {
+   "id": "benches",
+   "start": 36.852,
+   "end": 37.242,
+   "text": "up high,"
+  },
+  {
+   "id": "benches",
+   "start": 37.242,
+   "end": 38.078,
+   "text": "where it's hottest."
+  },
+  {
+   "id": "stuffy",
+   "start": 38.338,
+   "end": 39.082,
+   "text": "But now the air"
+  },
+  {
+   "id": "stuffy",
+   "start": 39.082,
+   "end": 39.711,
+   "text": "gets [r]stuffy.[/r]"
+  },
+  {
+   "id": "vents",
+   "start": 39.851,
+   "end": 41.068,
+   "text": "So add a [b]vent[/b] down low,"
+  },
+  {
+   "id": "vents",
+   "start": 41.068,
+   "end": 41.891,
+   "text": "next to the stove,"
+  },
+  {
+   "id": "vents",
+   "start": 41.891,
+   "end": 42.706,
+   "text": "and another one"
+  },
+  {
+   "id": "vents",
+   "start": 42.706,
+   "end": 43.06,
+   "text": "[r]up high,[/r]"
+  },
+  {
+   "id": "vents",
+   "start": 43.06,
+   "end": 44.055,
+   "text": "on the opposite wall."
+  },
+  {
+   "id": "air",
+   "start": 44.195,
+   "end": 44.83,
+   "text": "[b]Fresh air in.[/b]"
+  },
+  {
+   "id": "air",
+   "start": 44.83,
+   "end": 45.7,
+   "text": "[r]Stale air out.[/r]"
+  },
+  {
+   "id": "door",
+   "start": 45.84,
+   "end": 46.634,
+   "text": "Add a small [y]door[/y]"
+  },
+  {
+   "id": "door",
+   "start": 46.634,
+   "end": 47.575,
+   "text": "that opens [y]outwards,[/y]"
+  },
+  {
+   "id": "door",
+   "start": 47.575,
+   "end": 48.605,
+   "text": "so nobody ever"
+  },
+  {
+   "id": "door",
+   "start": 48.605,
+   "end": 49.387,
+   "text": "gets stuck inside."
+  },
+  {
+   "id": "light",
+   "start": 49.527,
+   "end": 50.767,
+   "text": "Add a dim, [y]warm light,[/y]"
+  },
+  {
+   "id": "light",
+   "start": 50.767,
+   "end": 51.685,
+   "text": "because nobody wants"
+  },
+  {
+   "id": "light",
+   "start": 51.685,
+   "end": 52.572,
+   "text": "to sweat under"
+  },
+  {
+   "id": "light",
+   "start": 52.572,
+   "end": 53.034,
+   "text": "an [r]office lamp.[/r]"
+  },
+  {
+   "id": "water",
+   "start": 53.294,
+   "end": 54.03,
+   "text": "Finally, grab"
+  },
+  {
+   "id": "water",
+   "start": 54.03,
+   "end": 54.754,
+   "text": "a wooden bucket,"
+  },
+  {
+   "id": "water",
+   "start": 54.754,
+   "end": 55.842,
+   "text": "and splash some [b]water[/b]"
+  },
+  {
+   "id": "water",
+   "start": 55.842,
+   "end": 56.748,
+   "text": "on the hot stones."
+  },
+  {
+   "id": "congrats2",
+   "start": 57.048,
+   "end": 58.195,
+   "text": "And congratulations."
+  },
+  {
+   "id": "reveal",
+   "start": 58.335,
+   "end": 59.146,
+   "text": "You've just built"
+  },
+  {
+   "id": "reveal",
+   "start": 59.146,
+   "end": 59.525,
+   "text": "a [y]SAUNA.[/y]"
+  },
+  {
+   "id": "outro",
+   "start": 59.825,
+   "end": 60.497,
+   "text": "Now sit down,"
+  },
+  {
+   "id": "outro",
+   "start": 60.497,
+   "end": 60.89,
+   "text": "relax,"
+  },
+  {
+   "id": "outro",
+   "start": 60.89,
+   "end": 61.894,
+   "text": "and try [r]not to melt.[/r]"
+  }
+ ]
+}

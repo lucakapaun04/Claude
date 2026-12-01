@@ -1,0 +1,28 @@
+{
+ "vo": [
+  {"id": "hook", "say": "Here's how to build a tiny wooden house that's way too hot to live in.", "cards": ["Here's how to build", "a tiny [y]wooden house[/y]", "that's way too [r]hot[/r]", "to live in."]},
+  {"id": "found", "pause": 0.26, "say": "First, pour a solid, flat foundation, so nothing rots or sinks.", "cards": ["First,", "pour a solid, flat", "[y]foundation,[/y]", "so nothing rots or sinks."]},
+  {"id": "frame", "say": "Then, build a simple wooden frame.", "cards": ["Then, build a simple", "[y]wooden frame.[/y]"]},
+  {"id": "congrats1", "pause": 0.26, "say": "Congratulations.", "cards": ["Congratulations."]},
+  {"id": "coop", "say": "You've built a very expensive chicken coop.", "cards": ["You've built a very", "expensive [y]chicken coop.[/y]"]},
+  {"id": "warm", "pause": 0.26, "say": "But this room needs to stay warm. Like, really warm.", "cards": ["But this room needs", "to stay warm.", "Like, [r]really[/r] warm."]},
+  {"id": "insul", "say": "So stuff the walls and the ceiling with thick insulation.", "cards": ["So stuff the walls", "and the ceiling", "with thick [y]insulation.[/y]"]},
+  {"id": "foil", "say": "Then cover it with a shiny foil layer, so the steam can't sneak into the walls.", "cards": ["Then cover it with", "a shiny [b]foil[/b] layer,", "so the steam can't sneak", "into the walls."]},
+  {"id": "wood", "say": "Now line everything with soft wood, because it doesn't get too hot to touch.", "cards": ["Now line everything", "with [y]soft wood,[/y]", "because it doesn't get", "too hot to touch."]},
+  {"id": "roof", "say": "Add a roof, so the rain stays outside.", "cards": ["Add a [y]roof,[/y]", "so the [b]rain[/b] stays outside."]},
+  {"id": "problem", "pause": 0.26, "say": "But there's a problem.", "cards": ["But there's a [r]problem.[/r]"]},
+  {"id": "cold", "say": "It's still freezing in here.", "cards": ["It's still [b]freezing[/b] in here."]},
+  {"id": "stove", "say": "So bring in a stove, and pile heavy stones on top.", "cards": ["So bring in a [y]stove,[/y]", "and pile heavy", "[y]stones[/y] on top."]},
+  {"id": "stones", "say": "The stones soak up the heat, and keep it for a long time.", "cards": ["The stones soak up", "the [r]heat,[/r]", "and keep it", "for a long time."]},
+  {"id": "benches", "say": "Hot air rises. So build the benches up high, where it's hottest.", "cards": ["Hot air [r]rises.[/r]", "So build the [y]benches[/y]", "up high,", "where it's hottest."]},
+  {"id": "stuffy", "pause": 0.26, "say": "But now the air gets stuffy.", "cards": ["But now the air", "gets [r]stuffy.[/r]"]},
+  {"id": "vents", "say": "So add a vent down low, next to the stove, and another one up high, on the opposite wall.", "cards": ["So add a [b]vent[/b] down low,", "next to the stove,", "and another one", "[r]up high,[/r]", "on the opposite wall."]},
+  {"id": "air", "say": "Fresh air in. Stale air out.", "cards": ["[b]Fresh air in.[/b]", "[r]Stale air out.[/r]"]},
+  {"id": "door", "say": "Add a small door that opens outwards, so nobody ever gets stuck inside.", "cards": ["Add a small [y]door[/y]", "that opens [y]outwards,[/y]", "so nobody ever", "gets stuck inside."]},
+  {"id": "light", "say": "Add a dim, warm light, because nobody wants to sweat under an office lamp.", "cards": ["Add a dim, [y]warm light,[/y]", "because nobody wants", "to sweat under", "an [r]office lamp.[/r]"]},
+  {"id": "water", "pause": 0.26, "say": "Finally, grab a wooden bucket, and splash some water on the hot stones.", "cards": ["Finally, grab", "a wooden bucket,", "and splash some [b]water[/b]", "on the hot stones."]},
+  {"id": "congrats2", "pause": 0.3, "say": "And congratulations.", "cards": ["And congratulations."]},
+  {"id": "reveal", "say": "You've just built a sauna.", "cards": ["You've just built", "a [y]SAUNA.[/y]"]},
+  {"id": "outro", "pause": 0.3, "say": "Now sit down, relax, and try not to melt.", "cards": ["Now sit down,", "relax,", "and try [r]not to melt.[/r]"]}
+ ]
+}
