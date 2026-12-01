@@ -1,0 +1,584 @@
+{
+ "end": 88.865,
+ "lines": {
+  "hook": 0.2,
+  "found": 6.691,
+  "wall": 8.888,
+  "congrats1": 12.023,
+  "roll": 13.208,
+  "roof": 15.323,
+  "notany": 16.591,
+  "dome": 17.741,
+  "start": 19.994,
+  "problem1": 22.366,
+  "thrust": 23.484,
+  "thick": 26.88,
+  "arches": 29.335,
+  "heavy": 33.347,
+  "lighter": 35.547,
+  "pumice": 40.658,
+  "whystop": 43.189,
+  "thinner": 44.317,
+  "coffers": 46.662,
+  "better": 51.097,
+  "problem2": 54.789,
+  "light": 56.093,
+  "oculus": 58.158,
+  "skylight": 63.212,
+  "rain": 66.972,
+  "drain": 69.467,
+  "finish": 71.559,
+  "congrats2": 77.268,
+  "reveal": 78.555,
+  "legacy": 80.1,
+  "outro": 86.016
+ },
+ "cards": [
+  {
+   "id": "hook",
+   "start": 0.2,
+   "end": 1.075,
+   "text": "Here's how to build"
+  },
+  {
+   "id": "hook",
+   "start": 1.075,
+   "end": 2.29,
+   "text": "a [y]GIGANTIC[/y] Roman temple,"
+  },
+  {
+   "id": "hook",
+   "start": 2.29,
+   "end": 3.705,
+   "text": "without modern [r]machinery,[/r]"
+  },
+  {
+   "id": "hook",
+   "start": 3.705,
+   "end": 5.015,
+   "text": "reinforced [r]concrete,[/r]"
+  },
+  {
+   "id": "hook",
+   "start": 5.015,
+   "end": 6.431,
+   "text": "or a single [r]steel[/r] support."
+  },
+  {
+   "id": "found",
+   "start": 6.691,
+   "end": 6.951,
+   "text": "First,"
+  },
+  {
+   "id": "found",
+   "start": 6.951,
+   "end": 7.896,
+   "text": "build a massive"
+  },
+  {
+   "id": "found",
+   "start": 7.896,
+   "end": 8.748,
+   "text": "[y]circular foundation.[/y]"
+  },
+  {
+   "id": "wall",
+   "start": 8.888,
+   "end": 9.608,
+   "text": "Then, construct"
+  },
+  {
+   "id": "wall",
+   "start": 9.608,
+   "end": 10.533,
+   "text": "a cylindrical wall"
+  },
+  {
+   "id": "wall",
+   "start": 10.533,
+   "end": 11.763,
+   "text": "almost [y]6 meters[/y] thick."
+  },
+  {
+   "id": "congrats1",
+   "start": 12.023,
+   "end": 13.068,
+   "text": "Congratulations."
+  },
+  {
+   "id": "roll",
+   "start": 13.208,
+   "end": 13.983,
+   "text": "You've built a giant"
+  },
+  {
+   "id": "roll",
+   "start": 13.983,
+   "end": 15.063,
+   "text": "concrete [y]toilet roll.[/y]"
+  },
+  {
+   "id": "roof",
+   "start": 15.323,
+   "end": 16.143,
+   "text": "But now you need"
+  },
+  {
+   "id": "roof",
+   "start": 16.143,
+   "end": 16.451,
+   "text": "a [y]roof.[/y]"
+  },
+  {
+   "id": "notany",
+   "start": 16.591,
+   "end": 17.601,
+   "text": "And not just any roof."
+  },
+  {
+   "id": "dome",
+   "start": 17.741,
+   "end": 18.429,
+   "text": "You want a dome"
+  },
+  {
+   "id": "dome",
+   "start": 18.429,
+   "end": 19.854,
+   "text": "over [y]43 meters[/y] wide."
+  },
+  {
+   "id": "start",
+   "start": 19.994,
+   "end": 20.819,
+   "text": "So you start building"
+  },
+  {
+   "id": "start",
+   "start": 20.819,
+   "end": 22.126,
+   "text": "a [y]curved[/y] concrete structure."
+  },
+  {
+   "id": "problem1",
+   "start": 22.366,
+   "end": 23.344,
+   "text": "But there's a [r]problem.[/r]"
+  },
+  {
+   "id": "thrust",
+   "start": 23.484,
+   "end": 24.329,
+   "text": "The weight of the dome"
+  },
+  {
+   "id": "thrust",
+   "start": 24.329,
+   "end": 25.499,
+   "text": "[r]pushes[/r] against the walls,"
+  },
+  {
+   "id": "thrust",
+   "start": 25.499,
+   "end": 26.74,
+   "text": "trying to force them [r]apart.[/r]"
+  },
+  {
+   "id": "thick",
+   "start": 26.88,
+   "end": 27.741,
+   "text": "That's why you made"
+  },
+  {
+   "id": "thick",
+   "start": 27.741,
+   "end": 28.28,
+   "text": "those walls"
+  },
+  {
+   "id": "thick",
+   "start": 28.28,
+   "end": 29.195,
+   "text": "[g]ridiculously thick.[/g]"
+  },
+  {
+   "id": "arches",
+   "start": 29.335,
+   "end": 30.511,
+   "text": "You also incorporate"
+  },
+  {
+   "id": "arches",
+   "start": 30.511,
+   "end": 31.14,
+   "text": "[y]hidden arches[/y]"
+  },
+  {
+   "id": "arches",
+   "start": 31.14,
+   "end": 32.323,
+   "text": "to distribute the loads"
+  },
+  {
+   "id": "arches",
+   "start": 32.323,
+   "end": 33.107,
+   "text": "around openings."
+  },
+  {
+   "id": "heavy",
+   "start": 33.347,
+   "end": 33.647,
+   "text": "Great."
+  },
+  {
+   "id": "heavy",
+   "start": 33.647,
+   "end": 34.603,
+   "text": "But your dome is still"
+  },
+  {
+   "id": "heavy",
+   "start": 34.603,
+   "end": 35.407,
+   "text": "incredibly [r]heavy.[/r]"
+  },
+  {
+   "id": "lighter",
+   "start": 35.547,
+   "end": 36.727,
+   "text": "So, as you build higher,"
+  },
+  {
+   "id": "lighter",
+   "start": 36.727,
+   "end": 37.617,
+   "text": "you gradually replace"
+  },
+  {
+   "id": "lighter",
+   "start": 37.617,
+   "end": 38.882,
+   "text": "the [r]heavy stones[/r]"
+  },
+  {
+   "id": "lighter",
+   "start": 38.882,
+   "end": 39.447,
+   "text": "in your concrete"
+  },
+  {
+   "id": "lighter",
+   "start": 39.447,
+   "end": 40.518,
+   "text": "with [g]lighter materials.[/g]"
+  },
+  {
+   "id": "pumice",
+   "start": 40.658,
+   "end": 41.666,
+   "text": "Near the top, you use"
+  },
+  {
+   "id": "pumice",
+   "start": 41.666,
+   "end": 42.939,
+   "text": "lightweight [y]volcanic rock.[/y]"
+  },
+  {
+   "id": "whystop",
+   "start": 43.189,
+   "end": 44.177,
+   "text": "But why stop there?"
+  },
+  {
+   "id": "thinner",
+   "start": 44.317,
+   "end": 44.979,
+   "text": "Make the dome"
+  },
+  {
+   "id": "thinner",
+   "start": 44.979,
+   "end": 45.916,
+   "text": "progressively [g]thinner[/g]"
+  },
+  {
+   "id": "thinner",
+   "start": 45.916,
+   "end": 46.522,
+   "text": "as it rises."
+  },
+  {
+   "id": "coffers",
+   "start": 46.662,
+   "end": 47.082,
+   "text": "Then create"
+  },
+  {
+   "id": "coffers",
+   "start": 47.082,
+   "end": 48.149,
+   "text": "[y]recessed squares[/y]"
+  },
+  {
+   "id": "coffers",
+   "start": 48.149,
+   "end": 48.762,
+   "text": "on the inside,"
+  },
+  {
+   "id": "coffers",
+   "start": 48.762,
+   "end": 49.856,
+   "text": "removing even more"
+  },
+  {
+   "id": "coffers",
+   "start": 49.856,
+   "end": 50.957,
+   "text": "unnecessary material."
+  },
+  {
+   "id": "better",
+   "start": 51.097,
+   "end": 51.962,
+   "text": "Now your ceiling looks"
+  },
+  {
+   "id": "better",
+   "start": 51.962,
+   "end": 53.057,
+   "text": "considerably [g]better,[/g]"
+  },
+  {
+   "id": "better",
+   "start": 53.057,
+   "end": 53.588,
+   "text": "and weighs"
+  },
+  {
+   "id": "better",
+   "start": 53.588,
+   "end": 54.529,
+   "text": "considerably [g]less.[/g]"
+  },
+  {
+   "id": "problem2",
+   "start": 54.789,
+   "end": 55.953,
+   "text": "But there's another [r]problem.[/r]"
+  },
+  {
+   "id": "light",
+   "start": 56.093,
+   "end": 57.031,
+   "text": "Your enormous temple"
+  },
+  {
+   "id": "light",
+   "start": 57.031,
+   "end": 58.018,
+   "text": "needs natural [y]light.[/y]"
+  },
+  {
+   "id": "oculus",
+   "start": 58.158,
+   "end": 59.093,
+   "text": "So instead of completely"
+  },
+  {
+   "id": "oculus",
+   "start": 59.093,
+   "end": 60.033,
+   "text": "closing the dome,"
+  },
+  {
+   "id": "oculus",
+   "start": 60.033,
+   "end": 61.383,
+   "text": "leave a [y]circular opening[/y]"
+  },
+  {
+   "id": "oculus",
+   "start": 61.383,
+   "end": 62.183,
+   "text": "approximately"
+  },
+  {
+   "id": "oculus",
+   "start": 62.183,
+   "end": 63.072,
+   "text": "[y]9 meters[/y] wide."
+  },
+  {
+   "id": "skylight",
+   "start": 63.212,
+   "end": 64.407,
+   "text": "You've just reduced"
+  },
+  {
+   "id": "skylight",
+   "start": 64.407,
+   "end": 65.197,
+   "text": "its weight even further,"
+  },
+  {
+   "id": "skylight",
+   "start": 65.197,
+   "end": 66.28,
+   "text": "and created a natural"
+  },
+  {
+   "id": "skylight",
+   "start": 66.28,
+   "end": 66.732,
+   "text": "[y]skylight.[/y]"
+  },
+  {
+   "id": "rain",
+   "start": 66.972,
+   "end": 67.432,
+   "text": "Of course,"
+  },
+  {
+   "id": "rain",
+   "start": 67.432,
+   "end": 68.657,
+   "text": "[b]rain[/b] can now fall"
+  },
+  {
+   "id": "rain",
+   "start": 68.657,
+   "end": 69.327,
+   "text": "directly inside."
+  },
+  {
+   "id": "drain",
+   "start": 69.467,
+   "end": 70.061,
+   "text": "So provide"
+  },
+  {
+   "id": "drain",
+   "start": 70.061,
+   "end": 70.804,
+   "text": "[y]drainage holes[/y]"
+  },
+  {
+   "id": "drain",
+   "start": 70.804,
+   "end": 71.299,
+   "text": "in the floor."
+  },
+  {
+   "id": "finish",
+   "start": 71.559,
+   "end": 72.049,
+   "text": "Finally, add"
+  },
+  {
+   "id": "finish",
+   "start": 72.049,
+   "end": 73.174,
+   "text": "[y]16[/y] enormous"
+  },
+  {
+   "id": "finish",
+   "start": 73.174,
+   "end": 74.159,
+   "text": "granite columns,"
+  },
+  {
+   "id": "finish",
+   "start": 74.159,
+   "end": 75.192,
+   "text": "a monumental entrance,"
+  },
+  {
+   "id": "finish",
+   "start": 75.192,
+   "end": 75.886,
+   "text": "and beautiful"
+  },
+  {
+   "id": "finish",
+   "start": 75.886,
+   "end": 77.008,
+   "text": "[y]marble[/y] decorations."
+  },
+  {
+   "id": "congrats2",
+   "start": 77.268,
+   "end": 78.415,
+   "text": "And congratulations."
+  },
+  {
+   "id": "reveal",
+   "start": 78.555,
+   "end": 79.18,
+   "text": "You've just built"
+  },
+  {
+   "id": "reveal",
+   "start": 79.18,
+   "end": 79.84,
+   "text": "the [y]PANTHEON.[/y]"
+  },
+  {
+   "id": "legacy",
+   "start": 80.1,
+   "end": 81.145,
+   "text": "A building that has survived"
+  },
+  {
+   "id": "legacy",
+   "start": 81.145,
+   "end": 82.75,
+   "text": "for nearly [y]2,000 years,[/y]"
+  },
+  {
+   "id": "legacy",
+   "start": 82.75,
+   "end": 83.655,
+   "text": "with the [y]largest[/y]"
+  },
+  {
+   "id": "legacy",
+   "start": 83.655,
+   "end": 84.965,
+   "text": "unreinforced concrete dome"
+  },
+  {
+   "id": "legacy",
+   "start": 84.965,
+   "end": 85.756,
+   "text": "in the world."
+  },
+  {
+   "id": "outro",
+   "start": 86.016,
+   "end": 86.506,
+   "text": "Apparently,"
+  },
+  {
+   "id": "outro",
+   "start": 86.506,
+   "end": 87.316,
+   "text": "the Romans knew"
+  },
+  {
+   "id": "outro",
+   "start": 87.316,
+   "end": 87.596,
+   "text": "a thing or two"
+  },
+  {
+   "id": "outro",
+   "start": 87.596,
+   "end": 88.665,
+   "text": "about [y]construction.[/y]"
+  }
+ ]
+}

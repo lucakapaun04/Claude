@@ -1,0 +1,10 @@
+{
+  "name": "pantheon",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@fontsource/bebas-neue": "^5.1.0",
+    "@fontsource/montserrat": "^5.1.0",
+    "three": "^0.170.0"
+  }
+}
