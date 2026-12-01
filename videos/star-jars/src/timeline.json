@@ -1,0 +1,327 @@
+{
+ "duration": 64.9,
+ "vo": [
+  {
+   "id": "star",
+   "who": "N",
+   "pause": 0.1,
+   "cards": [
+    [
+     "In this town, every night at exactly midnight,",
+     "IN THIS TOWN, EVERY NIGHT AT EXACTLY [y]MIDNIGHT[/y],"
+    ],
+    [
+     "one star falls from the sky.",
+     "[y]ONE STAR[/y] FALLS FROM THE SKY."
+    ]
+   ]
+  },
+  {
+   "id": "nobody",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Nobody has ever found where it lands.",
+     "[r]NOBODY[/r] HAS EVER FOUND WHERE IT LANDS."
+    ]
+   ]
+  },
+  {
+   "id": "meteor",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "People say it's just a meteor.",
+     "PEOPLE SAY IT'S JUST A [s]METEOR[/s]."
+    ]
+   ]
+  },
+  {
+   "id": "promise",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "My grandma says it's a promise.",
+     "[y]MY GRANDMA[/y] SAYS IT'S A [y]PROMISE[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "mia",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "My name is Mia,",
+     "[y]MY NAME[/y] IS [y]MIA[/y],"
+    ],
+    [
+     "and last night, I saw one fall behind the old forest.",
+     "AND LAST NIGHT, I SAW ONE FALL BEHIND THE [g]OLD FOREST[/g]."
+    ]
+   ]
+  },
+  {
+   "id": "flash",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "So I grabbed my flashlight,",
+     "SO I GRABBED MY [y]FLASHLIGHT[/y],"
+    ],
+    [
+     "and I followed it.",
+     "AND I FOLLOWED IT."
+    ]
+   ]
+  },
+  {
+   "id": "silent",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "The trees were silent.",
+     "THE TREES WERE [s]SILENT[/s]."
+    ],
+    [
+     "The air was warm.",
+     "THE AIR WAS [y]WARM[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "light",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "And then, I saw a light.",
+     "AND THEN, I SAW [y]A LIGHT[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "tree",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "In the middle of the forest stood a tree I had never seen before.",
+     "IN THE MIDDLE OF THE FOREST STOOD A TREE I HAD [y]NEVER SEEN[/y] BEFORE."
+    ]
+   ]
+  },
+  {
+   "id": "glowing",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Its branches were glowing.",
+     "ITS BRANCHES WERE [y]GLOWING[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "jars",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Hanging from every branch were glass jars.",
+     "HANGING FROM EVERY BRANCH WERE [y]GLASS JARS[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "thousands",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Thousands of them.",
+     "[y]THOUSANDS[/y] OF THEM."
+    ]
+   ]
+  },
+  {
+   "id": "inside",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "And inside every jar...",
+     "AND INSIDE EVERY JAR..."
+    ],
+    [
+     "was a star.",
+     "WAS [y]A STAR[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "footsteps",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "Then I heard footsteps behind me.",
+     "THEN I HEARD [r]FOOTSTEPS[/r] BEHIND ME."
+    ]
+   ]
+  },
+  {
+   "id": "grandma",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "It was my grandma.",
+     "IT WAS [y]MY GRANDMA[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "surprised",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "She wasn't surprised to see me.",
+     "SHE [y]WASN'T SURPRISED[/y] TO SEE ME."
+    ]
+   ]
+  },
+  {
+   "id": "wish",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "She smiled and said,",
+     "SHE SMILED AND SAID,"
+    ],
+    [
+     "every star is a wish someone in this town made.",
+     "EVERY STAR IS [y]A WISH[/y] SOMEONE IN THIS TOWN MADE."
+    ]
+   ]
+  },
+  {
+   "id": "home",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "And when the wish comes true,",
+     "AND WHEN THE WISH [g]COMES TRUE[/g],"
+    ],
+    [
+     "the star comes back home.",
+     "THE STAR COMES [y]BACK HOME[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "oldest",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "She walked to the oldest branch",
+     "SHE WALKED TO THE [y]OLDEST BRANCH[/y]"
+    ],
+    [
+     "and took down a tiny jar.",
+     "AND TOOK DOWN A [y]TINY JAR[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "name",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "It had my name on it.",
+     "IT HAD [y]MY NAME[/y] ON IT."
+    ]
+   ]
+  },
+  {
+   "id": "born",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Inside was the star from the night I was born.",
+     "INSIDE WAS THE STAR FROM THE NIGHT [y]I WAS BORN[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "eleven",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "My grandma made that wish eleven years ago.",
+     "[y]MY GRANDMA[/y] MADE THAT WISH [y]11 YEARS[/y] AGO."
+    ]
+   ]
+  },
+  {
+   "id": "never",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "She never told me what it was.",
+     "SHE [r]NEVER TOLD[/r] ME WHAT IT WAS."
+    ]
+   ]
+  },
+  {
+   "id": "empty",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "But tonight, she gave me an empty jar.",
+     "BUT TONIGHT, SHE GAVE ME AN [y]EMPTY JAR[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "turn",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "And told me it's my turn.",
+     "AND TOLD ME IT'S [y]MY TURN[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "wishyou",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "So if you see a star fall tonight...",
+     "SO IF YOU SEE A STAR FALL TONIGHT\u2026"
+    ],
+    [
+     "make a wish.",
+     "[y]MAKE A WISH.[/y]"
+    ]
+   ]
+  }
+ ]
+}

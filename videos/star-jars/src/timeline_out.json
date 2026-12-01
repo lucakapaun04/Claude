@@ -1,0 +1,279 @@
+{
+ "duration": 64.9,
+ "lines": {
+  "star": 0.1,
+  "nobody": 4.338,
+  "meteor": 6.347,
+  "promise": 8.268,
+  "mia": 10.266,
+  "flash": 14.296,
+  "silent": 16.777,
+  "light": 19.214,
+  "tree": 20.822,
+  "glowing": 23.982,
+  "jars": 25.538,
+  "thousands": 27.885,
+  "inside": 29.408,
+  "footsteps": 31.779,
+  "grandma": 33.623,
+  "surprised": 35.062,
+  "wish": 36.853,
+  "home": 40.61,
+  "oldest": 43.429,
+  "name": 46.432,
+  "born": 48.034,
+  "eleven": 50.661,
+  "never": 53.353,
+  "empty": 55.138,
+  "turn": 57.414,
+  "wishyou": 59.258
+ },
+ "end": 61.521,
+ "cards": [
+  {
+   "id": "star",
+   "who": "N",
+   "start": 0.1,
+   "end": 2.18,
+   "text": "IN THIS TOWN, EVERY NIGHT AT EXACTLY [y]MIDNIGHT[/y],"
+  },
+  {
+   "id": "star",
+   "who": "N",
+   "start": 2.23,
+   "end": 3.988,
+   "text": "[y]ONE STAR[/y] FALLS FROM THE SKY."
+  },
+  {
+   "id": "nobody",
+   "who": "N",
+   "start": 4.338,
+   "end": 6.047,
+   "text": "[r]NOBODY[/r] HAS EVER FOUND WHERE IT LANDS."
+  },
+  {
+   "id": "meteor",
+   "who": "N",
+   "start": 6.347,
+   "end": 7.818,
+   "text": "PEOPLE SAY IT'S JUST A [s]METEOR[/s]."
+  },
+  {
+   "id": "promise",
+   "who": "N",
+   "start": 8.268,
+   "end": 9.816,
+   "text": "[y]MY GRANDMA[/y] SAYS IT'S A [y]PROMISE[/y]."
+  },
+  {
+   "id": "mia",
+   "who": "N",
+   "start": 10.266,
+   "end": 11.141,
+   "text": "[y]MY NAME[/y] IS [y]MIA[/y],"
+  },
+  {
+   "id": "mia",
+   "who": "N",
+   "start": 11.191,
+   "end": 13.946,
+   "text": "AND LAST NIGHT, I SAW ONE FALL BEHIND THE [g]OLD FOREST[/g]."
+  },
+  {
+   "id": "flash",
+   "who": "N",
+   "start": 14.296,
+   "end": 15.491,
+   "text": "SO I GRABBED MY [y]FLASHLIGHT[/y],"
+  },
+  {
+   "id": "flash",
+   "who": "N",
+   "start": 15.541,
+   "end": 16.377,
+   "text": "AND I FOLLOWED IT."
+  },
+  {
+   "id": "silent",
+   "who": "N",
+   "start": 16.777,
+   "end": 17.732,
+   "text": "THE TREES WERE [s]SILENT[/s]."
+  },
+  {
+   "id": "silent",
+   "who": "N",
+   "start": 17.782,
+   "end": 18.764,
+   "text": "THE AIR WAS [y]WARM[/y]."
+  },
+  {
+   "id": "light",
+   "who": "N",
+   "start": 19.214,
+   "end": 20.422,
+   "text": "AND THEN, I SAW [y]A LIGHT[/y]."
+  },
+  {
+   "id": "tree",
+   "who": "N",
+   "start": 20.822,
+   "end": 23.632,
+   "text": "IN THE MIDDLE OF THE FOREST STOOD A TREE I HAD [y]NEVER SEEN[/y] BEFORE."
+  },
+  {
+   "id": "glowing",
+   "who": "N",
+   "start": 23.982,
+   "end": 25.238,
+   "text": "ITS BRANCHES WERE [y]GLOWING[/y]."
+  },
+  {
+   "id": "jars",
+   "who": "N",
+   "start": 25.538,
+   "end": 27.535,
+   "text": "HANGING FROM EVERY BRANCH WERE [y]GLASS JARS[/y]."
+  },
+  {
+   "id": "thousands",
+   "who": "N",
+   "start": 27.885,
+   "end": 28.908,
+   "text": "[y]THOUSANDS[/y] OF THEM."
+  },
+  {
+   "id": "inside",
+   "who": "N",
+   "start": 29.408,
+   "end": 30.568,
+   "text": "AND INSIDE EVERY JAR..."
+  },
+  {
+   "id": "inside",
+   "who": "N",
+   "start": 30.618,
+   "end": 31.379,
+   "text": "WAS [y]A STAR[/y]."
+  },
+  {
+   "id": "footsteps",
+   "who": "N",
+   "start": 31.779,
+   "end": 33.273,
+   "text": "THEN I HEARD [r]FOOTSTEPS[/r] BEHIND ME."
+  },
+  {
+   "id": "grandma",
+   "who": "N",
+   "start": 33.623,
+   "end": 34.712,
+   "text": "IT WAS [y]MY GRANDMA[/y]."
+  },
+  {
+   "id": "surprised",
+   "who": "N",
+   "start": 35.062,
+   "end": 36.503,
+   "text": "SHE [y]WASN'T SURPRISED[/y] TO SEE ME."
+  },
+  {
+   "id": "wish",
+   "who": "N",
+   "start": 36.853,
+   "end": 37.878,
+   "text": "SHE SMILED AND SAID,"
+  },
+  {
+   "id": "wish",
+   "who": "N",
+   "start": 37.928,
+   "end": 40.16,
+   "text": "EVERY STAR IS [y]A WISH[/y] SOMEONE IN THIS TOWN MADE."
+  },
+  {
+   "id": "home",
+   "who": "N",
+   "start": 40.61,
+   "end": 41.665,
+   "text": "AND WHEN THE WISH [g]COMES TRUE[/g],"
+  },
+  {
+   "id": "home",
+   "who": "N",
+   "start": 41.715,
+   "end": 43.029,
+   "text": "THE STAR COMES [y]BACK HOME[/y]."
+  },
+  {
+   "id": "oldest",
+   "who": "N",
+   "start": 43.429,
+   "end": 44.924,
+   "text": "SHE WALKED TO THE [y]OLDEST BRANCH[/y]"
+  },
+  {
+   "id": "oldest",
+   "who": "N",
+   "start": 44.974,
+   "end": 46.032,
+   "text": "AND TOOK DOWN A [y]TINY JAR[/y]."
+  },
+  {
+   "id": "name",
+   "who": "N",
+   "start": 46.432,
+   "end": 47.584,
+   "text": "IT HAD [y]MY NAME[/y] ON IT."
+  },
+  {
+   "id": "born",
+   "who": "N",
+   "start": 48.034,
+   "end": 50.311,
+   "text": "INSIDE WAS THE STAR FROM THE NIGHT [y]I WAS BORN[/y]."
+  },
+  {
+   "id": "eleven",
+   "who": "N",
+   "start": 50.661,
+   "end": 52.853,
+   "text": "[y]MY GRANDMA[/y] MADE THAT WISH [y]11 YEARS[/y] AGO."
+  },
+  {
+   "id": "never",
+   "who": "N",
+   "start": 53.353,
+   "end": 54.738,
+   "text": "SHE [r]NEVER TOLD[/r] ME WHAT IT WAS."
+  },
+  {
+   "id": "empty",
+   "who": "N",
+   "start": 55.138,
+   "end": 56.914,
+   "text": "BUT TONIGHT, SHE GAVE ME AN [y]EMPTY JAR[/y]."
+  },
+  {
+   "id": "turn",
+   "who": "N",
+   "start": 57.414,
+   "end": 58.658,
+   "text": "AND TOLD ME IT'S [y]MY TURN[/y]."
+  },
+  {
+   "id": "wishyou",
+   "who": "N",
+   "start": 59.258,
+   "end": 60.763,
+   "text": "SO IF YOU SEE A STAR FALL TONIGHT\u2026"
+  },
+  {
+   "id": "wishyou",
+   "who": "N",
+   "start": 60.813,
+   "end": 61.521,
+   "text": "[y]MAKE A WISH.[/y]"
+  }
+ ]
+}
