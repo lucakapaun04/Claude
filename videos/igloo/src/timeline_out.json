@@ -1,0 +1,452 @@
+{
+ "end": 60.617,
+ "lines": {
+  "snow": 0.2,
+  "blocks": 4.851,
+  "circle": 9.226,
+  "spiral": 12.754,
+  "congrats1": 16.56,
+  "bowl": 17.745,
+  "problem": 19.431,
+  "close": 21.769,
+  "key": 25.99,
+  "strong": 28.885,
+  "gaps": 31.669,
+  "door": 34.792,
+  "trap": 37.22,
+  "bench": 40.77,
+  "lamp": 44.7,
+  "vent": 49.526,
+  "congrats2": 53.025,
+  "reveal": 54.312,
+  "outro": 55.803
+ },
+ "cards": [
+  {
+   "id": "snow",
+   "start": 0.2,
+   "end": 1.39,
+   "text": "First, find snow"
+  },
+  {
+   "id": "snow",
+   "start": 1.39,
+   "end": 2.415,
+   "text": "that's packed [y]really hard.[/y]"
+  },
+  {
+   "id": "snow",
+   "start": 2.415,
+   "end": 3.336,
+   "text": "If you can stand on it"
+  },
+  {
+   "id": "snow",
+   "start": 3.336,
+   "end": 4.175,
+   "text": "without sinking,"
+  },
+  {
+   "id": "snow",
+   "start": 4.175,
+   "end": 4.711,
+   "text": "it's [g]perfect.[/g]"
+  },
+  {
+   "id": "blocks",
+   "start": 4.851,
+   "end": 5.464,
+   "text": "Cut it into"
+  },
+  {
+   "id": "blocks",
+   "start": 5.464,
+   "end": 6.531,
+   "text": "big [y]blocks[/y] with a saw."
+  },
+  {
+   "id": "blocks",
+   "start": 6.531,
+   "end": 7.08,
+   "text": "They're lighter"
+  },
+  {
+   "id": "blocks",
+   "start": 7.08,
+   "end": 7.676,
+   "text": "than you'd think,"
+  },
+  {
+   "id": "blocks",
+   "start": 7.676,
+   "end": 8.473,
+   "text": "because snow is"
+  },
+  {
+   "id": "blocks",
+   "start": 8.473,
+   "end": 9.086,
+   "text": "mostly [b]air.[/b]"
+  },
+  {
+   "id": "circle",
+   "start": 9.226,
+   "end": 10.155,
+   "text": "Then, draw a [y]circle[/y]"
+  },
+  {
+   "id": "circle",
+   "start": 10.155,
+   "end": 10.736,
+   "text": "in the snow,"
+  },
+  {
+   "id": "circle",
+   "start": 10.736,
+   "end": 11.751,
+   "text": "about [y]3 meters[/y] wide."
+  },
+  {
+   "id": "circle",
+   "start": 11.751,
+   "end": 12.614,
+   "text": "That's your floor."
+  },
+  {
+   "id": "spiral",
+   "start": 12.754,
+   "end": 13.609,
+   "text": "Now stack the blocks"
+  },
+  {
+   "id": "spiral",
+   "start": 13.609,
+   "end": 14.474,
+   "text": "in a [y]spiral,[/y]"
+  },
+  {
+   "id": "spiral",
+   "start": 14.474,
+   "end": 15.263,
+   "text": "each row leaning"
+  },
+  {
+   "id": "spiral",
+   "start": 15.263,
+   "end": 16.3,
+   "text": "a little more [y]inwards.[/y]"
+  },
+  {
+   "id": "congrats1",
+   "start": 16.56,
+   "end": 17.605,
+   "text": "Congratulations."
+  },
+  {
+   "id": "bowl",
+   "start": 17.745,
+   "end": 18.49,
+   "text": "You've built"
+  },
+  {
+   "id": "bowl",
+   "start": 18.49,
+   "end": 19.171,
+   "text": "a very [b]cold bowl.[/b]"
+  },
+  {
+   "id": "problem",
+   "start": 19.431,
+   "end": 20.336,
+   "text": "But there's a [r]problem.[/r]"
+  },
+  {
+   "id": "problem",
+   "start": 20.336,
+   "end": 21.008,
+   "text": "How do you put"
+  },
+  {
+   "id": "problem",
+   "start": 21.008,
+   "end": 21.629,
+   "text": "a [r]roof[/r] on that?"
+  },
+  {
+   "id": "close",
+   "start": 21.769,
+   "end": 22.174,
+   "text": "You don't."
+  },
+  {
+   "id": "close",
+   "start": 22.174,
+   "end": 23.319,
+   "text": "Just keep [y]spiraling,[/y]"
+  },
+  {
+   "id": "close",
+   "start": 23.319,
+   "end": 24.288,
+   "text": "and the walls lean in"
+  },
+  {
+   "id": "close",
+   "start": 24.288,
+   "end": 25.044,
+   "text": "until they close"
+  },
+  {
+   "id": "close",
+   "start": 25.044,
+   "end": 25.85,
+   "text": "all by themselves."
+  },
+  {
+   "id": "key",
+   "start": 25.99,
+   "end": 26.57,
+   "text": "The last block"
+  },
+  {
+   "id": "key",
+   "start": 26.57,
+   "end": 27.325,
+   "text": "goes on [y]top,[/y]"
+  },
+  {
+   "id": "key",
+   "start": 27.325,
+   "end": 28.313,
+   "text": "and [g]locks[/g] everything"
+  },
+  {
+   "id": "key",
+   "start": 28.313,
+   "end": 28.745,
+   "text": "in place."
+  },
+  {
+   "id": "strong",
+   "start": 28.885,
+   "end": 29.467,
+   "text": "Don't worry,"
+  },
+  {
+   "id": "strong",
+   "start": 29.467,
+   "end": 30.165,
+   "text": "it won't [r]collapse.[/r]"
+  },
+  {
+   "id": "strong",
+   "start": 30.165,
+   "end": 30.84,
+   "text": "It's [g]strong enough[/g]"
+  },
+  {
+   "id": "strong",
+   "start": 30.84,
+   "end": 31.529,
+   "text": "to stand on."
+  },
+  {
+   "id": "gaps",
+   "start": 31.669,
+   "end": 32.644,
+   "text": "Now fill every gap"
+  },
+  {
+   "id": "gaps",
+   "start": 32.644,
+   "end": 33.364,
+   "text": "with loose snow,"
+  },
+  {
+   "id": "gaps",
+   "start": 33.364,
+   "end": 34.652,
+   "text": "so the [b]wind[/b] can't get in."
+  },
+  {
+   "id": "door",
+   "start": 34.792,
+   "end": 35.25,
+   "text": "For the door,"
+  },
+  {
+   "id": "door",
+   "start": 35.25,
+   "end": 35.809,
+   "text": "dig a [y]tunnel[/y]"
+  },
+  {
+   "id": "door",
+   "start": 35.809,
+   "end": 36.397,
+   "text": "that starts"
+  },
+  {
+   "id": "door",
+   "start": 36.397,
+   "end": 37.08,
+   "text": "[y]below[/y] the floor."
+  },
+  {
+   "id": "trap",
+   "start": 37.22,
+   "end": 38.215,
+   "text": "[b]Cold air sinks,[/b]"
+  },
+  {
+   "id": "trap",
+   "start": 38.215,
+   "end": 38.952,
+   "text": "so it stays down"
+  },
+  {
+   "id": "trap",
+   "start": 38.952,
+   "end": 39.493,
+   "text": "in the tunnel,"
+  },
+  {
+   "id": "trap",
+   "start": 39.493,
+   "end": 40.63,
+   "text": "and not inside with you."
+  },
+  {
+   "id": "bench",
+   "start": 40.77,
+   "end": 41.459,
+   "text": "Build a raised"
+  },
+  {
+   "id": "bench",
+   "start": 41.459,
+   "end": 42.725,
+   "text": "snow [y]bench[/y] to sleep on,"
+  },
+  {
+   "id": "bench",
+   "start": 42.725,
+   "end": 43.735,
+   "text": "because the [r]warm air[/r]"
+  },
+  {
+   "id": "bench",
+   "start": 43.735,
+   "end": 44.56,
+   "text": "collects up high."
+  },
+  {
+   "id": "lamp",
+   "start": 44.7,
+   "end": 46.04,
+   "text": "Light a small [y]lamp[/y] inside."
+  },
+  {
+   "id": "lamp",
+   "start": 46.04,
+   "end": 46.838,
+   "text": "The walls melt"
+  },
+  {
+   "id": "lamp",
+   "start": 46.838,
+   "end": 47.455,
+   "text": "a tiny bit,"
+  },
+  {
+   "id": "lamp",
+   "start": 47.455,
+   "end": 48.341,
+   "text": "then freeze into"
+  },
+  {
+   "id": "lamp",
+   "start": 48.341,
+   "end": 49.266,
+   "text": "a solid [b]ice shell.[/b]"
+  },
+  {
+   "id": "vent",
+   "start": 49.526,
+   "end": 49.961,
+   "text": "Finally, poke"
+  },
+  {
+   "id": "vent",
+   "start": 49.961,
+   "end": 51.311,
+   "text": "a small [y]hole[/y] in the roof,"
+  },
+  {
+   "id": "vent",
+   "start": 51.311,
+   "end": 52.196,
+   "text": "so you always have"
+  },
+  {
+   "id": "vent",
+   "start": 52.196,
+   "end": 52.725,
+   "text": "[b]fresh air.[/b]"
+  },
+  {
+   "id": "congrats2",
+   "start": 53.025,
+   "end": 54.172,
+   "text": "And congratulations."
+  },
+  {
+   "id": "reveal",
+   "start": 54.312,
+   "end": 55.089,
+   "text": "You've just built"
+  },
+  {
+   "id": "reveal",
+   "start": 55.089,
+   "end": 55.503,
+   "text": "an [y]IGLOO.[/y]"
+  },
+  {
+   "id": "outro",
+   "start": 55.803,
+   "end": 56.276,
+   "text": "Outside,"
+  },
+  {
+   "id": "outro",
+   "start": 56.276,
+   "end": 57.233,
+   "text": "it's [b]minus 30.[/b]"
+  },
+  {
+   "id": "outro",
+   "start": 57.233,
+   "end": 57.637,
+   "text": "Inside,"
+  },
+  {
+   "id": "outro",
+   "start": 57.637,
+   "end": 58.828,
+   "text": "it's around [y]0.[/y]"
+  },
+  {
+   "id": "outro",
+   "start": 58.828,
+   "end": 59.548,
+   "text": "Which, up here,"
+  },
+  {
+   "id": "outro",
+   "start": 59.548,
+   "end": 60.417,
+   "text": "feels like a [r]sauna.[/r]"
+  }
+ ]
+}

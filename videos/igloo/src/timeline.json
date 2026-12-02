@@ -1,0 +1,194 @@
+{
+ "vo": [
+  {
+   "id": "snow",
+   "say": "First, find snow that's packed really hard. If you can stand on it without sinking, it's perfect.",
+   "cards": [
+    "First, find snow",
+    "that's packed [y]really hard.[/y]",
+    "If you can stand on it",
+    "without sinking,",
+    "it's [g]perfect.[/g]"
+   ]
+  },
+  {
+   "id": "blocks",
+   "say": "Cut it into big blocks with a saw. They're lighter than you'd think, because snow is mostly air.",
+   "cards": [
+    "Cut it into",
+    "big [y]blocks[/y] with a saw.",
+    "They're lighter",
+    "than you'd think,",
+    "because snow is",
+    "mostly [b]air.[/b]"
+   ]
+  },
+  {
+   "id": "circle",
+   "say": "Then, draw a circle in the snow, about three meters wide. That's your floor.",
+   "cards": [
+    "Then, draw a [y]circle[/y]",
+    "in the snow,",
+    "about [y]3 meters[/y] wide.",
+    "That's your floor."
+   ]
+  },
+  {
+   "id": "spiral",
+   "say": "Now stack the blocks in a spiral, each row leaning a little more inwards.",
+   "cards": [
+    "Now stack the blocks",
+    "in a [y]spiral,[/y]",
+    "each row leaning",
+    "a little more [y]inwards.[/y]"
+   ]
+  },
+  {
+   "id": "congrats1",
+   "pause": 0.26,
+   "say": "Congratulations.",
+   "cards": [
+    "Congratulations."
+   ]
+  },
+  {
+   "id": "bowl",
+   "say": "You've built a very cold bowl.",
+   "cards": [
+    "You've built",
+    "a very [b]cold bowl.[/b]"
+   ]
+  },
+  {
+   "id": "problem",
+   "pause": 0.26,
+   "say": "But there's a problem. How do you put a roof on that?",
+   "cards": [
+    "But there's a [r]problem.[/r]",
+    "How do you put",
+    "a [r]roof[/r] on that?"
+   ]
+  },
+  {
+   "id": "close",
+   "say": "You don't. Just keep spiraling, and the walls lean in until they close all by themselves.",
+   "cards": [
+    "You don't.",
+    "Just keep [y]spiraling,[/y]",
+    "and the walls lean in",
+    "until they close",
+    "all by themselves."
+   ]
+  },
+  {
+   "id": "key",
+   "say": "The last block goes on top, and locks everything in place.",
+   "cards": [
+    "The last block",
+    "goes on [y]top,[/y]",
+    "and [g]locks[/g] everything",
+    "in place."
+   ]
+  },
+  {
+   "id": "strong",
+   "say": "Don't worry, it won't collapse. It's strong enough to stand on.",
+   "cards": [
+    "Don't worry,",
+    "it won't [r]collapse.[/r]",
+    "It's [g]strong enough[/g]",
+    "to stand on."
+   ]
+  },
+  {
+   "id": "gaps",
+   "say": "Now fill every gap with loose snow, so the wind can't get in.",
+   "cards": [
+    "Now fill every gap",
+    "with loose snow,",
+    "so the [b]wind[/b] can't get in."
+   ]
+  },
+  {
+   "id": "door",
+   "say": "For the door, dig a tunnel that starts below the floor.",
+   "cards": [
+    "For the door,",
+    "dig a [y]tunnel[/y]",
+    "that starts",
+    "[y]below[/y] the floor."
+   ]
+  },
+  {
+   "id": "trap",
+   "say": "Cold air sinks, so it stays down in the tunnel, and not inside with you.",
+   "cards": [
+    "[b]Cold air sinks,[/b]",
+    "so it stays down",
+    "in the tunnel,",
+    "and not inside with you."
+   ]
+  },
+  {
+   "id": "bench",
+   "say": "Build a raised snow bench to sleep on, because the warm air collects up high.",
+   "cards": [
+    "Build a raised",
+    "snow [y]bench[/y] to sleep on,",
+    "because the [r]warm air[/r]",
+    "collects up high."
+   ]
+  },
+  {
+   "id": "lamp",
+   "say": "Light a small lamp inside. The walls melt a tiny bit, then freeze into a solid ice shell.",
+   "cards": [
+    "Light a small [y]lamp[/y] inside.",
+    "The walls melt",
+    "a tiny bit,",
+    "then freeze into",
+    "a solid [b]ice shell.[/b]"
+   ]
+  },
+  {
+   "id": "vent",
+   "pause": 0.26,
+   "say": "Finally, poke a small hole in the roof, so you always have fresh air.",
+   "cards": [
+    "Finally, poke",
+    "a small [y]hole[/y] in the roof,",
+    "so you always have",
+    "[b]fresh air.[/b]"
+   ]
+  },
+  {
+   "id": "congrats2",
+   "pause": 0.3,
+   "say": "And congratulations.",
+   "cards": [
+    "And congratulations."
+   ]
+  },
+  {
+   "id": "reveal",
+   "say": "You've just built an igloo.",
+   "cards": [
+    "You've just built",
+    "an [y]IGLOO.[/y]"
+   ]
+  },
+  {
+   "id": "outro",
+   "pause": 0.3,
+   "say": "Outside, it's minus thirty. Inside, it's around zero. Which, up here, feels like a sauna.",
+   "cards": [
+    "Outside,",
+    "it's [b]minus 30.[/b]",
+    "Inside,",
+    "it's around [y]0.[/y]",
+    "Which, up here,",
+    "feels like a [r]sauna.[/r]"
+   ]
+  }
+ ]
+}
