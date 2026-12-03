@@ -10,7 +10,7 @@ Reference: the user's example video (TikTok, 128 s, 576×1024, 30 fps). Measured
 | Pauses | almost none (6 % silence), continuous narration | 0.3–0.6 s between lines |
 | Loudness | −13.9 LUFS, LRA 4.2 | −14 LUFS |
 
-* Pitch must land around 190–195 Hz: `videos/voice.py` with the chosen variant (see `voice_samples_v2.mp3`).
+* **Chosen voice: variant B** (`voice_samples_v2.mp3`): Kokoro fp32 style blend 55 % am_adam + 45 % af_sky, +5.5 st via resampling (no vocoder), ≈189 Hz. Defaults live in `videos/voice.py` (`narrate(k, text)` with no extra args).
 * Speed ≈ 1.25×, gaps between lines 0.08–0.15 s (only a beat before big reveals).
 * Keep: whole sentences per synthesis call, no reverb, no vocoder pitch shifting.
 

@@ -8,13 +8,15 @@ import os, subprocess, tempfile, numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 
 SR = 24000
-VOICE = 'am_adam'
-PITCH_ST = 5.0
+VOICE = (('am_adam', .55), ('af_sky', .45))   # user's choice "B" (reference-matched, ~190 Hz)
+PITCH_ST = 5.5
+SPEED = 1.25
 EQ = 'highpass=f=80,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=6500:t=q:w=1.5:g=-2,lowpass=f=11000'
 
-def narrate(k, text, speed=1.0, pitch_st=None):
+def narrate(k, text, speed=SPEED, pitch_st=None):
     r = 2 ** ((PITCH_ST if pitch_st is None else pitch_st) / 12)
-    s, _ = k.create(text, voice=VOICE, speed=speed / r, lang='en-us')
+    st = VOICE if isinstance(VOICE, str) else sum(k.get_voice_style(n) * w for n, w in VOICE)
+    s, _ = k.create(text, voice=st, speed=speed / r, lang='en-us')
     a = np.abs(s); idx = np.where(a > 0.008)[0]; s = s[max(0, idx[0] - 300): idx[-1] + 900]
     s = resample_poly(s, 1000, int(round(1000 * r))).astype(np.float32)   # play back r x faster
     d = tempfile.mkdtemp(); fi, fo = os.path.join(d, 'i.wav'), os.path.join(d, 'o.wav')
