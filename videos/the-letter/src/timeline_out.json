@@ -1,0 +1,303 @@
+{
+ "duration": 63.0,
+ "lines": {
+  "hook": 0.1,
+  "date": 3.845,
+  "never": 6.35,
+  "noah": 9.559,
+  "midnight": 12.263,
+  "empty": 14.562,
+  "nodate": 16.533,
+  "parents": 17.889,
+  "town": 21.14,
+  "mayor": 25.012,
+  "tower": 28.633,
+  "room": 32.783,
+  "oldman": 35.718,
+  "late": 38.601,
+  "familiar": 40.909,
+  "hood": 43.279,
+  "face": 44.877,
+  "pen": 47.288,
+  "seal": 49.78,
+  "gone": 54.0,
+  "understood": 55.434,
+  "writer": 58.301
+ },
+ "end": 59.438,
+ "cards": [
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 0.1,
+   "end": 1.87,
+   "text": "IN THIS TOWN, ON YOUR [y]18TH BIRTHDAY[/y],"
+  },
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 1.92,
+   "end": 3.495,
+   "text": "[y]A LETTER[/y] APPEARS UNDER YOUR DOOR."
+  },
+  {
+   "id": "date",
+   "who": "N",
+   "start": 3.845,
+   "end": 4.895,
+   "text": "INSIDE IS [y]ONE DATE[/y]."
+  },
+  {
+   "id": "date",
+   "who": "N",
+   "start": 4.945,
+   "end": 5.95,
+   "text": "THE DAY [r]YOU WILL DIE[/r]."
+  },
+  {
+   "id": "never",
+   "who": "N",
+   "start": 6.35,
+   "end": 7.715,
+   "text": "[y]NOBODY KNOWS[/y] WHO [r]WRITES THEM[/r]."
+  },
+  {
+   "id": "never",
+   "who": "N",
+   "start": 7.765,
+   "end": 9.109,
+   "text": "BUT THEY HAVE [r]NEVER BEEN WRONG[/r]."
+  },
+  {
+   "id": "noah",
+   "who": "N",
+   "start": 9.559,
+   "end": 10.454,
+   "text": "MY NAME IS [y]NOAH[/y]."
+  },
+  {
+   "id": "noah",
+   "who": "N",
+   "start": 10.504,
+   "end": 11.913,
+   "text": "LAST NIGHT, I TURNED [y]18[/y]."
+  },
+  {
+   "id": "midnight",
+   "who": "N",
+   "start": 12.263,
+   "end": 14.162,
+   "text": "AT EXACTLY [y]MIDNIGHT[/y], MY LETTER ARRIVED."
+  },
+  {
+   "id": "empty",
+   "who": "N",
+   "start": 14.562,
+   "end": 15.167,
+   "text": "I OPENED IT..."
+  },
+  {
+   "id": "empty",
+   "who": "N",
+   "start": 15.217,
+   "end": 16.083,
+   "text": "AND IT WAS [r]EMPTY[/r]."
+  },
+  {
+   "id": "nodate",
+   "who": "N",
+   "start": 16.533,
+   "end": 17.489,
+   "text": "NO DATE. [r]NOTHING[/r]."
+  },
+  {
+   "id": "parents",
+   "who": "N",
+   "start": 17.889,
+   "end": 19.254,
+   "text": "MY MOM STARTED [s]CRYING[/s]."
+  },
+  {
+   "id": "parents",
+   "who": "N",
+   "start": 19.304,
+   "end": 20.74,
+   "text": "MY DAD WOULDN'T EVEN [s]LOOK AT ME[/s]."
+  },
+  {
+   "id": "town",
+   "who": "N",
+   "start": 21.14,
+   "end": 22.75,
+   "text": "BY SUNRISE, THE [y]WHOLE TOWN[/y] KNEW."
+  },
+  {
+   "id": "town",
+   "who": "N",
+   "start": 22.8,
+   "end": 24.562,
+   "text": "PEOPLE [r]CROSSED THE STREET[/r] WHEN THEY SAW ME."
+  },
+  {
+   "id": "mayor",
+   "who": "N",
+   "start": 25.012,
+   "end": 26.327,
+   "text": "THEN THE [y]MAYOR[/y] KNOCKED ON OUR DOOR."
+  },
+  {
+   "id": "mayor",
+   "who": "N",
+   "start": 26.377,
+   "end": 27.647,
+   "text": "HE ONLY SAID TWO WORDS."
+  },
+  {
+   "id": "mayor",
+   "who": "N",
+   "start": 27.697,
+   "end": 28.233,
+   "text": "[r]FOLLOW ME[/r]."
+  },
+  {
+   "id": "tower",
+   "who": "N",
+   "start": 28.633,
+   "end": 30.153,
+   "text": "HE LED ME TO THE OLD [y]CLOCK TOWER[/y]."
+  },
+  {
+   "id": "tower",
+   "who": "N",
+   "start": 30.203,
+   "end": 32.333,
+   "text": "NOBODY HAS BEEN INSIDE FOR [y]80 YEARS[/y]."
+  },
+  {
+   "id": "room",
+   "who": "N",
+   "start": 32.783,
+   "end": 34.368,
+   "text": "AT THE TOP WAS A ROOM [y]FULL OF LETTERS[/y]."
+  },
+  {
+   "id": "room",
+   "who": "N",
+   "start": 34.418,
+   "end": 35.319,
+   "text": "[y]MILLIONS[/y] OF THEM."
+  },
+  {
+   "id": "oldman",
+   "who": "N",
+   "start": 35.718,
+   "end": 37.534,
+   "text": "AND IN THE MIDDLE, AN [y]OLD MAN[/y] SAT AT A DESK..."
+  },
+  {
+   "id": "oldman",
+   "who": "N",
+   "start": 37.584,
+   "end": 38.151,
+   "text": "[y]WRITING[/y]."
+  },
+  {
+   "id": "late",
+   "who": "N",
+   "start": 38.601,
+   "end": 39.776,
+   "text": "HE DIDN'T LOOK UP."
+  },
+  {
+   "id": "late",
+   "who": "N",
+   "start": 39.826,
+   "end": 40.409,
+   "text": "HE JUST SAID: [r]YOU'RE LATE[/r]."
+  },
+  {
+   "id": "familiar",
+   "who": "N",
+   "start": 40.909,
+   "end": 42.679,
+   "text": "HIS VOICE SOUNDED STRANGELY [y]FAMILIAR[/y]."
+  },
+  {
+   "id": "hood",
+   "who": "N",
+   "start": 43.279,
+   "end": 44.377,
+   "text": "THEN HE TOOK OFF [r]HIS HOOD[/r]."
+  },
+  {
+   "id": "face",
+   "who": "N",
+   "start": 44.877,
+   "end": 45.702,
+   "text": "HE HAD [r]MY FACE[/r]."
+  },
+  {
+   "id": "face",
+   "who": "N",
+   "start": 45.752,
+   "end": 46.838,
+   "text": "JUST [y]80 YEARS[/y] [r]OLDER[/r]."
+  },
+  {
+   "id": "pen",
+   "who": "N",
+   "start": 47.288,
+   "end": 48.798,
+   "text": "HE HANDED ME HIS PEN AND SAID:"
+  },
+  {
+   "id": "pen",
+   "who": "N",
+   "start": 48.848,
+   "end": 49.33,
+   "text": "[r]YOUR TURN[/r]."
+  },
+  {
+   "id": "seal",
+   "who": "N",
+   "start": 49.78,
+   "end": 51.27,
+   "text": "THEN HE SEALED ONE [y]LAST ENVELOPE[/y]."
+  },
+  {
+   "id": "seal",
+   "who": "N",
+   "start": 51.32,
+   "end": 52.02,
+   "text": "[r]TODAY'S DATE[/r]."
+  },
+  {
+   "id": "seal",
+   "who": "N",
+   "start": 52.07,
+   "end": 53.4,
+   "text": "AND THE NAME... [y]NOAH[/y]."
+  },
+  {
+   "id": "gone",
+   "who": "N",
+   "start": 54.0,
+   "end": 54.934,
+   "text": "AND THEN HE WAS [r]GONE[/r]."
+  },
+  {
+   "id": "understood",
+   "who": "N",
+   "start": 55.434,
+   "end": 57.701,
+   "text": "THAT'S WHEN I [y]UNDERSTOOD[/y] WHY MY LETTER WAS [r]EMPTY[/r]."
+  },
+  {
+   "id": "writer",
+   "who": "N",
+   "start": 58.301,
+   "end": 59.438,
+   "text": "I'M THE ONE WHO [r]WRITES THEM[/r]."
+  }
+ ]
+}

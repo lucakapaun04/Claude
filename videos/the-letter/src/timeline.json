@@ -1,0 +1,315 @@
+{
+ "duration": 63.0,
+ "vo": [
+  {
+   "id": "hook",
+   "who": "N",
+   "pause": 0.1,
+   "cards": [
+    [
+     "In this town, on your eighteenth birthday,",
+     "IN THIS TOWN, ON YOUR [y]18TH BIRTHDAY[/y],"
+    ],
+    [
+     "a letter appears under your door.",
+     "[y]A LETTER[/y] APPEARS UNDER YOUR DOOR."
+    ]
+   ]
+  },
+  {
+   "id": "date",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Inside is one date.",
+     "INSIDE IS [y]ONE DATE[/y]."
+    ],
+    [
+     "The day you will die.",
+     "THE DAY [r]YOU WILL DIE[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "never",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "Nobody knows who writes them.",
+     "[y]NOBODY KNOWS[/y] WHO [r]WRITES THEM[/r]."
+    ],
+    [
+     "But they have never been wrong.",
+     "BUT THEY HAVE [r]NEVER BEEN WRONG[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "noah",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "My name is Noah.",
+     "MY NAME IS [y]NOAH[/y]."
+    ],
+    [
+     "Last night, I turned eighteen.",
+     "LAST NIGHT, I TURNED [y]18[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "midnight",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "At exactly midnight, my letter arrived.",
+     "AT EXACTLY [y]MIDNIGHT[/y], MY LETTER ARRIVED."
+    ]
+   ]
+  },
+  {
+   "id": "empty",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "I opened it...",
+     "I OPENED IT..."
+    ],
+    [
+     "and it was empty.",
+     "AND IT WAS [r]EMPTY[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "nodate",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "No date. Nothing.",
+     "NO DATE. [r]NOTHING[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "parents",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "My mom started crying.",
+     "MY MOM STARTED [s]CRYING[/s]."
+    ],
+    [
+     "My dad wouldn't even look at me.",
+     "MY DAD WOULDN'T EVEN [s]LOOK AT ME[/s]."
+    ]
+   ]
+  },
+  {
+   "id": "town",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "By sunrise, the whole town knew.",
+     "BY SUNRISE, THE [y]WHOLE TOWN[/y] KNEW."
+    ],
+    [
+     "People crossed the street when they saw me.",
+     "PEOPLE [r]CROSSED THE STREET[/r] WHEN THEY SAW ME."
+    ]
+   ]
+  },
+  {
+   "id": "mayor",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Then the mayor knocked on our door.",
+     "THEN THE [y]MAYOR[/y] KNOCKED ON OUR DOOR."
+    ],
+    [
+     "He only said two words.",
+     "HE ONLY SAID TWO WORDS."
+    ],
+    [
+     "Follow me.",
+     "[r]FOLLOW ME[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "tower",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "He led me to the old clock tower.",
+     "HE LED ME TO THE OLD [y]CLOCK TOWER[/y]."
+    ],
+    [
+     "Nobody has been inside for eighty years.",
+     "NOBODY HAS BEEN INSIDE FOR [y]80 YEARS[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "room",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "At the top was a room full of letters.",
+     "AT THE TOP WAS A ROOM [y]FULL OF LETTERS[/y]."
+    ],
+    [
+     "Millions of them.",
+     "[y]MILLIONS[/y] OF THEM."
+    ]
+   ]
+  },
+  {
+   "id": "oldman",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "And in the middle, an old man sat at a desk...",
+     "AND IN THE MIDDLE, AN [y]OLD MAN[/y] SAT AT A DESK..."
+    ],
+    [
+     "writing.",
+     "[y]WRITING[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "late",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "He didn't look up.",
+     "HE DIDN'T LOOK UP."
+    ],
+    [
+     "He just said: You're late.",
+     "HE JUST SAID: [r]YOU'RE LATE[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "familiar",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "His voice sounded strangely familiar.",
+     "HIS VOICE SOUNDED STRANGELY [y]FAMILIAR[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "hood",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "Then he took off his hood.",
+     "THEN HE TOOK OFF [r]HIS HOOD[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "face",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "He had my face.",
+     "HE HAD [r]MY FACE[/r]."
+    ],
+    [
+     "Just eighty years older.",
+     "JUST [y]80 YEARS[/y] [r]OLDER[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "pen",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "He handed me his pen and said:",
+     "HE HANDED ME HIS PEN AND SAID:"
+    ],
+    [
+     "Your turn.",
+     "[r]YOUR TURN[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "seal",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Then he sealed one last envelope.",
+     "THEN HE SEALED ONE [y]LAST ENVELOPE[/y]."
+    ],
+    [
+     "Today's date.",
+     "[r]TODAY'S DATE[/r]."
+    ],
+    [
+     "And the name... Noah.",
+     "AND THE NAME... [y]NOAH[/y]."
+    ]
+   ]
+  },
+  {
+   "id": "gone",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "And then he was gone.",
+     "AND THEN HE WAS [r]GONE[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "understood",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "That's when I understood why my letter was empty.",
+     "THAT'S WHEN I [y]UNDERSTOOD[/y] WHY MY LETTER WAS [r]EMPTY[/r]."
+    ]
+   ]
+  },
+  {
+   "id": "writer",
+   "who": "N",
+   "pause": 0.6,
+   "cards": [
+    [
+     "I'm the one who writes them.",
+     "I'M THE ONE WHO [r]WRITES THEM[/r]."
+    ]
+   ]
+  }
+ ]
+}
