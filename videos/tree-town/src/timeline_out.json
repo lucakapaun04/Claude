@@ -1,0 +1,593 @@
+{
+ "duration": 126.8,
+ "lines": {
+  "hook": 0.1,
+  "notme": 2.611,
+  "tree": 5.955,
+  "houses": 8.567,
+  "fun": 15.101,
+  "rule": 18.284,
+  "elders": 21.579,
+  "kai": 24.902,
+  "dying": 28.11,
+  "brown": 29.862,
+  "bakery": 33.395,
+  "groan": 37.006,
+  "pray": 39.231,
+  "rope": 42.13,
+  "cold": 46.323,
+  "fray": 49.677,
+  "fell": 53.675,
+  "soft": 54.677,
+  "ground": 56.596,
+  "stones": 60.665,
+  "wall": 63.797,
+  "edge": 68.024,
+  "kitchen": 71.091,
+  "giant": 72.993,
+  "plant": 76.6,
+  "pot": 79.24,
+  "emma": 81.653,
+  "shaking": 86.423,
+  "footsteps": 88.448,
+  "shadow": 90.284,
+  "girl": 93.443,
+  "thunder": 96.239,
+  "water": 98.799,
+  "ran": 103.73,
+  "rain": 105.379,
+  "drops": 109.134,
+  "green": 112.53,
+  "truth": 115.957,
+  "sunday": 117.736
+ },
+ "end": 122.75,
+ "cards": [
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 0.1,
+   "end": 2.261,
+   "text": "IN THIS TOWN, NOBODY HAS EVER [y]TOUCHED THE [y]GROUND[/y][/y]."
+  },
+  {
+   "id": "notme",
+   "who": "N",
+   "start": 2.611,
+   "end": 3.871,
+   "text": "NOT ME. NOT MY PARENTS."
+  },
+  {
+   "id": "notme",
+   "who": "N",
+   "start": 3.921,
+   "end": 5.555,
+   "text": "NOT ANYONE IN [y]300 YEARS[/y]."
+  },
+  {
+   "id": "tree",
+   "who": "N",
+   "start": 5.955,
+   "end": 8.217,
+   "text": "BECAUSE OUR WHOLE TOWN IS BUILT IN [g]ONE GIANT TREE[/g]."
+  },
+  {
+   "id": "houses",
+   "who": "N",
+   "start": 8.567,
+   "end": 9.797,
+   "text": "HOUSES ON EVERY B[y]RAN[/y]CH."
+  },
+  {
+   "id": "houses",
+   "who": "N",
+   "start": 9.847,
+   "end": 11.277,
+   "text": "BRIDGES BETWEEN THE LEAVES."
+  },
+  {
+   "id": "houses",
+   "who": "N",
+   "start": 11.327,
+   "end": 14.147,
+   "text": "A SCHOOL, A MARKET, AND A LIBRARY,"
+  },
+  {
+   "id": "houses",
+   "who": "N",
+   "start": 14.197,
+   "end": 14.751,
+   "text": "ALL HANGING ABOVE A [y]SEA OF CLOUDS[/y]."
+  },
+  {
+   "id": "fun",
+   "who": "N",
+   "start": 15.101,
+   "end": 16.241,
+   "text": "KIDS [y]ZIPLINE[/y] TO SCHOOL."
+  },
+  {
+   "id": "fun",
+   "who": "N",
+   "start": 16.291,
+   "end": 17.834,
+   "text": "GRANDMAS [y]FISH IN THE CLOUDS[/y]."
+  },
+  {
+   "id": "rule",
+   "who": "N",
+   "start": 18.284,
+   "end": 19.409,
+   "text": "AND THERE'S ONLY [r]ONE RULE[/r]."
+  },
+  {
+   "id": "rule",
+   "who": "N",
+   "start": 19.459,
+   "end": 21.179,
+   "text": "NEVER [g]CLIMB[/g] BELOW THE [r]LAST B[y]RAN[/y]CH[/r]."
+  },
+  {
+   "id": "elders",
+   "who": "N",
+   "start": 21.579,
+   "end": 23.149,
+   "text": "THE ELDERS SAY THERE'S [y]NOTHING DOWN THERE[/y]."
+  },
+  {
+   "id": "elders",
+   "who": "N",
+   "start": 23.199,
+   "end": 24.452,
+   "text": "JUST FOG. [s]FOREVER[/s]."
+  },
+  {
+   "id": "kai",
+   "who": "N",
+   "start": 24.902,
+   "end": 25.837,
+   "text": "MY NAME IS [y]KAI[/y]."
+  },
+  {
+   "id": "kai",
+   "who": "N",
+   "start": 25.887,
+   "end": 27.61,
+   "text": "AND FOR 12 YEARS, I BELIEVED THEM."
+  },
+  {
+   "id": "dying",
+   "who": "N",
+   "start": 28.11,
+   "end": 29.462,
+   "text": "UNTIL THE TREE STARTED [r]DYING[/r]."
+  },
+  {
+   "id": "brown",
+   "who": "N",
+   "start": 29.862,
+   "end": 31.362,
+   "text": "FIRST, THE LEAVES TURNED [s]BROWN[/s]."
+  },
+  {
+   "id": "brown",
+   "who": "N",
+   "start": 31.412,
+   "end": 32.945,
+   "text": "THEN THE B[y]RAN[/y]CHES STARTED TO [r]CRACK[/r]."
+  },
+  {
+   "id": "bakery",
+   "who": "N",
+   "start": 33.395,
+   "end": 35.34,
+   "text": "LAST WEEK, THE [y]BAKERY[/y] [r]FELL[/r] INTO THE CLOUDS."
+  },
+  {
+   "id": "bakery",
+   "who": "N",
+   "start": 35.39,
+   "end": 36.606,
+   "text": "NOBODY HEARD IT LAND."
+  },
+  {
+   "id": "groan",
+   "who": "N",
+   "start": 37.006,
+   "end": 38.731,
+   "text": "AND EVERY NIGHT, THE TREE [r]GROANED[/r] LOUDER."
+  },
+  {
+   "id": "pray",
+   "who": "N",
+   "start": 39.231,
+   "end": 40.546,
+   "text": "THE ELDERS SAID WE SHOULD [y]PRAY[/y]."
+  },
+  {
+   "id": "pray",
+   "who": "N",
+   "start": 40.596,
+   "end": 41.73,
+   "text": "I DECIDED TO [g]CLIMB[/g]."
+  },
+  {
+   "id": "rope",
+   "who": "N",
+   "start": 42.13,
+   "end": 44.395,
+   "text": "AT MIDNIGHT, I TIED A [y]ROPE[/y] TO THE LOWEST B[y]RAN[/y]CH,"
+  },
+  {
+   "id": "rope",
+   "who": "N",
+   "start": 44.445,
+   "end": 45.873,
+   "text": "AND I WENT DOWN [s]INTO THE FOG[/s]."
+  },
+  {
+   "id": "cold",
+   "who": "N",
+   "start": 46.323,
+   "end": 47.478,
+   "text": "IT WAS [s]COLD[/s]. IT WAS [s]DARK[/s]."
+  },
+  {
+   "id": "cold",
+   "who": "N",
+   "start": 47.528,
+   "end": 49.227,
+   "text": "AND THE [y]ROPE[/y] KEPT GOING. [y]FOR HOURS[/y]."
+  },
+  {
+   "id": "fray",
+   "who": "N",
+   "start": 49.677,
+   "end": 51.517,
+   "text": "HALFWAY DOWN, THE ROPE STARTED TO [r]FRAY[/r]."
+  },
+  {
+   "id": "fray",
+   "who": "N",
+   "start": 51.567,
+   "end": 53.275,
+   "text": "THEN I HEARD SOMETHING [r]SNAP[/r] ABOVE ME."
+  },
+  {
+   "id": "fell",
+   "who": "N",
+   "start": 53.675,
+   "end": 54.227,
+   "text": "I [r]FELL[/r]."
+  },
+  {
+   "id": "soft",
+   "who": "N",
+   "start": 54.677,
+   "end": 56.196,
+   "text": "AND I LANDED ON SOMETHING [y]SOFT[/y]."
+  },
+  {
+   "id": "ground",
+   "who": "N",
+   "start": 56.596,
+   "end": 57.261,
+   "text": "IT WAS [y]GROUND[/y]."
+  },
+  {
+   "id": "ground",
+   "who": "N",
+   "start": 57.311,
+   "end": 58.486,
+   "text": "[s]BROWN[/s], DRY [y]GROUND[/y]."
+  },
+  {
+   "id": "ground",
+   "who": "N",
+   "start": 58.536,
+   "end": 60.265,
+   "text": "[r]CRACK[/r]ED, LIKE IT HADN'T [s]RAINED[/s] IN YEARS."
+  },
+  {
+   "id": "stones",
+   "who": "N",
+   "start": 60.665,
+   "end": 62.42,
+   "text": "THERE WERE [y]GIANT WHITE ROCKS[/y] EVERYWHERE."
+  },
+  {
+   "id": "stones",
+   "who": "N",
+   "start": 62.47,
+   "end": 63.397,
+   "text": "LIGHT AS [y]BREAD[/y]."
+  },
+  {
+   "id": "wall",
+   "who": "N",
+   "start": 63.797,
+   "end": 65.107,
+   "text": "I WALKED UNTIL I REACHED [y]A WALL[/y]."
+  },
+  {
+   "id": "wall",
+   "who": "N",
+   "start": 65.157,
+   "end": 66.517,
+   "text": "A SMOOTH, CURVED WALL..."
+  },
+  {
+   "id": "wall",
+   "who": "N",
+   "start": 66.567,
+   "end": 67.524,
+   "text": "[y]TALLER THAN OUR TREE[/y]."
+  },
+  {
+   "id": "edge",
+   "who": "N",
+   "start": 68.024,
+   "end": 69.279,
+   "text": "I [g]CLIMB[/g]ED IT, AND AT THE TOP,"
+  },
+  {
+   "id": "edge",
+   "who": "N",
+   "start": 69.329,
+   "end": 70.641,
+   "text": "I SAW THE [r]EDGE OF THE WORLD[/r]."
+  },
+  {
+   "id": "kitchen",
+   "who": "N",
+   "start": 71.091,
+   "end": 71.661,
+   "text": "AND BEYOND IT..."
+  },
+  {
+   "id": "kitchen",
+   "who": "N",
+   "start": 71.711,
+   "end": 72.493,
+   "text": "WAS [r]A KITCHEN[/r]."
+  },
+  {
+   "id": "giant",
+   "who": "N",
+   "start": 72.993,
+   "end": 73.853,
+   "text": "A [y]GIANT KITCHEN[/y]."
+  },
+  {
+   "id": "giant",
+   "who": "N",
+   "start": 73.903,
+   "end": 74.923,
+   "text": "WITH A [y]GIANT WINDOW[/y]."
+  },
+  {
+   "id": "giant",
+   "who": "N",
+   "start": 74.973,
+   "end": 76.15,
+   "text": "AND A GIANT [y]CUP OF TEA[/y]."
+  },
+  {
+   "id": "plant",
+   "who": "N",
+   "start": 76.6,
+   "end": 77.64,
+   "text": "OUR TREE WASN'T A TREE."
+  },
+  {
+   "id": "plant",
+   "who": "N",
+   "start": 77.69,
+   "end": 78.64,
+   "text": "IT WAS A [r]HOUSEPLANT[/r]."
+  },
+  {
+   "id": "pot",
+   "who": "N",
+   "start": 79.24,
+   "end": 80.11,
+   "text": "AND OUR WHOLE WORLD..."
+  },
+  {
+   "id": "pot",
+   "who": "N",
+   "start": 80.16,
+   "end": 81.153,
+   "text": "WAS A [r]FLOWER POT[/r]."
+  },
+  {
+   "id": "emma",
+   "who": "N",
+   "start": 81.653,
+   "end": 84.343,
+   "text": "ON ITS SIDE, IN HUGE [y]CROOKED LETTERS[/y], SOMEONE HAD WRITTEN:"
+  },
+  {
+   "id": "emma",
+   "who": "N",
+   "start": 84.392,
+   "end": 84.803,
+   "text": "[y]EMMA'S PLANT[/y]."
+  },
+  {
+   "id": "emma",
+   "who": "N",
+   "start": 84.853,
+   "end": 86.073,
+   "text": "DO NOT [r]FORGET TO WATER[/r]."
+  },
+  {
+   "id": "shaking",
+   "who": "N",
+   "start": 86.423,
+   "end": 87.998,
+   "text": "THAT'S WHEN THE [y]GROUND[/y] STARTED [r]SHAKING[/r]."
+  },
+  {
+   "id": "footsteps",
+   "who": "N",
+   "start": 88.448,
+   "end": 88.952,
+   "text": "FOOTSTEPS."
+  },
+  {
+   "id": "footsteps",
+   "who": "N",
+   "start": 89.002,
+   "end": 89.834,
+   "text": "[r]HUGE FOOTSTEPS[/r]."
+  },
+  {
+   "id": "shadow",
+   "who": "N",
+   "start": 90.284,
+   "end": 91.374,
+   "text": "A SHADOW [r]FELL[/r] OVER ME."
+  },
+  {
+   "id": "shadow",
+   "who": "N",
+   "start": 91.424,
+   "end": 92.993,
+   "text": "AND A [r]GIANT FACE[/r] LOOKED DOWN."
+  },
+  {
+   "id": "girl",
+   "who": "N",
+   "start": 93.443,
+   "end": 94.073,
+   "text": "IT WAS [y]A GIRL[/y]."
+  },
+  {
+   "id": "girl",
+   "who": "N",
+   "start": 94.123,
+   "end": 95.839,
+   "text": "AND SHE LOOKED JUST AS [y]SCARED[/y] AS I WAS."
+  },
+  {
+   "id": "thunder",
+   "who": "N",
+   "start": 96.239,
+   "end": 97.219,
+   "text": "SHE WHISPERED SOMETHING."
+  },
+  {
+   "id": "thunder",
+   "who": "N",
+   "start": 97.269,
+   "end": 98.399,
+   "text": "IT SOUNDED LIKE [r]THUNDER[/r]."
+  },
+  {
+   "id": "water",
+   "who": "N",
+   "start": 98.799,
+   "end": 100.234,
+   "text": "I DID THE ONLY THING I COULD THINK OF."
+  },
+  {
+   "id": "water",
+   "who": "N",
+   "start": 100.284,
+   "end": 101.819,
+   "text": "I POINTED AT THE [s]DRY SOIL[/s]..."
+  },
+  {
+   "id": "water",
+   "who": "N",
+   "start": 101.869,
+   "end": 103.18,
+   "text": "AND I SHOUTED: [g]WATER[/g]!"
+  },
+  {
+   "id": "ran",
+   "who": "N",
+   "start": 103.73,
+   "end": 104.12,
+   "text": "SHE BLINKED."
+  },
+  {
+   "id": "ran",
+   "who": "N",
+   "start": 104.17,
+   "end": 104.929,
+   "text": "THEN SHE [y]RAN[/y]."
+  },
+  {
+   "id": "rain",
+   "who": "N",
+   "start": 105.379,
+   "end": 107.379,
+   "text": "THAT NIGHT, FOR THE FIRST TIME IN 100 YEARS,"
+  },
+  {
+   "id": "rain",
+   "who": "N",
+   "start": 107.429,
+   "end": 108.734,
+   "text": "IT [s]RAINED[/s] IN OUR TOWN."
+  },
+  {
+   "id": "drops",
+   "who": "N",
+   "start": 109.134,
+   "end": 110.424,
+   "text": "DROPS AS [y]BIG AS HOUSES[/y]."
+  },
+  {
+   "id": "drops",
+   "who": "N",
+   "start": 110.474,
+   "end": 112.08,
+   "text": "[g]RIVERS[/g] RAN DOWN THE BRANCHES."
+  },
+  {
+   "id": "green",
+   "who": "N",
+   "start": 112.53,
+   "end": 113.975,
+   "text": "THE LEAVES TURNED [g]GREEN[/g] AGAIN."
+  },
+  {
+   "id": "green",
+   "who": "N",
+   "start": 114.025,
+   "end": 115.407,
+   "text": "THE ELDERS CALLED IT A [y]MIRACLE[/y]."
+  },
+  {
+   "id": "truth",
+   "who": "N",
+   "start": 115.957,
+   "end": 117.236,
+   "text": "I NEVER TOLD THEM [y]THE TRUTH[/y]."
+  },
+  {
+   "id": "sunday",
+   "who": "N",
+   "start": 117.736,
+   "end": 119.281,
+   "text": "BUT EVERY SUNDAY, IT [g]STILL RAINS[/g]."
+  },
+  {
+   "id": "sunday",
+   "who": "N",
+   "start": 119.331,
+   "end": 121.856,
+   "text": "AND EVERY SUNDAY, A [y]GIANT EYE[/y] LOOKS THROUGH THE CLOUDS..."
+  },
+  {
+   "id": "sunday",
+   "who": "N",
+   "start": 121.906,
+   "end": 122.75,
+   "text": "AND [g]WAVES AT ME[/g]."
+  }
+ ]
+}
