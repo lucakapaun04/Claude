@@ -1,593 +1,731 @@
 {
- "duration": 126.8,
+ "duration": 117.3,
  "lines": {
   "hook": 0.1,
-  "notme": 2.611,
-  "tree": 5.955,
-  "houses": 8.567,
-  "fun": 15.101,
-  "rule": 18.284,
-  "elders": 21.579,
-  "kai": 24.902,
-  "dying": 28.11,
-  "brown": 29.862,
-  "bakery": 33.395,
-  "groan": 37.006,
-  "pray": 39.231,
-  "rope": 42.13,
-  "cold": 46.323,
-  "fray": 49.677,
-  "fell": 53.675,
-  "soft": 54.677,
-  "ground": 56.596,
-  "stones": 60.665,
-  "wall": 63.797,
-  "edge": 68.024,
-  "kitchen": 71.091,
-  "giant": 72.993,
-  "plant": 76.6,
-  "pot": 79.24,
-  "emma": 81.653,
-  "shaking": 86.423,
-  "footsteps": 88.448,
-  "shadow": 90.284,
-  "girl": 93.443,
-  "thunder": 96.239,
-  "water": 98.799,
-  "ran": 103.73,
-  "rain": 105.379,
-  "drops": 109.134,
-  "green": 112.53,
-  "truth": 115.957,
-  "sunday": 117.736
+  "notme": 2.218,
+  "tree": 5.038,
+  "houses": 7.177,
+  "fun": 12.704,
+  "cinnamon": 15.311,
+  "rule": 17.722,
+  "elders": 20.436,
+  "kai": 23.176,
+  "shortcuts": 25.652,
+  "dying": 28.728,
+  "brown": 30.133,
+  "bakery": 32.983,
+  "groan": 35.97,
+  "pray": 37.642,
+  "rope": 41.842,
+  "cold": 45.236,
+  "fray": 48.03,
+  "fell": 51.547,
+  "soft": 52.56,
+  "ground": 54.111,
+  "stones": 57.394,
+  "wall": 59.87,
+  "edge": 63.309,
+  "kitchen": 66.24,
+  "giant": 67.702,
+  "ant": 70.532,
+  "plant": 72.909,
+  "pot": 75.205,
+  "emma": 77.007,
+  "shaking": 81.465,
+  "footsteps": 82.981,
+  "shadow": 84.353,
+  "girl": 86.903,
+  "thunder": 89.159,
+  "water": 91.131,
+  "ran": 95.057,
+  "rain": 96.65,
+  "drops": 99.647,
+  "green": 102.388,
+  "truth": 105.874,
+  "sunday": 107.473,
+  "cookies": 112.338
  },
- "end": 122.75,
+ "end": 114.141,
  "cards": [
   {
    "id": "hook",
    "who": "N",
    "start": 0.1,
-   "end": 2.261,
-   "text": "IN THIS TOWN, NOBODY HAS EVER [y]TOUCHED THE [y]GROUND[/y][/y]."
+   "end": 2.098,
+   "text": "In this town, nobody has ever touched the ground.",
+   "spoken": "In this town, nobody has ever touched the ground."
   },
   {
    "id": "notme",
    "who": "N",
-   "start": 2.611,
-   "end": 3.871,
-   "text": "NOT ME. NOT MY PARENTS."
+   "start": 2.218,
+   "end": 3.358,
+   "text": "Not me. Not my parents.",
+   "spoken": "Not me. Not my parents."
   },
   {
    "id": "notme",
    "who": "N",
-   "start": 3.921,
-   "end": 5.555,
-   "text": "NOT ANYONE IN [y]300 YEARS[/y]."
+   "start": 3.408,
+   "end": 4.918,
+   "text": "Not anyone in three hundred years.",
+   "spoken": "Not anyone in three hundred years."
   },
   {
    "id": "tree",
    "who": "N",
-   "start": 5.955,
-   "end": 8.217,
-   "text": "BECAUSE OUR WHOLE TOWN IS BUILT IN [g]ONE GIANT TREE[/g]."
+   "start": 5.038,
+   "end": 7.057,
+   "text": "Because our whole town is built in one giant tree.",
+   "spoken": "Because our whole town is built in one giant tree."
   },
   {
    "id": "houses",
    "who": "N",
-   "start": 8.567,
-   "end": 9.797,
-   "text": "HOUSES ON EVERY B[y]RAN[/y]CH."
+   "start": 7.177,
+   "end": 8.262,
+   "text": "Houses on every branch.",
+   "spoken": "Houses on every branch."
   },
   {
    "id": "houses",
    "who": "N",
-   "start": 9.847,
-   "end": 11.277,
-   "text": "BRIDGES BETWEEN THE LEAVES."
+   "start": 8.312,
+   "end": 9.507,
+   "text": "Bridges between the leaves.",
+   "spoken": "Bridges between the leaves."
   },
   {
    "id": "houses",
    "who": "N",
-   "start": 11.327,
-   "end": 14.147,
-   "text": "A SCHOOL, A MARKET, AND A LIBRARY,"
+   "start": 9.557,
+   "end": 11.177,
+   "text": "A school, a market, and a library,",
+   "spoken": "A school, a market, and a library,"
   },
   {
    "id": "houses",
    "who": "N",
-   "start": 14.197,
-   "end": 14.751,
-   "text": "ALL HANGING ABOVE A [y]SEA OF CLOUDS[/y]."
+   "start": 11.227,
+   "end": 12.584,
+   "text": "all hanging above a sea of clouds.",
+   "spoken": "all hanging above a sea of clouds."
   },
   {
    "id": "fun",
    "who": "N",
-   "start": 15.101,
-   "end": 16.241,
-   "text": "KIDS [y]ZIPLINE[/y] TO SCHOOL."
+   "start": 12.704,
+   "end": 13.764,
+   "text": "Kids zipline to school.",
+   "spoken": "Kids zipline to school."
   },
   {
    "id": "fun",
    "who": "N",
-   "start": 16.291,
-   "end": 17.834,
-   "text": "GRANDMAS [y]FISH IN THE CLOUDS[/y]."
+   "start": 13.814,
+   "end": 15.191,
+   "text": "Grandmas fish in the clouds.",
+   "spoken": "Grandmas fish in the clouds."
+  },
+  {
+   "id": "cinnamon",
+   "who": "N",
+   "start": 15.311,
+   "end": 17.602,
+   "text": "The bakery smelled like cinnamon every single morning.",
+   "spoken": "The bakery smelled like cinnamon every single morning."
   },
   {
    "id": "rule",
    "who": "N",
-   "start": 18.284,
-   "end": 19.409,
-   "text": "AND THERE'S ONLY [r]ONE RULE[/r]."
+   "start": 17.722,
+   "end": 18.747,
+   "text": "And there's only one rule.",
+   "spoken": "And there's only one rule."
   },
   {
    "id": "rule",
    "who": "N",
-   "start": 19.459,
-   "end": 21.179,
-   "text": "NEVER [g]CLIMB[/g] BELOW THE [r]LAST B[y]RAN[/y]CH[/r]."
+   "start": 18.797,
+   "end": 20.316,
+   "text": "Never climb below the last branch.",
+   "spoken": "Never climb below the last branch."
   },
   {
    "id": "elders",
    "who": "N",
-   "start": 21.579,
-   "end": 23.149,
-   "text": "THE ELDERS SAY THERE'S [y]NOTHING DOWN THERE[/y]."
+   "start": 20.436,
+   "end": 22.216,
+   "text": "The elders say there's nothing down there.",
+   "spoken": "The elders say there's nothing down there."
   },
   {
    "id": "elders",
    "who": "N",
-   "start": 23.199,
-   "end": 24.452,
-   "text": "JUST FOG. [s]FOREVER[/s]."
+   "start": 22.266,
+   "end": 23.056,
+   "text": "Just fog. Forever.",
+   "spoken": "Just fog. Forever."
   },
   {
    "id": "kai",
    "who": "N",
-   "start": 24.902,
-   "end": 25.837,
-   "text": "MY NAME IS [y]KAI[/y]."
+   "start": 23.176,
+   "end": 24.041,
+   "text": "My name is Kai.",
+   "spoken": "My name is Kai."
   },
   {
    "id": "kai",
    "who": "N",
-   "start": 25.887,
-   "end": 27.61,
-   "text": "AND FOR 12 YEARS, I BELIEVED THEM."
+   "start": 24.091,
+   "end": 25.532,
+   "text": "And for twelve years, I believed them.",
+   "spoken": "And for twelve years, I believed them."
+  },
+  {
+   "id": "shortcuts",
+   "who": "N",
+   "start": 25.652,
+   "end": 27.112,
+   "text": "I knew every branch, every bridge,",
+   "spoken": "I knew every branch, every bridge,"
+  },
+  {
+   "id": "shortcuts",
+   "who": "N",
+   "start": 27.162,
+   "end": 28.228,
+   "text": "and every secret shortcut.",
+   "spoken": "and every secret shortcut."
   },
   {
    "id": "dying",
    "who": "N",
-   "start": 28.11,
-   "end": 29.462,
-   "text": "UNTIL THE TREE STARTED [r]DYING[/r]."
+   "start": 28.728,
+   "end": 30.013,
+   "text": "Until the tree started dying.",
+   "spoken": "Until the tree started dying."
   },
   {
    "id": "brown",
    "who": "N",
-   "start": 29.862,
-   "end": 31.362,
-   "text": "FIRST, THE LEAVES TURNED [s]BROWN[/s]."
+   "start": 30.133,
+   "end": 31.458,
+   "text": "First, the leaves turned brown.",
+   "spoken": "First, the leaves turned brown."
   },
   {
    "id": "brown",
    "who": "N",
-   "start": 31.412,
-   "end": 32.945,
-   "text": "THEN THE B[y]RAN[/y]CHES STARTED TO [r]CRACK[/r]."
+   "start": 31.508,
+   "end": 32.863,
+   "text": "Then the branches started to crack.",
+   "spoken": "Then the branches started to crack."
   },
   {
    "id": "bakery",
    "who": "N",
-   "start": 33.395,
-   "end": 35.34,
-   "text": "LAST WEEK, THE [y]BAKERY[/y] [r]FELL[/r] INTO THE CLOUDS."
+   "start": 32.983,
+   "end": 34.753,
+   "text": "Last week, the bakery fell into the clouds.",
+   "spoken": "Last week, the bakery fell into the clouds."
   },
   {
    "id": "bakery",
    "who": "N",
-   "start": 35.39,
-   "end": 36.606,
-   "text": "NOBODY HEARD IT LAND."
+   "start": 34.803,
+   "end": 35.85,
+   "text": "Nobody heard it land.",
+   "spoken": "Nobody heard it land."
   },
   {
    "id": "groan",
    "who": "N",
-   "start": 37.006,
-   "end": 38.731,
-   "text": "AND EVERY NIGHT, THE TREE [r]GROANED[/r] LOUDER."
+   "start": 35.97,
+   "end": 37.522,
+   "text": "And every night, the tree groaned louder.",
+   "spoken": "And every night, the tree groaned louder."
   },
   {
    "id": "pray",
    "who": "N",
-   "start": 39.231,
-   "end": 40.546,
-   "text": "THE ELDERS SAID WE SHOULD [y]PRAY[/y]."
+   "start": 37.642,
+   "end": 39.042,
+   "text": "The elders said we should just wait.",
+   "spoken": "The elders said we should just wait."
   },
   {
    "id": "pray",
    "who": "N",
-   "start": 40.596,
-   "end": 41.73,
-   "text": "I DECIDED TO [g]CLIMB[/g]."
+   "start": 39.092,
+   "end": 40.542,
+   "text": "But the tree didn't have time to wait.",
+   "spoken": "But the tree didn't have time to wait."
+  },
+  {
+   "id": "pray",
+   "who": "N",
+   "start": 40.592,
+   "end": 41.722,
+   "text": "So I decided to climb.",
+   "spoken": "So I decided to climb."
   },
   {
    "id": "rope",
    "who": "N",
-   "start": 42.13,
-   "end": 44.395,
-   "text": "AT MIDNIGHT, I TIED A [y]ROPE[/y] TO THE LOWEST B[y]RAN[/y]CH,"
+   "start": 41.842,
+   "end": 43.827,
+   "text": "At midnight, I tied a rope to the lowest branch,",
+   "spoken": "At midnight, I tied a rope to the lowest branch,"
   },
   {
    "id": "rope",
    "who": "N",
-   "start": 44.445,
-   "end": 45.873,
-   "text": "AND I WENT DOWN [s]INTO THE FOG[/s]."
+   "start": 43.877,
+   "end": 45.116,
+   "text": "and I went down into the fog.",
+   "spoken": "and I went down into the fog."
   },
   {
    "id": "cold",
    "who": "N",
-   "start": 46.323,
-   "end": 47.478,
-   "text": "IT WAS [s]COLD[/s]. IT WAS [s]DARK[/s]."
+   "start": 45.236,
+   "end": 46.286,
+   "text": "It was cold. It was dark.",
+   "spoken": "It was cold. It was dark."
   },
   {
    "id": "cold",
    "who": "N",
-   "start": 47.528,
-   "end": 49.227,
-   "text": "AND THE [y]ROPE[/y] KEPT GOING. [y]FOR HOURS[/y]."
+   "start": 46.336,
+   "end": 47.91,
+   "text": "And the rope kept going. For hours.",
+   "spoken": "And the rope kept going. For hours."
   },
   {
    "id": "fray",
    "who": "N",
-   "start": 49.677,
-   "end": 51.517,
-   "text": "HALFWAY DOWN, THE ROPE STARTED TO [r]FRAY[/r]."
+   "start": 48.03,
+   "end": 49.645,
+   "text": "Halfway down, the rope started to fray.",
+   "spoken": "Halfway down, the rope started to fray."
   },
   {
    "id": "fray",
    "who": "N",
-   "start": 51.567,
-   "end": 53.275,
-   "text": "THEN I HEARD SOMETHING [r]SNAP[/r] ABOVE ME."
+   "start": 49.695,
+   "end": 51.197,
+   "text": "Then I heard something snap above me.",
+   "spoken": "Then I heard something snap above me."
   },
   {
    "id": "fell",
    "who": "N",
-   "start": 53.675,
-   "end": 54.227,
-   "text": "I [r]FELL[/r]."
+   "start": 51.547,
+   "end": 52.11,
+   "text": "I fell.",
+   "spoken": "I fell."
   },
   {
    "id": "soft",
    "who": "N",
-   "start": 54.677,
-   "end": 56.196,
-   "text": "AND I LANDED ON SOMETHING [y]SOFT[/y]."
+   "start": 52.56,
+   "end": 53.991,
+   "text": "And I landed on something soft.",
+   "spoken": "And I landed on something soft."
   },
   {
    "id": "ground",
    "who": "N",
-   "start": 56.596,
-   "end": 57.261,
-   "text": "IT WAS [y]GROUND[/y]."
+   "start": 54.111,
+   "end": 54.676,
+   "text": "It was ground.",
+   "spoken": "It was ground."
   },
   {
    "id": "ground",
    "who": "N",
-   "start": 57.311,
-   "end": 58.486,
-   "text": "[s]BROWN[/s], DRY [y]GROUND[/y]."
+   "start": 54.726,
+   "end": 55.721,
+   "text": "Brown, dry ground.",
+   "spoken": "Brown, dry ground."
   },
   {
    "id": "ground",
    "who": "N",
-   "start": 58.536,
-   "end": 60.265,
-   "text": "[r]CRACK[/r]ED, LIKE IT HADN'T [s]RAINED[/s] IN YEARS."
+   "start": 55.771,
+   "end": 57.274,
+   "text": "Cracked, like it hadn't rained in years.",
+   "spoken": "Cracked, like it hadn't rained in years."
   },
   {
    "id": "stones",
    "who": "N",
-   "start": 60.665,
-   "end": 62.42,
-   "text": "THERE WERE [y]GIANT WHITE ROCKS[/y] EVERYWHERE."
+   "start": 57.394,
+   "end": 58.869,
+   "text": "There were giant white rocks everywhere.",
+   "spoken": "There were giant white rocks everywhere."
   },
   {
    "id": "stones",
    "who": "N",
-   "start": 62.47,
-   "end": 63.397,
-   "text": "LIGHT AS [y]BREAD[/y]."
+   "start": 58.919,
+   "end": 59.75,
+   "text": "Light as bread.",
+   "spoken": "Light as bread."
   },
   {
    "id": "wall",
    "who": "N",
-   "start": 63.797,
-   "end": 65.107,
-   "text": "I WALKED UNTIL I REACHED [y]A WALL[/y]."
+   "start": 59.87,
+   "end": 61.04,
+   "text": "I walked until I reached a wall.",
+   "spoken": "I walked until I reached a wall."
   },
   {
    "id": "wall",
    "who": "N",
-   "start": 65.157,
-   "end": 66.517,
-   "text": "A SMOOTH, CURVED WALL..."
+   "start": 61.09,
+   "end": 62.26,
+   "text": "A smooth, curved wall...",
+   "spoken": "A smooth, curved wall..."
   },
   {
    "id": "wall",
    "who": "N",
-   "start": 66.567,
-   "end": 67.524,
-   "text": "[y]TALLER THAN OUR TREE[/y]."
+   "start": 62.31,
+   "end": 63.189,
+   "text": "taller than our tree.",
+   "spoken": "taller than our tree."
   },
   {
    "id": "edge",
    "who": "N",
-   "start": 68.024,
-   "end": 69.279,
-   "text": "I [g]CLIMB[/g]ED IT, AND AT THE TOP,"
+   "start": 63.309,
+   "end": 64.494,
+   "text": "I climbed it, and at the top,",
+   "spoken": "I climbed it, and at the top,"
   },
   {
    "id": "edge",
    "who": "N",
-   "start": 69.329,
-   "end": 70.641,
-   "text": "I SAW THE [r]EDGE OF THE WORLD[/r]."
+   "start": 64.544,
+   "end": 65.74,
+   "text": "I saw the edge of the world.",
+   "spoken": "I saw the edge of the world."
   },
   {
    "id": "kitchen",
    "who": "N",
-   "start": 71.091,
-   "end": 71.661,
-   "text": "AND BEYOND IT..."
+   "start": 66.24,
+   "end": 66.815,
+   "text": "And beyond it...",
+   "spoken": "And beyond it..."
   },
   {
    "id": "kitchen",
    "who": "N",
-   "start": 71.711,
-   "end": 72.493,
-   "text": "WAS [r]A KITCHEN[/r]."
+   "start": 66.865,
+   "end": 67.582,
+   "text": "was a kitchen.",
+   "spoken": "was a kitchen."
   },
   {
    "id": "giant",
    "who": "N",
-   "start": 72.993,
-   "end": 73.853,
-   "text": "A [y]GIANT KITCHEN[/y]."
+   "start": 67.702,
+   "end": 68.437,
+   "text": "A giant kitchen.",
+   "spoken": "A giant kitchen."
   },
   {
    "id": "giant",
    "who": "N",
-   "start": 73.903,
-   "end": 74.923,
-   "text": "WITH A [y]GIANT WINDOW[/y]."
+   "start": 68.487,
+   "end": 69.347,
+   "text": "With a giant window.",
+   "spoken": "With a giant window."
   },
   {
    "id": "giant",
    "who": "N",
-   "start": 74.973,
-   "end": 76.15,
-   "text": "AND A GIANT [y]CUP OF TEA[/y]."
+   "start": 69.397,
+   "end": 70.412,
+   "text": "And a giant cup of tea.",
+   "spoken": "And a giant cup of tea."
+  },
+  {
+   "id": "ant",
+   "who": "N",
+   "start": 70.532,
+   "end": 72.459,
+   "text": "Everything was so big, I felt like an ant.",
+   "spoken": "Everything was so big, I felt like an ant."
   },
   {
    "id": "plant",
    "who": "N",
-   "start": 76.6,
-   "end": 77.64,
-   "text": "OUR TREE WASN'T A TREE."
+   "start": 72.909,
+   "end": 73.854,
+   "text": "Our tree wasn't a tree.",
+   "spoken": "Our tree wasn't a tree."
   },
   {
    "id": "plant",
    "who": "N",
-   "start": 77.69,
-   "end": 78.64,
-   "text": "IT WAS A [r]HOUSEPLANT[/r]."
+   "start": 73.904,
+   "end": 74.705,
+   "text": "It was a houseplant.",
+   "spoken": "It was a houseplant."
   },
   {
    "id": "pot",
    "who": "N",
-   "start": 79.24,
-   "end": 80.11,
-   "text": "AND OUR WHOLE WORLD..."
+   "start": 75.205,
+   "end": 75.985,
+   "text": "And our whole world...",
+   "spoken": "And our whole world..."
   },
   {
    "id": "pot",
    "who": "N",
-   "start": 80.16,
-   "end": 81.153,
-   "text": "WAS A [r]FLOWER POT[/r]."
+   "start": 76.035,
+   "end": 76.887,
+   "text": "was a flower pot.",
+   "spoken": "was a flower pot."
   },
   {
    "id": "emma",
    "who": "N",
-   "start": 81.653,
-   "end": 84.343,
-   "text": "ON ITS SIDE, IN HUGE [y]CROOKED LETTERS[/y], SOMEONE HAD WRITTEN:"
+   "start": 77.007,
+   "end": 79.162,
+   "text": "On its side, in huge crooked letters, someone had written:",
+   "spoken": "On its side, in huge crooked letters, someone had written:"
   },
   {
    "id": "emma",
    "who": "N",
-   "start": 84.392,
-   "end": 84.803,
-   "text": "[y]EMMA'S PLANT[/y]."
+   "start": 79.212,
+   "end": 79.947,
+   "text": "Emma's plant.",
+   "spoken": "Emma's plant."
   },
   {
    "id": "emma",
    "who": "N",
-   "start": 84.853,
-   "end": 86.073,
-   "text": "DO NOT [r]FORGET TO WATER[/r]."
+   "start": 79.997,
+   "end": 81.065,
+   "text": "Do not forget to water.",
+   "spoken": "Do not forget to water."
   },
   {
    "id": "shaking",
    "who": "N",
-   "start": 86.423,
-   "end": 87.998,
-   "text": "THAT'S WHEN THE [y]GROUND[/y] STARTED [r]SHAKING[/r]."
+   "start": 81.465,
+   "end": 82.861,
+   "text": "That's when the ground started shaking.",
+   "spoken": "That's when the ground started shaking."
   },
   {
    "id": "footsteps",
    "who": "N",
-   "start": 88.448,
-   "end": 88.952,
-   "text": "FOOTSTEPS."
+   "start": 82.981,
+   "end": 83.432,
+   "text": "Footsteps.",
+   "spoken": "Footsteps."
   },
   {
    "id": "footsteps",
    "who": "N",
-   "start": 89.002,
-   "end": 89.834,
-   "text": "[r]HUGE FOOTSTEPS[/r]."
+   "start": 83.482,
+   "end": 84.233,
+   "text": "Huge footsteps.",
+   "spoken": "Huge footsteps."
   },
   {
    "id": "shadow",
    "who": "N",
-   "start": 90.284,
-   "end": 91.374,
-   "text": "A SHADOW [r]FELL[/r] OVER ME."
+   "start": 84.353,
+   "end": 85.373,
+   "text": "A shadow fell over me.",
+   "spoken": "A shadow fell over me."
   },
   {
    "id": "shadow",
    "who": "N",
-   "start": 91.424,
-   "end": 92.993,
-   "text": "AND A [r]GIANT FACE[/r] LOOKED DOWN."
+   "start": 85.423,
+   "end": 86.783,
+   "text": "And a giant face looked down.",
+   "spoken": "And a giant face looked down."
   },
   {
    "id": "girl",
    "who": "N",
-   "start": 93.443,
-   "end": 94.073,
-   "text": "IT WAS [y]A GIRL[/y]."
+   "start": 86.903,
+   "end": 87.483,
+   "text": "It was a girl.",
+   "spoken": "It was a girl."
   },
   {
    "id": "girl",
    "who": "N",
-   "start": 94.123,
-   "end": 95.839,
-   "text": "AND SHE LOOKED JUST AS [y]SCARED[/y] AS I WAS."
+   "start": 87.533,
+   "end": 89.039,
+   "text": "And she looked just as scared as I was.",
+   "spoken": "And she looked just as scared as I was."
   },
   {
    "id": "thunder",
    "who": "N",
-   "start": 96.239,
-   "end": 97.219,
-   "text": "SHE WHISPERED SOMETHING."
+   "start": 89.159,
+   "end": 89.979,
+   "text": "She whispered something.",
+   "spoken": "She whispered something."
   },
   {
    "id": "thunder",
    "who": "N",
-   "start": 97.269,
-   "end": 98.399,
-   "text": "IT SOUNDED LIKE [r]THUNDER[/r]."
+   "start": 90.029,
+   "end": 91.011,
+   "text": "It sounded like thunder.",
+   "spoken": "It sounded like thunder."
   },
   {
    "id": "water",
    "who": "N",
-   "start": 98.799,
-   "end": 100.234,
-   "text": "I DID THE ONLY THING I COULD THINK OF."
+   "start": 91.131,
+   "end": 92.386,
+   "text": "I did the only thing I could think of.",
+   "spoken": "I did the only thing I could think of."
   },
   {
    "id": "water",
    "who": "N",
-   "start": 100.284,
-   "end": 101.819,
-   "text": "I POINTED AT THE [s]DRY SOIL[/s]..."
+   "start": 92.436,
+   "end": 93.751,
+   "text": "I pointed at the dry soil...",
+   "spoken": "I pointed at the dry soil..."
   },
   {
    "id": "water",
    "who": "N",
-   "start": 101.869,
-   "end": 103.18,
-   "text": "AND I SHOUTED: [g]WATER[/g]!"
+   "start": 93.801,
+   "end": 94.937,
+   "text": "and I shouted: Water!",
+   "spoken": "and I shouted: Water!"
   },
   {
    "id": "ran",
    "who": "N",
-   "start": 103.73,
-   "end": 104.12,
-   "text": "SHE BLINKED."
+   "start": 95.057,
+   "end": 95.387,
+   "text": "She blinked.",
+   "spoken": "She blinked."
   },
   {
    "id": "ran",
    "who": "N",
-   "start": 104.17,
-   "end": 104.929,
-   "text": "THEN SHE [y]RAN[/y]."
+   "start": 95.437,
+   "end": 96.15,
+   "text": "Then she ran.",
+   "spoken": "Then she ran."
   },
   {
    "id": "rain",
    "who": "N",
-   "start": 105.379,
-   "end": 107.379,
-   "text": "THAT NIGHT, FOR THE FIRST TIME IN 100 YEARS,"
+   "start": 96.65,
+   "end": 98.395,
+   "text": "That night, for the first time in a hundred years,",
+   "spoken": "That night, for the first time in a hundred years,"
   },
   {
    "id": "rain",
    "who": "N",
-   "start": 107.429,
-   "end": 108.734,
-   "text": "IT [s]RAINED[/s] IN OUR TOWN."
+   "start": 98.445,
+   "end": 99.527,
+   "text": "it rained in our town.",
+   "spoken": "it rained in our town."
   },
   {
    "id": "drops",
    "who": "N",
-   "start": 109.134,
-   "end": 110.424,
-   "text": "DROPS AS [y]BIG AS HOUSES[/y]."
+   "start": 99.647,
+   "end": 100.807,
+   "text": "Drops as big as houses.",
+   "spoken": "Drops as big as houses."
   },
   {
    "id": "drops",
    "who": "N",
-   "start": 110.474,
-   "end": 112.08,
-   "text": "[g]RIVERS[/g] RAN DOWN THE BRANCHES."
+   "start": 100.857,
+   "end": 102.268,
+   "text": "Rivers ran down the branches.",
+   "spoken": "Rivers ran down the branches."
   },
   {
    "id": "green",
    "who": "N",
-   "start": 112.53,
-   "end": 113.975,
-   "text": "THE LEAVES TURNED [g]GREEN[/g] AGAIN."
+   "start": 102.388,
+   "end": 103.618,
+   "text": "The leaves turned green again.",
+   "spoken": "The leaves turned green again."
   },
   {
    "id": "green",
    "who": "N",
-   "start": 114.025,
-   "end": 115.407,
-   "text": "THE ELDERS CALLED IT A [y]MIRACLE[/y]."
+   "start": 103.668,
+   "end": 105.424,
+   "text": "And the whole town danced on the bridges.",
+   "spoken": "And the whole town danced on the bridges."
   },
   {
    "id": "truth",
    "who": "N",
-   "start": 115.957,
-   "end": 117.236,
-   "text": "I NEVER TOLD THEM [y]THE TRUTH[/y]."
+   "start": 105.874,
+   "end": 107.073,
+   "text": "I never told them the truth.",
+   "spoken": "I never told them the truth."
   },
   {
    "id": "sunday",
    "who": "N",
-   "start": 117.736,
-   "end": 119.281,
-   "text": "BUT EVERY SUNDAY, IT [g]STILL RAINS[/g]."
+   "start": 107.473,
+   "end": 108.858,
+   "text": "But every Sunday, it still rains.",
+   "spoken": "But every Sunday, it still rains."
   },
   {
    "id": "sunday",
    "who": "N",
-   "start": 119.331,
-   "end": 121.856,
-   "text": "AND EVERY SUNDAY, A [y]GIANT EYE[/y] LOOKS THROUGH THE CLOUDS..."
+   "start": 108.908,
+   "end": 111.078,
+   "text": "And every Sunday, a giant eye looks through the clouds...",
+   "spoken": "And every Sunday, a giant eye looks through the clouds..."
   },
   {
    "id": "sunday",
    "who": "N",
-   "start": 121.906,
-   "end": 122.75,
-   "text": "AND [g]WAVES AT ME[/g]."
+   "start": 111.128,
+   "end": 111.888,
+   "text": "and waves at me.",
+   "spoken": "and waves at me."
+  },
+  {
+   "id": "cookies",
+   "who": "N",
+   "start": 112.338,
+   "end": 112.983,
+   "text": "And sometimes...",
+   "spoken": "And sometimes..."
+  },
+  {
+   "id": "cookies",
+   "who": "N",
+   "start": 113.033,
+   "end": 114.141,
+   "text": "she even leaves us cookies.",
+   "spoken": "she even leaves us cookies."
   }
  ]
 }

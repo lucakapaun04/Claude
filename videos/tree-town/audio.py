@@ -4,7 +4,7 @@ import json, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve, resample_poly
 
 SR = 48000
-DUR = 126.8
+DUR = 117.3
 N = int(SR * DUR)
 rng = np.random.default_rng(7)
 tl = json.load(open('src/timeline_out.json'))
@@ -206,10 +206,10 @@ sfx.add(zip_(), L['fun'], .6); sfx.add(clip('cheer2') if False else np.zeros(10)
 sfx.add(click(2800, .05, 1.0), C('fun', 1) + .4, .3); sfx.add(bp(noise(.4), 400, 2000) * np.exp(-T(.4) * 6) * .3, C('fun', 1) + .6, .35)
 sfx.add(boom(1.2, 80, 40) * .4, L['rule'] + .2, .4)
 music.add(leaves(L['rope'] - L['dying'], 1.6), L['dying'], .7)
-sfx.add(crack(), C('brown', 1) + .3, .75); sfx.add(crack(), C('brown', 1) + 1.0, .5)
-sfx.add(crack(), L['bakery'] + .5, .7); sfx.add(whoosh(1.6, 3000, 300), L['bakery'] + .8, .5)
-sfx.add(groan(2.2), L['groan'], .7); sfx.add(groan(1.6), L['groan'] + 1.2, .5)
-sfx.add(click(1500, .06, 1.0), C('pray', 1) + .2, .3)
+sfx.add(crack(), C('brown', 1) + .3, .45); sfx.add(crack(), C('brown', 1) + 1.0, .3)
+sfx.add(crack(), L['bakery'] + .5, .4); sfx.add(whoosh(1.6, 3000, 300), L['bakery'] + .8, .3)
+sfx.add(groan(2.2), L['groan'], .4); sfx.add(groan(1.6), L['groan'] + 1.2, .3)
+sfx.add(crack(), C('pray', 1) + .5, .55); sfx.add(click(1500, .06, 1.0), C('pray', 2) + .2, .3)
 # night / rope / descent
 music.add(crickets(L['dying'] - L['rope'] + 12, .8) if False else np.zeros(10), L['rope'], 0)
 sfx.add(bp(noise(.5), 600, 3000) * np.sin(np.pi * T(.5) / .5) * .3, L['rope'] + .4, .5)
@@ -221,7 +221,7 @@ sfx.add(whoosh(1.6, 300, 4000), L['fell'], .7)
 sfx.add(thump(55, .5) * 1.2, L['soft'] + .45, .8); sfx.add(bp(noise(.5), 300, 2000) * np.exp(-T(.5) * 6) * .4, L['soft'] + .48, .6)
 for k in range(12): sfx.add(footstep(), L['stones'] - .4 + k * .4, .35)
 sfx.add(boing() if 'boing' in dir() else np.zeros(10), C('stones', 1) + .2, .4)
-for k in range(10): sfx.add(footstep(), L['wall'] + k * .38, .35)
+for k in range(10): sfx.add(footstep(), L['wall'] + k * .38, .2)
 for k in range(8): sfx.add(bp(noise(.15), 800, 4000) * np.exp(-T(.15) * 20) * .3, L['edge'] + .1 + k * .16, .4)
 # kitchen
 sfx.add(rev_cymbal(.8), C('edge', 1) - .7, .5); sfx.add(boom(2.4, 70, 28) * .8, C('edge', 1) + .05, .6)
@@ -236,10 +236,21 @@ for k in range(6): sfx.add(stomp(), L['ran'] + .7 + k * .3, .6 - k * .08)
 # rain & happy ending
 music.add(rain(nxt('drops') - L['rain'] + 4, 1.0), L['rain'], .5)
 for k in range(14): sfx.add(bigdrop(), L['drops'] + k * .22, .3, pan=np.sin(k) * .7)
-music.add(rain(DUR - L['sunday'], .8), L['sunday'], .8)
-birds(L['green'], L['sunday'] - L['green'], 9)
+music.add(rain(L['cookies'] - L['sunday'] + .5, .8), L['sunday'], .8)
+birds(L['green'], L['sunday'] - L['green'], 9); birds(L['cookies'], DUR - L['cookies'], 13)
 for k in range(5): sfx.add(twinkle([1046, 1318, 1568, 2093, 2637][k]), L['green'] + k * .2, .5)
 for k in range(4): sfx.add(twinkle([1568, 1318, 1046, 2093][k], 1.2), C('sunday', 2) + k * .18, .55)
+
+# new beats
+for k in range(8): sfx.add(footstep(), L['shortcuts'] + k * .17, .3, pan=.2 * (-1) ** k)
+sfx.add(zip_(), C('shortcuts', 1), .6)
+sfx.add(shimmer(1.5) * .5, L['cinnamon'] + .2, .35)
+for k in range(10): sfx.add(footstep(), L['ant'] + k * .2, .18)
+sfx.add(whoosh(2.0, 2500, 400) * .5, L['cookies'] + .3, .4); sfx.add(thump(70, .5), L['cookies'] + 2.1, .6)
+for k in range(5): sfx.add(twinkle([1046, 1318, 1568, 2093, 2637][k]), L['cookies'] + 2.1 + k * .12, .5)
+# dancing on the bridges: clap-stomp groove
+t = C('green', 1)
+while t < L['truth']: sfx.add(thump(90, .15) * .6, t, .35); sfx.add(bp(noise(.08), 1500, 6000) * np.exp(-T(.08) * 40), t + .27, .3); t += .54
 # ---------------- music: adventure theme -> tension -> wonder -> joy
 CH = {'C': [261.6, 329.6, 392.0], 'G': [196.0, 293.7, 392.0], 'Am': [220.0, 261.6, 329.6], 'F': [174.6, 261.6, 349.2], 'Dm': [146.8, 220.0, 293.7], 'E': [164.8, 246.9, 329.6]}
 def pizz(t0, t1, notes, bpm, g=.3):

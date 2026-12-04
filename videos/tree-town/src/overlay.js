@@ -1,12 +1,21 @@
 import { clamp, rng, easeOut } from './lib.js';
 
-let W, H, cards, grain, tmp, tctx;
+let W, H, cards, grain, tmp, tctx, WORDS = [];
 const COLORS = { g: '#36f07a', r: '#ff4a4a', y: '#ffd02a', w: '#ffffff', s: '#c9ced8' };
 
 export function initOverlay(w, h, tl) {
   W = w; H = h;
   const arr = tl.cards.filter(c => c.who !== 'S');
   cards = arr.map((c, i) => ({ ...c, show: c.start - .04, hide: Math.min((arr[i + 1]?.start ?? 99) - .04, c.end + .55) }));
+  // word-by-word captions: split each spoken chunk, weight by letters (+ a beat after punctuation)
+  WORDS = [];
+  arr.forEach((c, i) => {
+    const ws = (c.spoken || c.text.replace(/\[\/?[a-z]\]/g, '')).split(/\s+/).filter(Boolean);
+    const wt = ws.map(w => w.replace(/[^A-Za-z0-9']/g, '').length + 1.5 + (/[.,!?…]$/.test(w) ? 2.5 : 0));
+    const tot = wt.reduce((a, b) => a + b, 0); let acc = 0; const dur = c.end - c.start;
+    ws.forEach((w, j) => { const st = c.start + dur * acc / tot; acc += wt[j]; WORDS.push({ w: w.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9'!?]+$/g, ''), start: st, end: c.start + dur * acc / tot }); });
+  });
+  WORDS.forEach((w, i) => { w.hide = Math.min(WORDS[i + 1] ? WORDS[i + 1].start : w.end + .3, w.end + .3); });
   grain = document.createElement('canvas'); grain.width = 512; grain.height = 512;
   const g = grain.getContext('2d'); const id = g.createImageData(512, 512); const r = rng(99);
   for (let i = 0; i < id.data.length; i += 4) { const v = r() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255; }
@@ -70,6 +79,11 @@ export function drawOverlay(ctx, gl, t, fx) {
   ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; ctx.filter = 'none';
   if (fx.desat) { ctx.filter = `saturate(${1 - fx.desat}) contrast(1.15) brightness(.95)`; }
   ctx.drawImage(gl, 0, 0, W, H); ctx.filter = 'none';
+  if (fx.zoom > 0) { // zoom-blur transition at each cut
+    tctx.clearRect(0, 0, W, H); tctx.drawImage(ctx.canvas, 0, 0); const z = fx.zoom;
+    for (let i = 1; i <= 6; i++) { const sc = 1 + z * .045 * i; ctx.globalAlpha = .16 * z; ctx.drawImage(tmp, W / 2 - W * sc / 2, H / 2 - H * sc / 2, W * sc, H * sc); }
+    ctx.globalAlpha = 1;
+  }
   // glitch: RGB split + slice displacement
   if (fx.glitch > 0) {
     tctx.clearRect(0, 0, W, H); tctx.drawImage(ctx.canvas, 0, 0);
@@ -106,7 +120,7 @@ export function drawOverlay(ctx, gl, t, fx) {
   if (fx.sheet) drawSheet(ctx, fx.sheet);
   if (fx.white) { ctx.fillStyle = `rgba(255,255,255,${fx.white})`; ctx.fillRect(0, 0, W, H); }
   // subtitles
-  if (!fx.black) for (const c of cards) if (t >= c.show && t < c.hide) drawSubtitle(ctx, c, t);
+  if (!fx.black) { const w = WORDS.find(w => t >= w.start - .02 && t < w.hide); if (w && w.w) drawWord(ctx, w, t); }
   // end card
   if (fx.black && fx.endcard > 0) {
     const a = clamp(fx.endcard * 4);
@@ -197,5 +211,16 @@ function drawSheet(ctx, s) {
   const wr = s.written || 0;
   if (wr > 0) { const word = 'BONE'; const nch = Math.ceil(wr * word.length); ctx.fillStyle = '#e07a1a'; ctx.font = `900 ${118 * k}px Mont`; ctx.save(); ctx.translate(x + 500 * k, y + 300 * k); ctx.rotate(-.06); ctx.fillText(word.slice(0, nch), 0, 0); ctx.restore(); }
   if (s.paw) { ctx.fillStyle = 'rgba(120,70,30,.75)'; const px = x + w - 140 * k, py = y + h - 110 * k; [[0, 0, 34], [-42, -44, 16], [-12, -60, 16], [22, -60, 16], [50, -42, 16]].forEach(([a, b, r]) => { ctx.beginPath(); ctx.ellipse(px + a * k, py + b * k, r * k, r * 1.2 * k, 0, 0, 7); ctx.fill(); }); }
+  ctx.restore();
+}
+
+function drawWord(ctx, w, t) {
+  const k = W / 1080, age = t - w.start; const pop = Math.min(1, Math.max(0, age / .09));
+  const sc = .82 + .18 * (1 - Math.pow(1 - pop, 3)) + (age < .12 ? Math.sin(age / .12 * Math.PI) * .05 : 0);
+  const size = 92 * k; ctx.save(); ctx.translate(W / 2, H * .62); ctx.scale(sc, sc);
+  ctx.font = `800 ${size}px Mont`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 10 * k; ctx.shadowOffsetY = 5 * k;
+  ctx.lineWidth = 13 * k; ctx.strokeStyle = '#1a1a1a'; ctx.strokeText(w.w, 0, 0);
+  ctx.shadowColor = 'transparent'; ctx.fillStyle = '#ffffff'; ctx.fillText(w.w, 0, 0);
   ctx.restore();
 }

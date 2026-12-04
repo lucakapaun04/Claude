@@ -31,7 +31,7 @@ t = 0.0
 for line in tl['vo']:
     t += line.get('pause', 0.25); lines[line['id']] = round(t, 3)
     texts = [c[0] for c in line['cards']]
-    s = narrate(k, ' '.join(texts), SPEED, PITCH); d = len(s) / SR
+    s = narrate(k, ' '.join(texts)); d = len(s) / SR
     i0 = int(t * SR); n = min(len(s), len(out) - i0); out[i0:i0 + n] += s[:n]
     # card boundaries at real pauses
     gaps = [g for g in pauses(s) if .15 < g[0] < d - .15]; total = sum(len(x) for x in texts); acc = 0; bounds = [0.0]
@@ -41,7 +41,7 @@ for line in tl['vo']:
         bounds.append(max(bounds[-1] + .2, best[0]))
     bounds.append(d)
     for ci, (spoken, shown) in enumerate(line['cards']):
-        cards.append(dict(id=line['id'], who='N', start=round(t + bounds[ci], 3), end=round(t + bounds[ci + 1] - (.05 if ci < len(texts) - 1 else 0), 3), text=shown))
+        cards.append(dict(id=line['id'], who='N', start=round(t + bounds[ci], 3), end=round(t + bounds[ci + 1] - (.05 if ci < len(texts) - 1 else 0), 3), text=shown, spoken=spoken))
     t += d
     print(f"{line['id']:10s} {lines[line['id']]:6.2f} -> {t:6.2f}  cuts {[round(b, 2) for b in bounds[1:-1]]}")
 sf.write('build/vo_N.wav', out, SR)

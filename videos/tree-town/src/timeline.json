@@ -1,5 +1,5 @@
 {
- "duration": 126.8,
+ "duration": 117.3,
  "vo": [
   {
    "id": "hook",
@@ -8,116 +8,142 @@
    "cards": [
     [
      "In this town, nobody has ever touched the ground.",
-     "IN THIS TOWN, NOBODY HAS EVER [y]TOUCHED THE [y]GROUND[/y][/y]."
+     "In this town, nobody has ever touched the ground."
     ]
    ]
   },
   {
    "id": "notme",
    "who": "N",
-   "pause": 0.35,
+   "pause": 0.12,
    "cards": [
     [
      "Not me. Not my parents.",
-     "NOT ME. NOT MY PARENTS."
+     "Not me. Not my parents."
     ],
     [
      "Not anyone in three hundred years.",
-     "NOT ANYONE IN [y]300 YEARS[/y]."
+     "Not anyone in three hundred years."
     ]
    ]
   },
   {
    "id": "tree",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "Because our whole town is built in one giant tree.",
-     "BECAUSE OUR WHOLE TOWN IS BUILT IN [g]ONE GIANT TREE[/g]."
+     "Because our whole town is built in one giant tree."
     ]
    ]
   },
   {
    "id": "houses",
    "who": "N",
-   "pause": 0.35,
+   "pause": 0.12,
    "cards": [
     [
      "Houses on every branch.",
-     "HOUSES ON EVERY B[y]RAN[/y]CH."
+     "Houses on every branch."
     ],
     [
      "Bridges between the leaves.",
-     "BRIDGES BETWEEN THE LEAVES."
+     "Bridges between the leaves."
     ],
     [
      "A school, a market, and a library,",
-     "A SCHOOL, A MARKET, AND A LIBRARY,"
+     "A school, a market, and a library,"
     ],
     [
      "all hanging above a sea of clouds.",
-     "ALL HANGING ABOVE A [y]SEA OF CLOUDS[/y]."
+     "all hanging above a sea of clouds."
     ]
    ]
   },
   {
    "id": "fun",
    "who": "N",
-   "pause": 0.35,
+   "pause": 0.12,
    "cards": [
     [
      "Kids zipline to school.",
-     "KIDS [y]ZIPLINE[/y] TO SCHOOL."
+     "Kids zipline to school."
     ],
     [
      "Grandmas fish in the clouds.",
-     "GRANDMAS [y]FISH IN THE CLOUDS[/y]."
+     "Grandmas fish in the clouds."
+    ]
+   ]
+  },
+  {
+   "id": "cinnamon",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "The bakery smelled like cinnamon every single morning.",
+     "The bakery smelled like cinnamon every single morning."
     ]
    ]
   },
   {
    "id": "rule",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "And there's only one rule.",
-     "AND THERE'S ONLY [r]ONE RULE[/r]."
+     "And there's only one rule."
     ],
     [
      "Never climb below the last branch.",
-     "NEVER [g]CLIMB[/g] BELOW THE [r]LAST B[y]RAN[/y]CH[/r]."
+     "Never climb below the last branch."
     ]
    ]
   },
   {
    "id": "elders",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "The elders say there's nothing down there.",
-     "THE ELDERS SAY THERE'S [y]NOTHING DOWN THERE[/y]."
+     "The elders say there's nothing down there."
     ],
     [
      "Just fog. Forever.",
-     "JUST FOG. [s]FOREVER[/s]."
+     "Just fog. Forever."
     ]
    ]
   },
   {
    "id": "kai",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "My name is Kai.",
-     "MY NAME IS [y]KAI[/y]."
+     "My name is Kai."
     ],
     [
      "And for twelve years, I believed them.",
-     "AND FOR 12 YEARS, I BELIEVED THEM."
+     "And for twelve years, I believed them."
+    ]
+   ]
+  },
+  {
+   "id": "shortcuts",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "I knew every branch, every bridge,",
+     "I knew every branch, every bridge,"
+    ],
+    [
+     "and every secret shortcut.",
+     "and every secret shortcut."
     ]
    ]
   },
@@ -128,119 +154,123 @@
    "cards": [
     [
      "Until the tree started dying.",
-     "UNTIL THE TREE STARTED [r]DYING[/r]."
+     "Until the tree started dying."
     ]
    ]
   },
   {
    "id": "brown",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "First, the leaves turned brown.",
-     "FIRST, THE LEAVES TURNED [s]BROWN[/s]."
+     "First, the leaves turned brown."
     ],
     [
      "Then the branches started to crack.",
-     "THEN THE B[y]RAN[/y]CHES STARTED TO [r]CRACK[/r]."
+     "Then the branches started to crack."
     ]
    ]
   },
   {
    "id": "bakery",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "Last week, the bakery fell into the clouds.",
-     "LAST WEEK, THE [y]BAKERY[/y] [r]FELL[/r] INTO THE CLOUDS."
+     "Last week, the bakery fell into the clouds."
     ],
     [
      "Nobody heard it land.",
-     "NOBODY HEARD IT LAND."
+     "Nobody heard it land."
     ]
    ]
   },
   {
    "id": "groan",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "And every night, the tree groaned louder.",
-     "AND EVERY NIGHT, THE TREE [r]GROANED[/r] LOUDER."
+     "And every night, the tree groaned louder."
     ]
    ]
   },
   {
    "id": "pray",
    "who": "N",
-   "pause": 0.5,
+   "pause": 0.12,
    "cards": [
     [
-     "The elders said we should pray.",
-     "THE ELDERS SAID WE SHOULD [y]PRAY[/y]."
+     "The elders said we should just wait.",
+     "The elders said we should just wait."
     ],
     [
-     "I decided to climb.",
-     "I DECIDED TO [g]CLIMB[/g]."
+     "But the tree didn't have time to wait.",
+     "But the tree didn't have time to wait."
+    ],
+    [
+     "So I decided to climb.",
+     "So I decided to climb."
     ]
    ]
   },
   {
    "id": "rope",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "At midnight, I tied a rope to the lowest branch,",
-     "AT MIDNIGHT, I TIED A [y]ROPE[/y] TO THE LOWEST B[y]RAN[/y]CH,"
+     "At midnight, I tied a rope to the lowest branch,"
     ],
     [
      "and I went down into the fog.",
-     "AND I WENT DOWN [s]INTO THE FOG[/s]."
+     "and I went down into the fog."
     ]
    ]
   },
   {
    "id": "cold",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "It was cold. It was dark.",
-     "IT WAS [s]COLD[/s]. IT WAS [s]DARK[/s]."
+     "It was cold. It was dark."
     ],
     [
      "And the rope kept going. For hours.",
-     "AND THE [y]ROPE[/y] KEPT GOING. [y]FOR HOURS[/y]."
+     "And the rope kept going. For hours."
     ]
    ]
   },
   {
    "id": "fray",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "Halfway down, the rope started to fray.",
-     "HALFWAY DOWN, THE ROPE STARTED TO [r]FRAY[/r]."
+     "Halfway down, the rope started to fray."
     ],
     [
      "Then I heard something snap above me.",
-     "THEN I HEARD SOMETHING [r]SNAP[/r] ABOVE ME."
+     "Then I heard something snap above me."
     ]
    ]
   },
   {
    "id": "fell",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.35,
    "cards": [
     [
      "I fell.",
-     "I [r]FELL[/r]."
+     "I fell."
     ]
    ]
   },
@@ -251,109 +281,120 @@
    "cards": [
     [
      "And I landed on something soft.",
-     "AND I LANDED ON SOMETHING [y]SOFT[/y]."
+     "And I landed on something soft."
     ]
    ]
   },
   {
    "id": "ground",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "It was ground.",
-     "IT WAS [y]GROUND[/y]."
+     "It was ground."
     ],
     [
      "Brown, dry ground.",
-     "[s]BROWN[/s], DRY [y]GROUND[/y]."
+     "Brown, dry ground."
     ],
     [
      "Cracked, like it hadn't rained in years.",
-     "[r]CRACK[/r]ED, LIKE IT HADN'T [s]RAINED[/s] IN YEARS."
+     "Cracked, like it hadn't rained in years."
     ]
    ]
   },
   {
    "id": "stones",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "There were giant white rocks everywhere.",
-     "THERE WERE [y]GIANT WHITE ROCKS[/y] EVERYWHERE."
+     "There were giant white rocks everywhere."
     ],
     [
      "Light as bread.",
-     "LIGHT AS [y]BREAD[/y]."
+     "Light as bread."
     ]
    ]
   },
   {
    "id": "wall",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "I walked until I reached a wall.",
-     "I WALKED UNTIL I REACHED [y]A WALL[/y]."
+     "I walked until I reached a wall."
     ],
     [
      "A smooth, curved wall...",
-     "A SMOOTH, CURVED WALL..."
+     "A smooth, curved wall..."
     ],
     [
      "taller than our tree.",
-     "[y]TALLER THAN OUR TREE[/y]."
+     "taller than our tree."
     ]
    ]
   },
   {
    "id": "edge",
    "who": "N",
-   "pause": 0.5,
+   "pause": 0.12,
    "cards": [
     [
      "I climbed it, and at the top,",
-     "I [g]CLIMB[/g]ED IT, AND AT THE TOP,"
+     "I climbed it, and at the top,"
     ],
     [
      "I saw the edge of the world.",
-     "I SAW THE [r]EDGE OF THE WORLD[/r]."
+     "I saw the edge of the world."
     ]
    ]
   },
   {
    "id": "kitchen",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.5,
    "cards": [
     [
      "And beyond it...",
-     "AND BEYOND IT..."
+     "And beyond it..."
     ],
     [
      "was a kitchen.",
-     "WAS [r]A KITCHEN[/r]."
+     "was a kitchen."
     ]
    ]
   },
   {
    "id": "giant",
    "who": "N",
-   "pause": 0.5,
+   "pause": 0.12,
    "cards": [
     [
      "A giant kitchen.",
-     "A [y]GIANT KITCHEN[/y]."
+     "A giant kitchen."
     ],
     [
      "With a giant window.",
-     "WITH A [y]GIANT WINDOW[/y]."
+     "With a giant window."
     ],
     [
      "And a giant cup of tea.",
-     "AND A GIANT [y]CUP OF TEA[/y]."
+     "And a giant cup of tea."
+    ]
+   ]
+  },
+  {
+   "id": "ant",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Everything was so big, I felt like an ant.",
+     "Everything was so big, I felt like an ant."
     ]
    ]
   },
@@ -364,225 +405,240 @@
    "cards": [
     [
      "Our tree wasn't a tree.",
-     "OUR TREE WASN'T A TREE."
+     "Our tree wasn't a tree."
     ],
     [
      "It was a houseplant.",
-     "IT WAS A [r]HOUSEPLANT[/r]."
+     "It was a houseplant."
     ]
    ]
   },
   {
    "id": "pot",
    "who": "N",
-   "pause": 0.6,
+   "pause": 0.5,
    "cards": [
     [
      "And our whole world...",
-     "AND OUR WHOLE WORLD..."
+     "And our whole world..."
     ],
     [
      "was a flower pot.",
-     "WAS A [r]FLOWER POT[/r]."
+     "was a flower pot."
     ]
    ]
   },
   {
    "id": "emma",
    "who": "N",
-   "pause": 0.5,
+   "pause": 0.12,
    "cards": [
     [
      "On its side, in huge crooked letters, someone had written:",
-     "ON ITS SIDE, IN HUGE [y]CROOKED LETTERS[/y], SOMEONE HAD WRITTEN:"
+     "On its side, in huge crooked letters, someone had written:"
     ],
     [
      "Emma's plant.",
-     "[y]EMMA'S PLANT[/y]."
+     "Emma's plant."
     ],
     [
      "Do not forget to water.",
-     "DO NOT [r]FORGET TO WATER[/r]."
+     "Do not forget to water."
     ]
    ]
   },
   {
    "id": "shaking",
    "who": "N",
-   "pause": 0.35,
+   "pause": 0.4,
    "cards": [
     [
      "That's when the ground started shaking.",
-     "THAT'S WHEN THE [y]GROUND[/y] STARTED [r]SHAKING[/r]."
+     "That's when the ground started shaking."
     ]
    ]
   },
   {
    "id": "footsteps",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "Footsteps.",
-     "FOOTSTEPS."
+     "Footsteps."
     ],
     [
      "Huge footsteps.",
-     "[r]HUGE FOOTSTEPS[/r]."
+     "Huge footsteps."
     ]
    ]
   },
   {
    "id": "shadow",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "A shadow fell over me.",
-     "A SHADOW [r]FELL[/r] OVER ME."
+     "A shadow fell over me."
     ],
     [
      "And a giant face looked down.",
-     "AND A [r]GIANT FACE[/r] LOOKED DOWN."
+     "And a giant face looked down."
     ]
    ]
   },
   {
    "id": "girl",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "It was a girl.",
-     "IT WAS [y]A GIRL[/y]."
+     "It was a girl."
     ],
     [
      "And she looked just as scared as I was.",
-     "AND SHE LOOKED JUST AS [y]SCARED[/y] AS I WAS."
+     "And she looked just as scared as I was."
     ]
    ]
   },
   {
    "id": "thunder",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "She whispered something.",
-     "SHE WHISPERED SOMETHING."
+     "She whispered something."
     ],
     [
      "It sounded like thunder.",
-     "IT SOUNDED LIKE [r]THUNDER[/r]."
+     "It sounded like thunder."
     ]
    ]
   },
   {
    "id": "water",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "I did the only thing I could think of.",
-     "I DID THE ONLY THING I COULD THINK OF."
+     "I did the only thing I could think of."
     ],
     [
      "I pointed at the dry soil...",
-     "I POINTED AT THE [s]DRY SOIL[/s]..."
+     "I pointed at the dry soil..."
     ],
     [
      "and I shouted: Water!",
-     "AND I SHOUTED: [g]WATER[/g]!"
+     "and I shouted: Water!"
     ]
    ]
   },
   {
    "id": "ran",
    "who": "N",
-   "pause": 0.55,
+   "pause": 0.12,
    "cards": [
     [
      "She blinked.",
-     "SHE BLINKED."
+     "She blinked."
     ],
     [
      "Then she ran.",
-     "THEN SHE [y]RAN[/y]."
+     "Then she ran."
     ]
    ]
   },
   {
    "id": "rain",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.5,
    "cards": [
     [
      "That night, for the first time in a hundred years,",
-     "THAT NIGHT, FOR THE FIRST TIME IN 100 YEARS,"
+     "That night, for the first time in a hundred years,"
     ],
     [
      "it rained in our town.",
-     "IT [s]RAINED[/s] IN OUR TOWN."
+     "it rained in our town."
     ]
    ]
   },
   {
    "id": "drops",
    "who": "N",
-   "pause": 0.4,
+   "pause": 0.12,
    "cards": [
     [
      "Drops as big as houses.",
-     "DROPS AS [y]BIG AS HOUSES[/y]."
+     "Drops as big as houses."
     ],
     [
      "Rivers ran down the branches.",
-     "[g]RIVERS[/g] RAN DOWN THE BRANCHES."
+     "Rivers ran down the branches."
     ]
    ]
   },
   {
    "id": "green",
    "who": "N",
-   "pause": 0.45,
+   "pause": 0.12,
    "cards": [
     [
      "The leaves turned green again.",
-     "THE LEAVES TURNED [g]GREEN[/g] AGAIN."
+     "The leaves turned green again."
     ],
     [
-     "The elders called it a miracle.",
-     "THE ELDERS CALLED IT A [y]MIRACLE[/y]."
+     "And the whole town danced on the bridges.",
+     "And the whole town danced on the bridges."
     ]
    ]
   },
   {
    "id": "truth",
    "who": "N",
-   "pause": 0.55,
+   "pause": 0.45,
    "cards": [
     [
      "I never told them the truth.",
-     "I NEVER TOLD THEM [y]THE TRUTH[/y]."
+     "I never told them the truth."
     ]
    ]
   },
   {
    "id": "sunday",
    "who": "N",
-   "pause": 0.5,
+   "pause": 0.4,
    "cards": [
     [
      "But every Sunday, it still rains.",
-     "BUT EVERY SUNDAY, IT [g]STILL RAINS[/g]."
+     "But every Sunday, it still rains."
     ],
     [
      "And every Sunday, a giant eye looks through the clouds...",
-     "AND EVERY SUNDAY, A [y]GIANT EYE[/y] LOOKS THROUGH THE CLOUDS..."
+     "And every Sunday, a giant eye looks through the clouds..."
     ],
     [
      "and waves at me.",
-     "AND [g]WAVES AT ME[/g]."
+     "and waves at me."
+    ]
+   ]
+  },
+  {
+   "id": "cookies",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "And sometimes...",
+     "And sometimes..."
+    ],
+    [
+     "she even leaves us cookies.",
+     "she even leaves us cookies."
     ]
    ]
   }

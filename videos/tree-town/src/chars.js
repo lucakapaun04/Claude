@@ -36,7 +36,8 @@ function faceTex(expr, o) {
     if (o.blush || E.mouth === 'laugh') { g.fillStyle = 'rgba(255,110,110,.3)'; g.beginPath(); g.ellipse(62, 150, 20, 10, 0, 0, 7); g.ellipse(194, 150, 20, 10, 0, 0, 7); g.fill(); }
     [[84, 118], [172, 118]].forEach(([x, y], i) => {
       const side = i ? 1 : -1;
-      if (E.closed === 'sleep') { g.strokeStyle = ink; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.arc(x, y - 4, 20, .15 * Math.PI, .85 * Math.PI); g.stroke(); }
+      if (o.blink && !E.closed) { g.strokeStyle = ink; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - 22, y + 2); g.quadraticCurveTo(x, y + 9, x + 22, y + 2); g.stroke(); }
+      else if (E.closed === 'sleep') { g.strokeStyle = ink; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.arc(x, y - 4, 20, .15 * Math.PI, .85 * Math.PI); g.stroke(); }
       else if (E.closed === 'happy') { g.strokeStyle = ink; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(x, y + 8, 20, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke(); }
       else if (o.shades) { /* sunglasses drawn below */ }
       else {
@@ -122,21 +123,30 @@ export function setMoney(s, text, color = s.userData.color, h = s.userData.baseH
 }
 
 // ---------------------------------------------------------------- characters
+export const CLOCK = { t: 0 };
+const pcache = new Map();
+function pmat(color, o = {}) { const k = color + JSON.stringify(o); if (!pcache.has(k)) pcache.set(k, new THREE.MeshPhysicalMaterial({ color, roughness: .42, metalness: 0, clearcoat: .45, clearcoatRoughness: .35, ...o })); return pcache.get(k); }
+let headGeo = null, faceGeo = null, hairBall = null;
+function roundCyl(r, h, c, seg = 40) { const pts = [new THREE.Vector2(0, -h / 2)]; for (let i = 0; i <= 8; i++) { const a = -Math.PI / 2 + i / 8 * Math.PI / 2; pts.push(new THREE.Vector2(r - c + Math.cos(a) * c, -h / 2 + c + Math.sin(a) * c)); } for (let i = 0; i <= 8; i++) { const a = i / 8 * Math.PI / 2; pts.push(new THREE.Vector2(r - c + Math.cos(a) * c, h / 2 - c + Math.sin(a) * c)); } pts.push(new THREE.Vector2(0, h / 2)); return new THREE.LatheGeometry(pts, seg); }
+function blob(m, x, y, z, sx, sy, sz, rx = 0, ry = 0, rz = 0) { hairBall ||= new THREE.SphereGeometry(1, 20, 14); const b = new THREE.Mesh(hairBall, m); b.position.set(x, y, z); b.scale.set(sx, sy, sz); b.rotation.set(rx, ry, rz); b.castShadow = true; return b; }
+function starGeo(r1, r2) { const sh = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2 + Math.PI / 2, r = i % 2 ? r2 : r1; i ? sh.lineTo(Math.cos(a) * r, Math.sin(a) * r) : sh.moveTo(Math.cos(a) * r, Math.sin(a) * r); } return new THREE.ExtrudeGeometry(sh, { depth: .03, bevelEnabled: true, bevelThickness: .01, bevelSize: .01, bevelSegments: 2 }); }
 export function makeChar(o = {}) {
   const c = { skin: '#f2c49b', shirt: '#888', pants: '#334', shoes: '#222', hair: '#222', hairStyle: 'short', iris: '#5a3a1a', scale: 1, money: '+$100', moneyColor: GOLD, moneyH: .6, ...o };
   const root = new THREE.Group(); const body = new THREE.Group(); root.add(body);
-  const skinM = mat(c.skin), shirtM = mat(c.shirt, { roughness: .6 }), pantsM = mat(c.pants), shoeM = mat(c.shoes, { roughness: .5 }), hairM = mat(c.hair, { roughness: .8 });
+  const skinM = pmat(c.skin), shirtM = pmat(c.shirt, { roughness: .55 }), pantsM = pmat(c.pants, { roughness: .6 }), shoeM = pmat(c.shoes), hairM = pmat(c.hair, { roughness: .5, clearcoat: .6 });
   const legs = [];
   for (const sx of [-.26, .26]) {
     const pivot = new THREE.Group(); pivot.position.set(sx, 1.0, 0);
     if (c.shorts) { pivot.add(mesh(rbox(.5, .48, .52, .1), pantsM, 0, -.22, 0)); pivot.add(mesh(rbox(.42, .5, .44, .1), skinM, 0, -.66, 0)); }
-    else pivot.add(mesh(rbox(.48, .95, .5, .1), pantsM, 0, -.47, 0));
+    else pivot.add(mesh(rbox(.5, .95, .52, .12), pantsM, 0, -.47, 0));
     pivot.add(mesh(rbox(.52, .22, .64, .09), shoeM, 0, -.9, .06));
     pivot.add(mesh(rbox(.54, .07, .66, .03), mat('#ffffff'), 0, -1.0, .06));
     body.add(pivot); legs.push(pivot);
   }
   const torso = new THREE.Group(); torso.position.y = 1.0; body.add(torso);
-  torso.add(mesh(rbox(1.04, 1.02, .56, .16), shirtM, 0, .5, 0));
+  torso.add(mesh(rbox(1.06, 1.02, .58, .2), shirtM, 0, .5, 0));
+  if (c.overalls) { const om = pmat(c.overalls, { roughness: .6 }); torso.add(mesh(rbox(.74, .5, .06, .04), om, 0, .27, .3)); for (const sx of [-.3, .3]) { torso.add(mesh(rbox(.14, .56, .05, .03), om, sx, .74, .3)); torso.add(mesh(new THREE.CylinderGeometry(.045, .045, .03, 12).rotateX(Math.PI / 2), pmat('#ffd23f', { metalness: .6 }), sx, .5, .33)); } torso.add(mesh(rbox(1.08, .24, .6, .08), om, 0, .1, 0)); }
+  if (c.emblem) { const st = new THREE.Mesh(starGeo(.17, .075), pmat(c.emblem, { emissive: c.emblem, emissiveIntensity: .15 })); st.position.set(0, .6, .29); torso.add(st); const disc = mesh(new THREE.CylinderGeometry(.24, .24, .02, 32).rotateX(Math.PI / 2), pmat(c.emblemBg || '#1f4fa8'), 0, .6, .29); torso.add(disc); }
   if (c.trim) { torso.add(mesh(rbox(.08, 1.0, .04, .02), mat(c.trim, { metalness: .8, roughness: .3 }), -.12, .5, .29)); torso.add(mesh(rbox(.08, 1.0, .04, .02), mat(c.trim, { metalness: .8, roughness: .3 }), .12, .5, .29)); torso.add(mesh(rbox(1.08, .1, .6, .04), mat(c.trim, { metalness: .8, roughness: .3 }), 0, .02, 0)); }
   if (c.tie) { torso.add(mesh(rbox(.16, .62, .05, .03), mat(c.tie), 0, .62, .3)); torso.add(mesh(rbox(.42, .2, .04, .03), mat('#f4f4f4'), 0, .95, .29)); }
   if (c.lapels) { for (const sx of [-.22, .22]) { const l = mesh(rbox(.18, .5, .04, .02), mat(c.lapels), sx, .78, .3); l.rotation.z = sx > 0 ? .35 : -.35; torso.add(l); } }
@@ -147,27 +157,33 @@ export function makeChar(o = {}) {
   const arms = [];
   for (const sx of [-.74, .74]) {
     const pivot = new THREE.Group(); pivot.position.set(sx, 1.88, 0);
-    pivot.add(mesh(rbox(.42, .82, .44, .12), c.sleeve ? mat(c.sleeve) : shirtM, 0, -.38, 0));
-    pivot.add(mesh(rbox(.38, .24, .4, .1), skinM, 0, -.9, 0));
+    pivot.add(mesh(rbox(.47, .8, .48, .15), c.sleeve ? pmat(c.sleeve, { roughness: .55 }) : shirtM, 0, -.37, 0));
+    pivot.add(mesh(rbox(.42, .28, .44, .13), skinM, 0, -.9, 0));
     body.add(pivot); arms.push(pivot);
   }
   const head = new THREE.Group(); head.position.y = 2.05; body.add(head);
-  head.add(mesh(rbox(.92, .84, .84, .22), skinM, 0, .44, 0));
-  const faceMat = new THREE.MeshStandardMaterial({ transparent: true, roughness: .6, map: faceTex('neutral', c), depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
-  const face = new THREE.Mesh(new THREE.PlaneGeometry(.84, .78), faceMat); face.position.set(0, .44, .425); head.add(face);
+  headGeo ||= roundCyl(.47, .88, .2); faceGeo ||= new THREE.CylinderGeometry(.473, .473, .8, 28, 1, true, -1.0, 2.0);
+  const hm = new THREE.Mesh(headGeo, skinM); hm.position.y = .44; hm.castShadow = true; head.add(hm);
+  const faceMat = new THREE.MeshPhysicalMaterial({ transparent: true, roughness: .4, clearcoat: .5, map: faceTex('neutral', c), depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
+  const face = new THREE.Mesh(faceGeo, faceMat); face.position.set(0, .44, 0); head.add(face);
   const H = c.hairStyle, r = rng(c.seed || 3);
-  if (H === 'spiky') {
+  const cap = () => { head.add(blob(hairM, 0, .84, -.02, .5, .3, .5)); head.add(blob(hairM, 0, .6, -.16, .49, .36, .36)); };
+  if (H === 'spiky' || H === 'tufts') {
+    cap();
+    [[-.3, .98, .2, .2, .16, .26, -.5, 0, .5], [-.1, 1.03, .24, .22, .17, .28, -.6, 0, .15], [.12, 1.03, .23, .22, .17, .28, -.6, 0, -.2], [.32, .97, .18, .2, .15, .26, -.5, 0, -.55], [-.2, 1.04, -.05, .23, .18, .26, .2, 0, .3], [.15, 1.06, -.08, .24, .18, .26, .2, 0, -.3], [0, 1.0, -.3, .26, .2, .24, .6, 0, 0],
+     [-.3, .86, .34, .14, .1, .14, -.9, 0, .4], [-.08, .87, .4, .15, .1, .14, -1.0, 0, .1], [.15, .87, .39, .15, .1, .14, -1.0, 0, -.2], [.34, .85, .32, .13, .1, .13, -.9, 0, -.5], [-.47, .72, .02, .09, .2, .2, 0, 0, .1], [.47, .72, .02, .09, .2, .2, 0, 0, -.1]].forEach(a => head.add(blob(hairM, ...a)));
+  } else if (H === '_oldspiky') {
     head.add(mesh(rbox(.98, .26, .9, .1), hairM, 0, .86, -.02)); head.add(mesh(rbox(.98, .5, .3, .1), hairM, 0, .64, -.3));
     for (let i = 0; i < 9; i++) { const sp = new THREE.Mesh(new THREE.ConeGeometry(.15, .42, 4), hairM); sp.position.set(-.36 + (i % 5) * .18, 1.02, .25 - Math.floor(i / 5) * .4); sp.rotation.set(.35 - Math.floor(i / 5) * .5, r(), (i % 5 - 2) * -.18); sp.castShadow = true; head.add(sp); }
     for (const sx of [-.47, .47]) head.add(mesh(rbox(.07, .34, .44, .03), hairM, sx, .66, -.08));
   } else if (H === 'slick') {
     head.add(mesh(rbox(1.0, .3, .94, .14), hairM, 0, .88, -.04)); head.add(mesh(rbox(1.0, .55, .3, .1), hairM, 0, .62, -.32));
     const q = mesh(rbox(.9, .22, .4, .1), hairM, .05, .98, .2); q.rotation.z = -.12; head.add(q);
-  } else if (H === 'short') { head.add(mesh(rbox(.96, .22, .88, .1), hairM, 0, .86, -.02)); head.add(mesh(rbox(.96, .5, .3, .1), hairM, 0, .66, -.3)); }
-  else if (H === 'pigtails') { head.add(mesh(rbox(.98, .24, .9, .11), hairM, 0, .88, -.02)); head.add(mesh(rbox(.98, .6, .3, .1), hairM, 0, .6, -.3)); for (const sx of [-.6, .6]) head.add(mesh(new THREE.SphereGeometry(.2, 12, 10), hairM, sx, .7, -.1)); }
-  else if (H === 'bun') { head.add(mesh(rbox(.98, .24, .9, .11), hairM, 0, .88, -.02)); head.add(mesh(rbox(.98, .66, .32, .1), hairM, 0, .58, -.3)); head.add(mesh(new THREE.SphereGeometry(.24, 14, 10), hairM, 0, 1.02, -.3)); }
+  } else if (H === 'short') { cap(); head.add(blob(hairM, 0, .9, .18, .44, .14, .3, -.3)); }
+  else if (H === 'pigtails') { cap(); head.add(blob(hairM, 0, .88, .26, .42, .13, .22, -.4)); for (const sx of [-.58, .58]) { head.add(blob(hairM, sx, .72, -.1, .2, .22, .2)); head.add(blob(pmat('#ff6fa5'), sx * .86, .82, -.08, .07, .07, .07)); } }
+  else if (H === 'bun' || H === 'grayBun') { cap(); head.add(blob(hairM, 0, .88, .24, .44, .12, .22, -.4)); head.add(blob(hairM, 0, 1.06, -.24, .24, .22, .24)); }
   else if (H === 'bowl') { head.add(mesh(rbox(1.1, .5, 1.0, .24), hairM, 0, .86, -.02)); head.add(mesh(rbox(1.12, .3, .2, .1), hairM, 0, .7, .42)); for (const sx of [-.53, .53]) head.add(mesh(rbox(.1, .5, .9, .05), hairM, sx, .6, -.02)); head.add(mesh(rbox(1.1, .6, .3, .1), hairM, 0, .6, -.34)); }
-  else if (H === 'long') { head.add(mesh(rbox(.98, .24, .9, .11), hairM, 0, .88, -.02)); head.add(mesh(rbox(1.0, 1.0, .34, .1), hairM, 0, .45, -.3)); for (const sx of [-.49, .49]) head.add(mesh(rbox(.1, .9, .5, .04), hairM, sx, .45, -.1)); }
+  else if (H === 'long') { cap(); head.add(blob(hairM, 0, .88, .24, .44, .12, .22, -.4)); head.add(blob(hairM, 0, .4, -.24, .5, .55, .26)); for (const sx of [-.46, .46]) head.add(blob(hairM, sx, .48, -.04, .1, .42, .26)); }
   if (c.hat === 'cap') { head.add(mesh(rbox(.98, .26, .92, .1), mat(c.hatColor || '#e33'), 0, .95, 0)); head.add(mesh(rbox(.9, .05, .42, .02), mat(c.hatColor || '#e33'), 0, .86, .56)); }
   // sunglasses as a separate mesh so they can slide off
   let shades = null;
@@ -181,7 +197,14 @@ export function makeChar(o = {}) {
   root.scale.setScalar(c.scale);
   const api = {
     root, body, head, arms, legs, torso, money, face, shades, cfg: c,
-    setExpr(e, extra = {}) { const key = e + JSON.stringify(extra); if (api._ek === key) return; api._ek = key; faceMat.map = faceTex(e, { ...c, shades: c.shades && !extra.noShades, ...extra }); faceMat.needsUpdate = true; },
+    setExpr(e, extra = {}) { api._last = [e, extra]; const key = e + JSON.stringify(extra) + (api._blink ? 'b' : ''); if (api._ek === key) return; api._ek = key; faceMat.map = faceTex(e, { ...c, shades: c.shades && !extra.noShades, ...extra, blink: !!api._blink }); faceMat.needsUpdate = true; },
+    update(t) {
+      const s = (c.seed || 1) * 1.7 + c.skin.charCodeAt(2) * .1;
+      head.rotation.y += Math.sin(t * .8 + s) * .06; head.rotation.x += Math.sin(t * 1.13 + s) * .025; head.rotation.z += Math.sin(t * .6 + s * 2) * .02;
+      arms[0].rotation.x += Math.sin(t * 1.4 + s) * .05; arms[1].rotation.x += Math.sin(t * 1.3 + s + 1) * .05; arms[0].rotation.z -= .03 + Math.sin(t * 1.2 + s) * .02; arms[1].rotation.z += .03 + Math.sin(t * 1.1 + s) * .02;
+      body.position.y += Math.sin(t * 2.2 + s) * .012; torso.scale.y = 1 + Math.sin(t * 2.2 + s) * .012;
+      const bl = ((t + s * 1.3) % 3.4) < .13; if (bl !== !!api._blink) { api._blink = bl; const [e, x] = api._last || ['neutral', {}]; api._ek = null; api.setExpr(e, x); }
+    },
     pose(p = {}) {
       const w = p.walk || 0, amp = p.amp ?? (p.run ? 1.1 : .55); const sw = Math.sin(w) * amp;
       legs[0].rotation.x = p.legL ?? sw; legs[1].rotation.x = p.legR ?? -sw;
@@ -205,10 +228,10 @@ export const GF = { skin: '#f5d0b0', shirt: '#ff6fa5', sleeve: '#ff6fa5', pants:
 export const BOY = { skin: '#f3c79e', shirt: '#7cc4f2', sleeve: '#7cc4f2', pants: '#8a8f99', shorts: true, shoes: '#e8313a', hair: '#6b3d1e', hairStyle: 'spiky', iris: '#5a3a1a', star: true, pocket: '#68aee0', hoodBack: true, freckles: true, blush: true, scale: .86, money: '+$1', moneyColor: GRAY, moneyH: .55, seed: 5 };
 export const RICH = { skin: '#f5d0b0', shirt: '#7a3bb0', sleeve: '#7a3bb0', pants: '#2a2140', shoes: '#ffcc33', hair: '#f2d36b', hairStyle: 'slick', iris: '#3a6aa0', trim: '#ffcc33', shades: true, chain: true, scale: .9, money: '+$10,000', moneyColor: GOLD, moneyH: .9 };
 const SHIRTS = ['#ff8a5c', '#ffd166', '#06d6a0', '#ef476f', '#8ecae6', '#c77dff', '#80ed99', '#ff99c8', '#f4a261', '#4cc9f0'];
-const PANTS = ['#3d405b', '#2b2d42', '#6d597a', '#335c67', '#4a4e69'];
+const PANTS = ['#3d405b', '#2b2d42', '#6d597a', '#335c67', '#4a4e69', '#2f6fb5'];
 const SKINS = ['#f2c49b', '#e0a983', '#c78d65', '#8d5a3b', '#f5d0b0', '#a8714d'];
 const HAIRS = ['#2a1d14', '#5b3a22', '#e0b050', '#151515', '#a0522d', '#d65a8a'];
 export function townsperson(seed, extra = {}) {
   const r = rng(seed * 7919 + 13); const pick = a => a[Math.floor(r() * a.length)];
-  return makeChar({ skin: pick(SKINS), shirt: pick(SHIRTS), pants: pick(PANTS), shoes: '#ffffff', hair: pick(HAIRS), hairStyle: pick(['short', 'short', 'long', 'bun', 'pigtails', 'spiky']), hat: r() < .2 ? 'cap' : null, hatColor: pick(['#e63946', '#457b9d', '#2a9d8f']), seed, ...extra });
+  return makeChar({ skin: pick(SKINS), shirt: pick(SHIRTS), pants: pick(PANTS), shoes: '#ffffff', hair: pick(HAIRS), hairStyle: pick(['short', 'short', 'long', 'bun', 'pigtails', 'tufts']), overalls: r() < .3 ? pick(['#2f6fb5', '#4a6a3a', '#8a4a2a']) : null, hat: r() < .2 ? 'cap' : null, hatColor: pick(['#e63946', '#457b9d', '#2a9d8f']), seed, ...extra });
 }

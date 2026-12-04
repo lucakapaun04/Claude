@@ -4,7 +4,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { clamp, lerp, ss, easeOut, easeIn, easeInOut, v3, rng, noise1, rbox, mat, mesh, smokeTex } from './lib.js';
-import { makeChar, townsperson } from './chars.js';
+import { makeChar, townsperson, CLOCK } from './chars.js';
 import { buildCanopy, buildDescent, buildPotFloor, buildKitchen, glow } from './treeset.js';
 import { drawOverlay, initOverlay } from './overlay.js';
 
@@ -41,7 +41,7 @@ const faceTo = (ch, p) => { ch.root.rotation.y = Math.atan2(p.x - ch.root.positi
 const faceOut = i => Math.atan2(Math.cos(PL[i].a), Math.sin(PL[i].a));   // rotation.y so a character faces outward from the trunk
 
 // ---------------- cast
-const KAI = { skin: '#e8b48a', shirt: '#6aa84f', sleeve: '#6aa84f', pants: '#7a5a3a', shoes: '#5a3a22', hair: '#231610', hairStyle: 'spiky', iris: '#3a8a4a', freckles: true, blush: true, pocket: '#5a9440', scale: .86, seed: 4 };
+const KAI = { skin: '#f0c49a', shirt: '#4caf50', sleeve: '#4caf50', pants: '#6a4a2a', overalls: '#7a5232', shoes: '#f2f2f2', hair: '#5a3518', hairStyle: 'tufts', iris: '#3a8a4a', freckles: true, blush: true, emblem: '#ffd23f', emblemBg: '#2e7d32', scale: .86, seed: 4 };
 const ELDER = (c) => ({ skin: '#f0cfb0', shirt: c, sleeve: c, pants: c, shoes: '#4a3020', hair: '#e8e8ec', hairStyle: 'bun', iris: '#4a3a2a', glasses: true, scale: .95 });
 const EMMA = { skin: '#f6d2b4', shirt: '#ffd23f', sleeve: '#ffd23f', pants: '#3a5aa8', shoes: '#ff6fa5', hair: '#c0602a', hairStyle: 'pigtails', iris: '#3a7ad0', freckles: true, blush: true };
 const kai = makeChar(KAI); town.scene.add(kai.root);
@@ -55,6 +55,7 @@ const folks = [0, 1, 2, 3, 4, 5, 6].map(i => { const p = townsperson(i + 300, { 
 const emma = makeChar(EMMA); emma.root.scale.setScalar(300); kit.scene.add(emma.root);
 const emmaSky = makeChar(EMMA); emmaSky.root.scale.setScalar(70); town.scene.add(emmaSky.root);
 const all = [kai, kaiF, kaiS, kaiK, ...elders, ...folks, emma, emmaSky];
+const smells = []; for (let i = 0; i < 6; i++) { const sm = new THREE.Sprite(new THREE.SpriteMaterial({ map: smokeTex(), color: '#ffe8c8', transparent: true, depthWrite: false })); sm.visible = false; town.scene.add(sm); smells.push(sm); }
 // props
 const rod = mesh(new THREE.CylinderGeometry(.04, .06, 3.4, 6), mat('#6a4a2a'), 0, -1.2, 1.2); rod.rotation.x = 1.0; folks[3].arms[1].add(rod);
 const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints([v3(0, 0, 0), v3(0, -40, 0)]), new THREE.LineBasicMaterial({ color: '#eeeeee' })); town.scene.add(line);
@@ -73,12 +74,14 @@ const cloudFront = []; for (let i = 0; i < 10; i++) { const s = new THREE.Sprite
   for (let i = 0; i < 14; i++) { const a = r() * 6.28, d = 40 + r() * 100; const h = mesh(rbox(10, 8, 9, .5), mat(['#e76f51', '#e9c46a', '#2a9d8f', '#8ecae6'][i % 4]), Math.cos(a) * d, 240 + r() * 80, Math.sin(a) * d); kit.scene.add(h); } }
 
 // ---------------- helpers
-function look(pos, target, fov = 46, roll = 0) { cam.position.copy(pos); cam.up.set(0, 1, 0); cam.lookAt(target); cam.fov = fov; if (roll) cam.rotateZ(roll); cam.updateProjectionMatrix(); }
+const LAST = { target: new THREE.Vector3() };
+function look(pos, target, fov = 46, roll = 0) { LAST.target.copy(target); cam.position.copy(pos); cam.up.set(0, 1, 0); cam.lookAt(target); cam.fov = fov; if (roll) cam.rotateZ(roll); cam.updateProjectionMatrix(); }
 const shake = (t, amt, seed = 0) => v3(noise1(t * 6, seed) * amt, noise1(t * 6, seed + 3) * amt, noise1(t * 6, seed + 7) * amt * .5);
 const V = (a, b, u) => a.clone().lerp(b, u);
 const place = (o, p, rotY, extraY = 0) => { o.root.visible = true; o.root.position.copy(p).add(v3(0, extraY, 0)); o.root.rotation.set(0, rotY, 0); };
 function faceFrame(ch) { ch.root.updateMatrixWorld(true); const c = ch.head.localToWorld(v3(0, .44, 0)); const n = ch.head.localToWorld(v3(0, .44, 1)).sub(c).normalize(); return { c, n }; }
-const faceCam = (ch, d, side = 0, up = 0, fov = 40) => { const f = faceFrame(ch); const sv = v3(-f.n.z, 0, f.n.x); look(f.c.clone().addScaledVector(f.n, d).addScaledVector(sv, side).add(v3(0, up, 0)), f.c.clone().add(v3(0, -.3, 0)), fov); };
+const faceCam = (ch, d, side = 0, up = 0, fov = 40) => { if (ch.cfg.scale <= 1.2) { d = Math.max(d, 3.4); fov = Math.max(fov, 42); } const f = faceFrame(ch); const sv = v3(-f.n.z, 0, f.n.x); look(f.c.clone().addScaledVector(f.n, d).addScaledVector(sv, side).add(v3(0, up, 0)), f.c.clone().add(v3(0, -.3, 0)), fov); };
+function emmaCam(ang = .85, dist = 680, up = 30, fov = 52) { const f = faceFrame(emma); const n = f.n.clone().setY(0).normalize().applyAxisAngle(v3(0, 1, 0), ang); look(f.c.clone().addScaledVector(n, dist).add(v3(0, up, 0)), f.c.clone().add(v3(0, -60, 0)), fov); }
 function setScene(R) { rp.scene = R.scene; }
 function mood(m) { // 'day' | 'dusk' | 'night' | 'rain'
   const S = { day: ['#e8f4ff', 1.4, 3.0, '#fff0d8', '#d8ecff', '#ffffff'], dusk: ['#ffc8a0', 1.0, 1.6, '#ff9a5a', '#e8b8a0', '#ffd8c0'], night: ['#6a7ac0', 1.0, .35, '#9ab0ff', '#2a3460', '#8a98c8'], rain: ['#9aa8b8', .9, .5, '#c8d0e0', '#8a98a8', '#c8d0d8'] }[m];
@@ -89,8 +92,8 @@ const fx = {};
 function resetAll(t) {
   Object.assign(fx, { flash: 0, glitch: 0, desat: 0, black: 0, vignette: .25, redTint: 0, endcard: 0, texts: [], bubbles: [], phone: null, report: null, sheet: null, message: 0, msgLines: 1, white: 0 });
   all.forEach(c => { c.root.visible = false; c.pose({}); c.money.visible = false; }); emma.root.scale.setScalar(300); emmaSky.root.scale.setScalar(70);
-  mood('day'); PL.forEach(p => p.leaves.forEach(l => l.visible = true)); town.setHealth(1); town.update(t, 0); fog.rope.visible = true; rock.visible = false; kit.hemi.intensity = 1.5; line.visible = false; ropeT.visible = false; coil.visible = false; town.fall.forEach(f => f.m.visible = false); drops.forEach(d => d.visible = false); rivers.forEach(r => r.material.opacity = 0);
-  bakeryHouse.position.copy(bakeryHome); bakeryHouse.rotation.set(0, 0, 0); bakeryHouse.visible = true; landPuff.visible = false; cloudFront.forEach(c => c.visible = false);
+  smells.forEach(m => m.visible = false); mood('day'); PL.forEach(p => p.leaves.forEach(l => l.visible = true)); town.setHealth(1); town.update(t, 0); fog.rope.visible = true; rock.visible = false; kit.hemi.intensity = 1.5; line.visible = false; ropeT.visible = false; coil.visible = false; town.fall.forEach(f => f.m.visible = false); drops.forEach(d => d.visible = false); rivers.forEach(r => r.material.opacity = 0);
+  bakeryHouse.position.copy(bakeryHome); bakeryHouse.rotation.set(0, 0, 0); bakeryHouse.visible = true; if (typeof cookie !== 'undefined') cookie.visible = false; landPuff.visible = false; cloudFront.forEach(c => c.visible = false);
   kit.can.visible = false; kit.pour.forEach(d => d.visible = false); kit.steam.forEach((s, i) => { s.position.set(Math.sin(t + i) * 10, 80 + ((t * 20 + i * 25) % 150), 0); s.material.opacity = .3 * (1 - ((t * 20 + i * 25) % 150) / 150); });
 }
 function falling(t, k = 1) { town.fall.forEach((f, i) => { f.m.visible = true; f.m.position.set(f.x + Math.sin(t + f.ph) * 3, f.y0 - ((t * f.sp + f.ph * 10) % 50), f.z); f.m.rotation.set(t * 2 + f.ph, t + f.ph, 0); }); }
@@ -120,6 +123,12 @@ SL('fun', (t, u, lt) => {
   else { const p = out2(6, 5.9, .25, 2.6); place(folks[3], p, faceOut(6)); folks[3].pose({ legL: -1.45, legR: -1.45, armR: -1.2, armL: -1.0 }); folks[3].root.position.y -= .9; folks[3].setExpr('happy');
     line.visible = true; const tip = new THREE.Vector3(); rod.localToWorld(tip.set(0, 1.7, 0)); line.geometry.setFromPoints([tip, tip.clone().add(v3(0, -38, 0))]); clearDeck(6); look(out2(6, 9, 2.0, 8.5), out2(6, 5.8, 0, 2.6), 46); }
 });
+SL('cinnamon', (t, u, lt) => {
+  setScene(town); villagers(t); clearDeck(3); const c0 = deckCam(3, 11, 3.2, 5);
+  folks.slice(0, 3).forEach((f, i) => { place(f, out2(3, 4.2, .25, (i - 1) * 1.6 + 2.4), 0); faceTo(f, c0); f.pose({ armR: -1.6 - Math.sin(t * 3 + i) * .3, pitch: -.15 + Math.sin(t * 2 + i) * .1 }); f.setExpr('happy'); });
+  smells.forEach((sm, i) => { sm.visible = true; const k = ((t * .5 + i * .17) % 1); sm.position.copy(out2(3, 1.6, 4 + k * 5, Math.sin(k * 8 + i) * 1.2)); sm.material.opacity = Math.sin(k * Math.PI) * .45; sm.scale.setScalar(1.2 + k * 2); });
+  const e = easeInOut(u); look(V(c0, out2(3, 9, 2.6, 4.5), e), deckTgt(3, 3.6, 2.4), 46);
+});
 SL('rule', (t, u, lt) => {
   setScene(town); clearDeck(LOW); const c0 = deckCam(LOW, 10, 4.2, 5); elders.forEach((e, i) => { place(e, out2(LOW, 4.0, .25, (i - 1) * 1.6 + 2.4), 0); faceTo(e, c0); e.setExpr('deadpan'); }); elders[1].pose({ armR: -2.8, armRz: .2 });
   if (t < C('rule', 1)) look(c0, deckTgt(LOW, 4.0, 2.2), 44); else look(signLow.position.clone().add(v3(Math.cos(PL[LOW].a) * 8, 1, Math.sin(PL[LOW].a) * 8 + 3)), signLow.position, 40);
@@ -132,6 +141,11 @@ SL('elders', (t, u, lt) => {
 SL('kai', (t, u, lt) => {
   setScene(town); villagers(t); const pts = town.bridges[0]; const p = pts[20]; place(kai, p.clone().add(v3(0, .15, 0)), Math.atan2(pts[39].x - pts[0].x, pts[39].z - pts[0].z) + Math.PI / 2); kai.setExpr(t < C('kai', 1) ? 'happy' : 'neutral', { lookY: t < C('kai', 1) ? 0 : 1 }); kai.pose({ pitch: t < C('kai', 1) ? 0 : .5, armL: -.3, armR: -.3 });
   faceCam(kai, 6.5, 2.0, 1.2, 46); fx.texts.push({ text: 'KAI, 12', x: .5, y: .17, size: 96, color: '#ffd23f', s: easeOut(clamp(lt / .2)) });
+});
+SL('shortcuts', (t, u, lt) => {
+  setScene(town); villagers(t); const tc = C('shortcuts', 1);
+  if (t < tc) { const pts = town.bridges[2] || town.bridges[0]; const k = clamp(lt / (tc - L.shortcuts)); const j = Math.min(38, Math.floor(4 + k * 32)); const p = pts[j], n = pts[j + 1]; place(kai, p.clone().add(v3(0, .15, 0)), Math.atan2(n.x - p.x, n.z - p.z)); kai.pose({ walk: t * 13, run: true }); kai.setExpr('laugh'); const side = v3(-(n.z - p.z), 0, n.x - p.x).normalize(); look(p.clone().addScaledVector(side, 8).add(v3(0, 3.5, 0)), p.clone().add(v3(0, 1.4, 0)), 48); }
+  else { const k = clamp((t - tc) / 1.6); const p = town.zipA.clone().lerp(town.zipB, easeIn(k)).add(v3(0, -2.6, 0)); place(kai, p, Math.atan2(town.zipB.x - town.zipA.x, town.zipB.z - town.zipA.z)); kai.pose({ armL: -3, armR: -3, legL: -.5, legR: .4 }); kai.setExpr('laugh'); look(p.clone().add(v3(7, 1.5, 7)), p.clone().add(v3(0, 1.4, 0)), 50); }
 });
 SL('dying', (t, u, lt) => { setScene(town); mood('rain'); town.setHealth(lerp(1, .35, ss(0, 1.2, lt))); orbit(t, 110, 92, v3(0, 90, 0), 50, -.04, .5); });
 SL('brown', (t, u, lt) => {
@@ -148,7 +162,8 @@ SL('groan', (t, u, lt) => { setScene(town); mood('dusk'); town.setHealth(.28); b
 SL('pray', (t, u, lt) => {
   setScene(town); mood('dusk'); town.setHealth(.28); bakeryHouse.visible = false;
   clearDeck(LOW); const c0 = deckCam(LOW, 10, 4.2, 5);
-  if (t < C('pray', 1)) { elders.forEach((e, i) => { place(e, out2(LOW, 4.0, .25, (i - 1) * 1.6 + 2.4), 0); faceTo(e, c0); e.pose({ armL: -1.4, armR: -1.4, armLz: .5, armRz: -.5, pitch: .4 }); e.setExpr('sleep'); }); look(c0, deckTgt(LOW, 4.0, 2.2), 44); }
+  if (t < C('pray', 1)) { elders.forEach((e, i) => { place(e, out2(LOW, 4.0, .25, (i - 1) * 1.6 + 2.4), 0); faceTo(e, c0); e.pose({ armL: -1.2, armR: -1.2, armLz: .62, armRz: -.62, yaw: Math.sin(t * 1.5 + i) * .15 }); e.setExpr('deadpan'); }); look(c0, deckTgt(LOW, 4.0, 2.2), 44); }
+  else if (t < C('pray', 2)) { falling(t); const k = t - C('pray', 1); look(v3(60 - k * 6, 72, 90), v3(0, 80, 0), 50); fx.flash = k > .5 && k < .56 ? .2 : 0; }
   else { clearDeck(LOW); const p = out2(LOW, 4.6, .25, 3.0); place(kai, p, 0); const c1 = out2(LOW, 8.5, 3.2, 6.5); faceTo(kai, c1); coil.visible = true; kai.pose({ armL: -.9 }); kai.setExpr('determined'); look(c1, p.clone().add(v3(0, 2.0, 0)), 42); }
 });
 SL('rope', (t, u, lt) => {
@@ -198,6 +213,10 @@ SL('giant', (t, u, lt) => {
   setScene(kit); place(kaiK, K, Math.PI); kaiK.setExpr('jaw'); const ci = t < C('giant', 1) ? 0 : t < C('giant', 2) ? 1 : 2;
   if (ci === 0) look(v3(60, 80, -20), v3(-100, 150, -400), 60); else if (ci === 1) look(v3(-40, 40, -60), v3(-300, 360, -300), 50); else look(v3(150, 20, -40), v3(260, -20, -80), 46);
 });
+SL('ant', (t, u, lt) => {
+  setScene(kit); place(kaiK, v3(185 + lt * 3, -90, -40), 1.2); kaiK.setExpr('amazed', { lookY: -1 }); kaiK.pose({ walk: t * 6, pitch: -.55 });
+  const e = easeInOut(u); look(V(v3(176, -86, -10), v3(150, -70, 30), e), V(v3(195, -80, -50), v3(250, -30, -80), e), 56);
+});
 SL('plant', (t, u, lt) => { setScene(kit); place(kaiK, K, 0); kaiK.pose({ pitch: -.6 }); kaiK.setExpr('shocked', { lookY: -1 }); const e = easeInOut(u); look(V(v3(420, 80, 120), v3(560, 160, 260), e), V(v3(0, 60, 0), v3(0, 250, 0), e), 56); });
 SL('pot', (t, u, lt) => { setScene(kit); place(kaiK, K, Math.PI); kaiK.setExpr('jaw'); const e = easeInOut(u); look(V(v3(560, 120, 420), v3(1100, 380, 1100), e), v3(0, 80, 0), 46); });
 SL('emma', (t, u, lt) => { setScene(kit); look(V(v3(-10, -38, -160), v3(-8, -38, -128), easeInOut(u)), v3(0, -38, -58), 40); });
@@ -205,28 +224,28 @@ function emmaAt(z, y = -630, rot = 0) { emma.root.visible = true; emma.root.posi
 SL('shaking', (t, u, lt) => { setScene(kit); place(kaiK, K2, 0); kaiK.setExpr('shocked'); kaiK.pose({ armL: -.6, armR: -.6 }); look(v3(30, 10, 100).add(shake(t, 2.5, 1)), v3(0, 4, 50), 46); });
 SL('footsteps', (t, u, lt) => { setScene(kit); emmaAt(lerp(2600, 900, easeOut(u)), -630, Math.PI); emma.pose({ walk: t * 4 }); look(v3(20, 12, 120).add(shake(t, 3, 2)), v3(40, 120, 900), 56); });
 SL('shadow', (t, u, lt) => {
-  setScene(kit); emmaAt(560, -800, Math.PI); emma.pose({ lean: .12, pitch: .25, armL: -.6, armR: -.6 }); emma.setExpr('neutral', { lookY: 1 }); place(kaiK, K2, 0); kaiK.pose({ pitch: -.7 }); kaiK.setExpr('shocked', { lookY: -1 });
-  kit.hemi.intensity = lerp(1.5, .7, clamp(lt / .8)); if (t < C('shadow', 1)) look(v3(14, 6, 76), v3(0, 4, 60), 50); else { const f = faceFrame(emma); look(v3(2, 22, 46), f.c, 60); }
+  setScene(kit); emmaAt(560, -680, Math.PI); emma.pose({ lean: .12, pitch: .25, armL: -.6, armR: -.6 }); emma.setExpr('neutral', { lookY: 1 }); place(kaiK, K2, 0); kaiK.pose({ pitch: -.7 }); kaiK.setExpr('shocked', { lookY: -1 });
+  kit.hemi.intensity = lerp(1.5, .7, clamp(lt / .8)); if (t < C('shadow', 1)) look(v3(14, 6, 76), v3(0, 4, 60), 50); else emmaCam(.42, 820, 120, 50);
 });
-SL('girl', (t, u, lt) => { setScene(kit); kit.hemi.intensity = .9; emmaAt(560, -800, Math.PI); emma.pose({ lean: .12, pitch: .25, armL: -2.0, armR: -2.0, armLz: .5, armRz: -.5 }); emma.setExpr('shocked', { lookY: 1 }); faceCam(emma, 380, 0, 0, 66); });
-SL('thunder', (t, u, lt) => { setScene(kit); kit.hemi.intensity = .9; emmaAt(560, -800, Math.PI); emma.pose({ lean: .12, pitch: .25 }); emma.setExpr('amazed', { lookY: 1 }); place(kaiK, K2, 0); kaiK.pose({ armL: -.8, armR: -.8, armLz: -.5, armRz: .5 }); kaiK.setExpr('shocked'); { const f = faceFrame(emma); look(v3(-16, 24, 34).add(shake(t, t > C('thunder', 1) ? 3 : .2, 5)), f.c, 62); } if (t > C('thunder', 1)) fx.bubbles.push({ text: '...tiny person?', x: .5, y: .2, size: 64, s: easeOut(clamp((t - C('thunder', 1)) / .15)), tail: 0 }); });
+SL('girl', (t, u, lt) => { setScene(kit); kit.hemi.intensity = .9; emmaAt(560, -680, Math.PI); emma.pose({ lean: .12, pitch: .25, armL: -1.1, armR: -1.1, armLz: .25, armRz: -.25 }); emma.setExpr('shocked', { lookY: 1 }); emmaCam(-.42, 800, 120, 50); });
+SL('thunder', (t, u, lt) => { setScene(kit); kit.hemi.intensity = .9; emmaAt(560, -680, Math.PI); emma.pose({ lean: .12, pitch: .25 }); emma.setExpr('amazed', { lookY: 1 }); place(kaiK, K2, 0); kaiK.pose({ armL: -.8, armR: -.8, armLz: -.5, armRz: .5 }); kaiK.setExpr('shocked'); emmaCam(.5, 860, 130, 52); cam.position.add(shake(t, t > C('thunder', 1) ? 4 : .3, 5)); if (t > C('thunder', 1)) fx.bubbles.push({ text: '...tiny person?', x: .5, y: .2, size: 64, s: easeOut(clamp((t - C('thunder', 1)) / .15)), tail: 0 }); });
 SL('water', (t, u, lt) => {
-  setScene(kit); kit.hemi.intensity = .9; emmaAt(560, -800, Math.PI); emma.pose({ lean: .12, pitch: .25 }); emma.setExpr('amazed', { lookY: 1 }); place(kaiK, K2, 0);
+  setScene(kit); kit.hemi.intensity = .9; emmaAt(560, -680, Math.PI); emma.pose({ lean: .12, pitch: .25 }); emma.setExpr('amazed', { lookY: 1 }); place(kaiK, K2, 0);
   const c1 = C('water', 1), c2 = C('water', 2);
   if (t < c1) { kaiK.pose({ armR: -2.6, armRz: .4, pitch: .2 }); kaiK.setExpr('neutral'); faceCam(kaiK, 4.2, -1.2, .6, 42); }
   else if (t < c2) { kaiK.root.rotation.y = Math.PI * .8; kaiK.pose({ armR: -1.2, pitch: .3 }); kaiK.setExpr('determined'); look(v3(16, 8, 80), v3(0, 0, 40), 48); }
   else { kaiK.pose({ armL: -2.9, armR: -2.9, armLz: -.4, armRz: .4, y: Math.abs(Math.sin(t * 10)) * .3 }); kaiK.setExpr('jaw'); faceCam(kaiK, 5.5, 0, 1.6, 46); fx.bubbles.push({ text: 'WATER!', x: .5, y: .2, size: 110, s: easeOut(clamp((t - c2) / .1)), tail: 0 }); }
 });
-SL('ran', (t, u, lt) => { setScene(kit); kit.hemi.intensity = 1.2; const turn = lt > .6; emmaAt(560 + (turn ? (lt - .6) * 700 : 0), turn ? -630 : -800, turn ? 0 : Math.PI); emma.pose(turn ? { walk: t * 6, run: true } : { lean: .12, pitch: .25 }); emma.setExpr(lt < .45 ? 'sleep' : 'amazed', { lookY: 1 }); if (!turn) faceCam(emma, 380, 0, 0, 66); else look(v3(-60, 30, 120), v3(40, 150, 900), 56); });
+SL('ran', (t, u, lt) => { setScene(kit); kit.hemi.intensity = 1.2; const turn = lt > .6; emmaAt(560 + (turn ? (lt - .6) * 700 : 0), turn ? -630 : -680, turn ? 0 : Math.PI); emma.pose(turn ? { walk: t * 6, run: true } : { lean: .12, pitch: .25 }); emma.setExpr(lt < .45 ? 'sleep' : 'amazed', { lookY: 1 }); if (!turn) emmaCam(-.42, 800, 120, 50); else look(v3(-60, 30, 120), v3(40, 150, 900), 56); });
 SL('rain', (t, u, lt) => { setScene(town); mood('night'); town.setHealth(.3); bakeryHouse.visible = false; town.update(t, 1); villagers(t, 5); folks.slice(0, 5).forEach(f => { f.pose({ pitch: -.5, armL: -2.5, armR: -2.5, armLz: -.4, armRz: .4 }); f.setExpr('amazed', { lookY: -1 }); }); if (t < C('rain', 1)) look(v3(120, 110, 140), v3(0, 80, 0), 50); else { clearDeck(2); const c0 = deckCam(2, 11, 2.5, 5); folks.slice(0, 3).forEach((f, i) => { place(f, out2(2, 4.4, .25, (i - 1) * 1.6 + 2.4), 0); faceTo(f, c0); }); look(c0, deckTgt(2, 4.4, 2.6), 44); } });
 SL('drops', (t, u, lt) => {
   setScene(town); mood('rain'); town.setHealth(lerp(.3, .6, u)); bakeryHouse.visible = false; town.update(t, 1);
-  drops.forEach((d, i) => { const r = rng(i + 50); d.visible = true; d.position.set((r() - .5) * 60, 130 - ((t * 45 + r() * 120) % 120), (r() - .5) * 60); d.scale.set(1.6, 2.6, 1.6); });
+  drops.forEach((d, i) => { const r = rng(i + 50); d.visible = true; d.position.set((r() - .5) * 60, 130 - ((t * 45 + r() * 120) % 120), (r() - .5) * 60); d.scale.set(.9, 1.5, .9); if (d.position.distanceTo(cam.position) < 25) d.visible = false; });
   rivers.forEach(r => r.material.opacity = .6 * clamp((t - C('drops', 1)) * 2));
   if (t < C('drops', 1)) look(v3(30, 75, 40), v3(0, 85, 0), 54); else look(v3(-40, 60, 50), v3(0, 60, 0), 50);
 });
 SL('green', (t, u, lt) => { setScene(town); mood('day'); town.setHealth(lerp(.6, 1, ss(0, 1.5, lt))); bakeryHouse.visible = false; villagers(t); elders.forEach((e, i) => { place(e, out_(LOW, 2.6, .25, (i - 1) * 1.6), faceOut(LOW) + Math.PI); e.pose({ armL: -2.7, armR: -2.7, armLz: -.3, armRz: .3, y: Math.abs(Math.sin(t * 8 + i)) * .2 }); e.setExpr('laugh'); });
-  if (t < C('green', 1)) orbit(t, 130, 95, v3(0, 90, 0), 50, .05, 2.2); else { clearDeck(LOW); const c0 = deckCam(LOW, 10, 4.2, 5); elders.forEach((e, i) => { place(e, out2(LOW, 4.0, .25, (i - 1) * 1.6 + 2.4), 0); faceTo(e, c0); }); look(c0, deckTgt(LOW, 4.0, 2.2), 44); } });
+  if (t < C('green', 1)) orbit(t, 130, 95, v3(0, 90, 0), 50, .05, 2.2); else { elders.forEach(e => e.root.visible = false); const pts = town.bridges[0]; const mid = pts[20]; folks.forEach((f, i) => { const p = pts[8 + i * 4] || pts[30]; place(f, p.clone().add(v3(0, .15, 0)), Math.atan2(-1, .3) + Math.sin(t * 3 + i)); f.pose({ armL: -2.7 + Math.sin(t * 9 + i) * .4, armR: -2.7 - Math.sin(t * 9 + i) * .4, armLz: -.3, armRz: .3, y: Math.abs(Math.sin(t * 7 + i)) * .35, tilt: Math.sin(t * 5 + i) * .15 }); f.setExpr('laugh'); }); look(mid.clone().add(v3(9, 4.5, 12)), mid.clone().add(v3(0, 1.5, 0)), 50); } });
 SL('truth', (t, u, lt) => { setScene(town); clearDeck(9); bakeryHouse.visible = false; villagers(t); const p = out2(9, 5.9, .25, 2.6); place(kai, p, faceOut(9)); kai.pose({ legL: -1.45, legR: -1.45 }); kai.root.position.y -= .85; const c0 = out2(9, 9.5, 2.0, 6.5); faceTo(kai, c0); kai.setExpr('smug'); look(c0, p.clone().add(v3(0, 1.2, 0)), 42); });
 SL('sunday', (t, u, lt) => {
   setScene(town); mood('rain'); town.update(t, .6); bakeryHouse.visible = false; villagers(t, 4); clearDeck(9, 8, 10);
@@ -237,13 +256,27 @@ SL('sunday', (t, u, lt) => {
   const back = out2(9, 1.4, 3.4, 4.6);
   if (t < C('sunday', 1)) look(back, p.clone().add(v3(0, 2, 0)).addScaledVector(dir, 6), 50);
   else { const e = easeInOut(clamp((t - C('sunday', 1)) / 3)); look(V(back, out2(9, -1, 9, 7), e), V(p.clone().add(v3(0, 2, 0)).addScaledVector(dir, 6), eyePos.clone().add(v3(0, 150, 0)), e), lerp(50, 56, e)); }
+});
+// cookies: a giant cookie floats down through the clouds onto the deck; kids cheer
+const cookie = new THREE.Group(); { const cm = new THREE.MeshPhysicalMaterial({ color: '#d9a05b', roughness: .7, clearcoat: .2 }); cookie.add(new THREE.Mesh(new THREE.CylinderGeometry(3.2, 3.2, .7, 40), cm)); const r = rng(7); for (let i = 0; i < 14; i++) { const a = r() * 6.28, d = r() * 2.6; const ch = new THREE.Mesh(new THREE.SphereGeometry(.3, 10, 8), new THREE.MeshStandardMaterial({ color: '#4a2a14' })); ch.position.set(Math.cos(a) * d, .36, Math.sin(a) * d); ch.scale.y = .5; cookie.add(ch); } cookie.traverse(o => o.castShadow = true); town.scene.add(cookie); }
+SL('cookies', (t, u, lt) => {
+  setScene(town); mood('day'); bakeryHouse.visible = false; clearDeck(9); cookie.visible = true;
+  const p = out2(9, 5.0, .25, 1.0); const land = clamp((lt - .3) / 1.8); cookie.position.copy(p).add(v3(0, .6 + (1 - easeOut(land)) * 30, 0)); cookie.rotation.set(.2 * (1 - land), lt * 1.2 * (1 - land), 0);
+  const kids = [kai, folks[0], folks[1]]; kids.forEach((k, i) => { place(k, out2(9, 3.0 + i * 1.4, .25, -1.6 + i * .3 + (i === 0 ? 4.6 : 0)), 0); faceTo(k, out2(9, 12, 3, 7)); const cheer = lt > 2.0; k.pose(cheer ? { armL: -2.8, armR: -2.8, armLz: -.3, armRz: .3, y: Math.abs(Math.sin(t * 8 + i)) * .3 } : { pitch: -.5 }); k.setExpr(cheer ? 'laugh' : 'amazed', { lookY: -1 }); });
+  const e = easeInOut(u); look(V(out2(9, 12, 4, 7), out2(9, 16, 8, 9), e), p.clone().add(v3(0, 2.5 + (1 - land) * 6, 0)), 50);
   fx.white = ss(END - .8, END - .05, t) * .7;
 }, END + .01);
 
 window.renderFrame = (tt, type = 'image/jpeg') => {
   const t = Math.min(tt, END - .001); resetAll(t);
   const s = shots.find(s => t >= s.t0 && t < s.t1) || shots[shots.length - 1];
-  s.fn(t, clamp((t - s.t0) / (s.t1 - s.t0)));
+  const u = clamp((t - s.t0) / (s.t1 - s.t0)); CLOCK.t = t;
+  s.fn(t, u);
+  all.forEach(c => { if (c.root.visible) c.update(t); });
+  { const tg = LAST.target, d = tg.clone().sub(cam.position); const dist = d.length();
+    cam.position.addScaledVector(d, .07 * easeInOut(u)); cam.position.add(v3(noise1(t * .9, 11), noise1(t * .8, 23) * .6, noise1(t * .7, 37)).multiplyScalar(dist * .006));
+    cam.up.set(0, 1, 0); const roll = cam.rotation.z; cam.lookAt(tg); }
+  const sinceCut = t - s.t0; fx.zoom = s.t0 > 0 && sinceCut < .22 ? 1 - sinceCut / .22 : 0;
   if (P.get('dbg')) { const d = P.get('dbg').split(',').map(Number); look(v3(d[0], d[1], d[2]), v3(d[3], d[4], d[5]), d[6] || 50); }
   composer.render(); drawOverlay(ctx, renderer.domElement, t, fx);
   return out.toDataURL(type, .93).split(',')[1];
