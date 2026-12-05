@@ -1,0 +1,26 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C12_REN_001,REN,key,404,443,40,hold 40,frozen follow-through (continues)
+C12_KAGA_001,KAGA,ib,404,404,1,ones,
+C12_KAGA_002,KAGA,ib,405,405,1,ones,
+C12_KAGA_003,KAGA,ib,406,406,1,ones,
+C12_KAGA_004,KAGA,ib,407,407,1,ones,
+C12_KAGA_005,KAGA,key,408,409,2,twos,ground contact
+C12_KAGA_006,KAGA,ib,410,411,2,twos,bounce
+C12_KAGA_007,KAGA,bd,412,413,2,twos,second contact
+C12_KAGA_008,KAGA,ib,414,415,2,twos,skid
+C12_KAGA_009,KAGA,ib,416,417,2,twos,skid
+C12_KAGA_010,KAGA,ib,418,419,2,twos,skid
+C12_KAGA_011,KAGA,ib,420,422,3,threes,skid
+C12_KAGA_012,KAGA,ib,423,425,3,threes,skid
+C12_KAGA_013,KAGA,key,426,431,6,hold 6,still
+C12_KAGA_014,KAGA,ib,432,434,3,threes,
+C12_KAGA_015,KAGA,key,435,437,3,threes,
+C12_KAGA_016,KAGA,key,438,443,6,hold 6,laughs
+C12_FX01_DUST,FX,dust,408,425,18,ones x4 then 2s,
+C12_FX02_DUST,FX,dust,410,423,14,twos,
+C12_FX03_DUST,FX,dust,412,427,16,twos,
+C12_FX04_DUST,FX,dust,414,429,16,twos,
+C12_FX05_DUST,FX,dust,416,431,16,twos,
+C12_FX06_DUST,FX,dust,418,433,16,twos,
+C12_FX07_DUST,FX,dust,420,435,16,twos,
+C12_FX08_DEBRIS,FX,debris,408,421,14,ones x4 then 2s,

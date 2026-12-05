@@ -1,0 +1,13 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C02_KAGA_001,KAGA,key,65,66,2,twos,
+C02_KAGA_002,KAGA,ib,67,68,2,twos,
+C02_KAGA_003,KAGA,key,69,70,2,twos,
+C02_KAGA_004,KAGA,ib,71,72,2,twos,
+C02_KAGA_005,KAGA,key,73,76,4,hold 4,maximum compression
+C02_KAGA_006,KAGA,bd,77,84,8,hold 8,"grind, held"
+C02_KAGA_007,KAGA,key,85,85,1,ones,release
+C02_KAGA_008,KAGA,smear,86,86,1,ones,
+C02_KAGA_009,KAGA,ib,87,87,1,ones,leaves frame
+C02_FX01_DUST,FX,dust,75,90,16,threes,
+C02_FX02_DUST,FX,dust,85,106,22,ones x4 then 2s,
+C02_FX03_DEBRIS,FX,debris,85,96,12,ones,

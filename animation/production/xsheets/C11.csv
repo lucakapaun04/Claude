@@ -1,0 +1,23 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C11_REN_001,REN,ib,388,388,1,ones,
+C11_REN_002,REN,smear,389,389,1,ones,
+C11_REN_003,REN,key,390,394,5,hold 5,CONTACT + impact frames
+C11_REN_004,REN,key,395,395,1,ones,follow-through
+C11_REN_005,REN,key,396,403,8,hold 8,frozen follow-through
+C11_KAGA_001,KAGA,ib,388,388,1,ones,
+C11_KAGA_002,KAGA,smear,389,389,1,ones,
+C11_KAGA_003,KAGA,key,390,394,5,hold 5,CONTACT + impact frames
+C11_KAGA_004,KAGA,key,395,395,1,ones,reaction: folds
+C11_KAGA_005,KAGA,ib,396,396,1,ones,
+C11_KAGA_006,KAGA,ib,397,397,1,ones,
+C11_KAGA_007,KAGA,ib,398,398,1,ones,
+C11_KAGA_008,KAGA,hold,399,403,5,hold 5,out of frame
+C11_FX01_FOCUS,FX,focus,388,390,3,ones,
+C11_FX02_RING,FX,ring,395,403,9,ones,
+C11_FX03_RING,FX,ring,395,410,16,ones,
+C11_FX04_DUST,FX,dust,395,414,20,ones x6 then 2s,
+C11_FX05_SPEED,FX,speed,395,399,5,ones,
+C11_IMP_NEGATIVE_003,IMPACT,negative,391,391,1,ones,
+C11_IMP_ACCENT_004,IMPACT,accent,392,392,1,ones,
+C11_IMP_ACCENT_004,IMPACT,accent,393,393,1,ones,
+C11_IMP_INK_006,IMPACT,ink,394,394,1,ones,

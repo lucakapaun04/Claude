@@ -1,0 +1,33 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C08_REN_001,REN,ib,286,286,1,ones,
+C08_REN_002,REN,smear,287,287,1,ones,
+C08_REN_003,REN,ib,288,288,1,ones,
+C08_REN_004,REN,key,289,291,3,threes,WALL contact (+2f impact)
+C08_REN_005,REN,key,292,292,1,ones,rebound
+C08_REN_006,REN,ib,293,294,2,twos,slide
+C08_REN_007,REN,ib,295,296,2,twos,slide
+C08_REN_008,REN,bd,297,298,2,twos,feet touch
+C08_REN_009,REN,bd,299,301,3,threes,drop (overshoot)
+C08_REN_010,REN,key,302,315,14,hold 14,
+C08_REN_011,REN,ib,316,333,18,hold 18,breath
+C08_KAGA_001,KAGA,key,286,287,2,twos,follow-through
+C08_KAGA_002,KAGA,ib,288,289,2,twos,
+C08_KAGA_003,KAGA,ib,290,291,2,twos,
+C08_KAGA_004,KAGA,key,292,297,6,hold 6,
+C08_KAGA_005,KAGA,bd,298,300,3,threes,shoulder roll
+C08_KAGA_006,KAGA,ib,301,303,3,threes,
+C08_KAGA_007,KAGA,key,304,306,3,threes,
+C08_KAGA_008,KAGA,ib,307,308,2,twos,
+C08_KAGA_009,KAGA,key,309,310,2,twos,
+C08_KAGA_010,KAGA,bd,311,312,2,twos,
+C08_KAGA_011,KAGA,ib,313,314,2,twos,
+C08_KAGA_012,KAGA,key,315,316,2,twos,
+C08_KAGA_013,KAGA,bd,317,318,2,twos,
+C08_KAGA_014,KAGA,ib,319,320,2,twos,
+C08_KAGA_015,KAGA,key,321,322,2,twos,
+C08_KAGA_016,KAGA,bd,323,333,11,hold 11,
+C08_FX01_DEBRIS,FX,debris,292,321,30,ones x6 then 2s,
+C08_FX02_DUST,FX,dust,292,325,34,ones x4 then 3s,
+C08_FX03_DUST,FX,dust,299,318,20,threes,
+C08_IMP_WALL_004,IMPACT,wall,290,290,1,ones,
+C08_IMP_WALL_004,IMPACT,wall,291,291,1,ones,

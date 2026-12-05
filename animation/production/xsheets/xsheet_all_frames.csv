@@ -1,0 +1,528 @@
+timeline_frame,timecode,cut,cut_frame,REN,REN_kind,KAGA,KAGA_kind,REN_SCARF,IMPACT,FX,BG,CAMERA
+1,00+01,C01,1,C01_REN_001,key,C01_KAGA_001,key,C01_SCARF_001,,C01_FX01_WIND#0,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+2,00+02,C01,2,|,key,|,key,|,,C01_FX01_WIND#0,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+3,00+03,C01,3,|,key,|,key,C01_SCARF_002,,C01_FX01_WIND#2,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+4,00+04,C01,4,|,key,|,key,|,,C01_FX01_WIND#2,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+5,00+05,C01,5,|,key,|,key,C01_SCARF_003,,C01_FX01_WIND#4,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+6,00+06,C01,6,|,key,|,key,|,,C01_FX01_WIND#4,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+7,00+07,C01,7,C01_REN_002,ib,|,key,C01_SCARF_004,,C01_FX01_WIND#6,normal,x-1.85 y1.45 ppm170 eye1.50 roll0.0
+8,00+08,C01,8,|,ib,|,key,|,,C01_FX01_WIND#6,normal,x-1.84 y1.45 ppm170 eye1.50 roll0.0
+9,00+09,C01,9,|,ib,|,key,C01_SCARF_005,,C01_FX01_WIND#8,normal,x-1.84 y1.45 ppm170 eye1.50 roll0.0
+10,00+10,C01,10,|,ib,|,key,|,,C01_FX01_WIND#8,normal,x-1.84 y1.45 ppm171 eye1.50 roll0.0
+11,00+11,C01,11,|,ib,C01_KAGA_002,ib,C01_SCARF_006,,C01_FX01_WIND#10,normal,x-1.84 y1.45 ppm171 eye1.50 roll0.0
+12,00+12,C01,12,|,ib,|,ib,|,,C01_FX01_WIND#10,normal,x-1.84 y1.45 ppm171 eye1.50 roll0.0
+13,00+13,C01,13,C01_REN_003,key,|,ib,C01_SCARF_007,,C01_FX01_WIND#12,normal,x-1.84 y1.45 ppm171 eye1.50 roll0.0
+14,00+14,C01,14,|,key,|,ib,|,,C01_FX01_WIND#12,normal,x-1.83 y1.45 ppm171 eye1.50 roll0.0
+15,00+15,C01,15,|,key,|,ib,C01_SCARF_008,,C01_FX01_WIND#14,normal,x-1.83 y1.45 ppm171 eye1.50 roll0.0
+16,00+16,C01,16,|,key,|,ib,|,,C01_FX01_WIND#14,normal,x-1.83 y1.45 ppm171 eye1.50 roll0.0
+17,00+17,C01,17,|,key,|,ib,C01_SCARF_009,,C01_FX01_WIND#16,normal,x-1.83 y1.45 ppm172 eye1.50 roll0.0
+18,00+18,C01,18,|,key,|,ib,|,,C01_FX01_WIND#16,normal,x-1.82 y1.44 ppm172 eye1.50 roll0.0
+19,00+19,C01,19,|,key,|,ib,C01_SCARF_010,,C01_FX01_WIND#18,normal,x-1.82 y1.44 ppm172 eye1.50 roll0.0
+20,00+20,C01,20,|,key,|,ib,|,,C01_FX01_WIND#18,normal,x-1.82 y1.44 ppm172 eye1.50 roll0.0
+21,00+21,C01,21,C01_REN_004,ib,C01_KAGA_003,key,C01_SCARF_011,,C01_FX01_WIND#20,normal,x-1.81 y1.44 ppm172 eye1.50 roll0.0
+22,00+22,C01,22,|,ib,|,key,|,,C01_FX01_WIND#20,normal,x-1.81 y1.44 ppm173 eye1.50 roll0.0
+23,00+23,C01,23,|,ib,|,key,C01_SCARF_012,,C01_FX01_WIND#22,normal,x-1.81 y1.44 ppm173 eye1.50 roll0.0
+24,00+24,C01,24,|,ib,C01_KAGA_004,ib,|,,C01_FX01_WIND#22,normal,x-1.80 y1.44 ppm173 eye1.50 roll0.0
+25,01+01,C01,25,|,ib,|,ib,C01_SCARF_013,,C01_FX01_WIND#24,normal,x-1.80 y1.44 ppm173 eye1.50 roll0.0
+26,01+02,C01,26,|,ib,|,ib,|,,C01_FX01_WIND#24,normal,x-1.80 y1.44 ppm173 eye1.50 roll0.0
+27,01+03,C01,27,C01_REN_005,key,C01_KAGA_005,key,C01_SCARF_014,,C01_FX01_WIND#26,normal,x-1.79 y1.44 ppm174 eye1.50 roll0.0
+28,01+04,C01,28,|,key,|,key,|,,C01_FX01_WIND#26,normal,x-1.79 y1.44 ppm174 eye1.50 roll0.0
+29,01+05,C01,29,|,key,|,key,C01_SCARF_015,,C01_FX01_WIND#28,normal,x-1.79 y1.44 ppm174 eye1.50 roll0.0
+30,01+06,C01,30,|,key,|,key,|,,C01_FX01_WIND#28,normal,x-1.78 y1.44 ppm174 eye1.50 roll0.0
+31,01+07,C01,31,|,key,C01_KAGA_006,bd,C01_SCARF_016,,C01_FX01_WIND#30,normal,x-1.78 y1.44 ppm175 eye1.50 roll0.0
+32,01+08,C01,32,|,key,|,bd,|,,C01_FX01_WIND#30,normal,x-1.78 y1.44 ppm175 eye1.50 roll0.0
+33,01+09,C01,33,|,key,|,bd,C01_SCARF_017,,C01_FX01_WIND#32,normal,x-1.77 y1.43 ppm175 eye1.50 roll0.0
+34,01+10,C01,34,|,key,|,bd,|,,C01_FX01_WIND#32,normal,x-1.77 y1.43 ppm175 eye1.50 roll0.0
+35,01+11,C01,35,C01_REN_006,bd,C01_KAGA_007,bd,C01_SCARF_018,,C01_FX01_WIND#34,normal,x-1.77 y1.43 ppm176 eye1.50 roll0.0
+36,01+12,C01,36,|,bd,|,bd,|,,C01_FX01_WIND#34,normal,x-1.76 y1.43 ppm176 eye1.50 roll0.0
+37,01+13,C01,37,|,bd,C01_KAGA_008,bd,C01_SCARF_019,,C01_FX01_WIND#36,normal,x-1.76 y1.43 ppm176 eye1.50 roll0.0
+38,01+14,C01,38,|,bd,|,bd,|,,C01_FX01_WIND#36,normal,x-1.76 y1.43 ppm176 eye1.50 roll0.0
+39,01+15,C01,39,C01_REN_007,bd,C01_KAGA_009,ib,C01_SCARF_020,,C01_FX01_WIND#38,normal,x-1.75 y1.43 ppm177 eye1.50 roll0.0
+40,01+16,C01,40,|,bd,|,ib,|,,C01_FX01_WIND#38,normal,x-1.75 y1.43 ppm177 eye1.50 roll0.0
+41,01+17,C01,41,C01_REN_008,ib,C01_KAGA_010,key,C01_SCARF_021,,C01_FX01_WIND#40,normal,x-1.75 y1.43 ppm177 eye1.50 roll0.0
+42,01+18,C01,42,|,ib,|,key,|,,C01_FX01_WIND#40,normal,x-1.74 y1.43 ppm177 eye1.50 roll0.0
+43,01+19,C01,43,C01_REN_009,key,|,key,C01_SCARF_022,,C01_FX01_WIND#42,normal,x-1.74 y1.43 ppm177 eye1.50 roll0.0
+44,01+20,C01,44,|,key,|,key,|,,C01_FX01_WIND#42,normal,x-1.74 y1.43 ppm178 eye1.50 roll0.0
+45,01+21,C01,45,C01_REN_010,key,|,key,C01_SCARF_023,,C01_FX01_WIND#44,normal,x-1.73 y1.43 ppm178 eye1.50 roll0.0
+46,01+22,C01,46,|,key,|,key,|,,C01_FX01_WIND#44,normal,x-1.73 y1.43 ppm178 eye1.50 roll0.0
+47,01+23,C01,47,|,key,|,key,C01_SCARF_024,,C01_FX01_WIND#46,normal,x-1.73 y1.43 ppm178 eye1.50 roll0.0
+48,01+24,C01,48,|,key,|,key,|,,C01_FX01_WIND#46,normal,x-1.72 y1.42 ppm178 eye1.50 roll0.0
+49,02+01,C01,49,|,key,|,key,C01_SCARF_025,,C01_FX01_WIND#48,normal,x-1.72 y1.42 ppm179 eye1.50 roll0.0
+50,02+02,C01,50,|,key,|,key,|,,C01_FX01_WIND#48,normal,x-1.72 y1.42 ppm179 eye1.50 roll0.0
+51,02+03,C01,51,|,key,|,key,C01_SCARF_026,,C01_FX01_WIND#50,normal,x-1.72 y1.42 ppm179 eye1.50 roll0.0
+52,02+04,C01,52,|,key,|,key,|,,C01_FX01_WIND#50,normal,x-1.71 y1.42 ppm179 eye1.50 roll0.0
+53,02+05,C01,53,|,key,|,key,C01_SCARF_027,,C01_FX01_WIND#52,normal,x-1.71 y1.42 ppm179 eye1.50 roll0.0
+54,02+06,C01,54,|,key,|,key,|,,C01_FX01_WIND#52,normal,x-1.71 y1.42 ppm179 eye1.50 roll0.0
+55,02+07,C01,55,|,key,|,key,C01_SCARF_028,,C01_FX01_WIND#54,normal,x-1.71 y1.42 ppm179 eye1.50 roll0.0
+56,02+08,C01,56,|,key,|,key,|,,C01_FX01_WIND#54,normal,x-1.71 y1.42 ppm180 eye1.50 roll0.0
+57,02+09,C01,57,|,key,|,key,C01_SCARF_029,,C01_FX01_WIND#56,normal,x-1.71 y1.42 ppm180 eye1.50 roll0.0
+58,02+10,C01,58,|,key,|,key,|,,C01_FX01_WIND#56,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+59,02+11,C01,59,|,key,|,key,C01_SCARF_030,,C01_FX01_WIND#58,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+60,02+12,C01,60,|,key,|,key,|,,C01_FX01_WIND#58,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+61,02+13,C01,61,|,key,|,key,C01_SCARF_031,,C01_FX01_WIND#60,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+62,02+14,C01,62,|,key,|,key,|,,C01_FX01_WIND#60,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+63,02+15,C01,63,|,key,|,key,C01_SCARF_032,,C01_FX01_WIND#62,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+64,02+16,C01,64,|,key,|,key,|,,C01_FX01_WIND#62,normal,x-1.70 y1.42 ppm180 eye1.50 roll0.0
+65,02+17,C02,1,,,C02_KAGA_001,key,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+66,02+18,C02,2,,,|,key,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+67,02+19,C02,3,,,C02_KAGA_002,ib,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+68,02+20,C02,4,,,|,ib,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+69,02+21,C02,5,,,C02_KAGA_003,key,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+70,02+22,C02,6,,,|,key,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+71,02+23,C02,7,,,C02_KAGA_004,ib,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+72,02+24,C02,8,,,|,ib,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+73,03+01,C02,9,,,C02_KAGA_005,key,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+74,03+02,C02,10,,,|,key,,,,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+75,03+03,C02,11,,,|,key,,,C02_FX01_DUST#0,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+76,03+04,C02,12,,,|,key,,,C02_FX01_DUST#0,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+77,03+05,C02,13,,,C02_KAGA_006,bd,,,C02_FX01_DUST#0,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+78,03+06,C02,14,,,|,bd,,,C02_FX01_DUST#3,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+79,03+07,C02,15,,,|,bd,,,C02_FX01_DUST#3,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+80,03+08,C02,16,,,|,bd,,,C02_FX01_DUST#3,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+81,03+09,C02,17,,,|,bd,,,C02_FX01_DUST#6,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+82,03+10,C02,18,,,|,bd,,,C02_FX01_DUST#6,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+83,03+11,C02,19,,,|,bd,,,C02_FX01_DUST#6,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+84,03+12,C02,20,,,|,bd,,,C02_FX01_DUST#9,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+85,03+13,C02,21,,,C02_KAGA_007,key,,,C02_FX01_DUST#9 C02_FX02_DUST#0 C02_FX03_DEBRIS#0,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+86,03+14,C02,22,,,C02_KAGA_008,smear,,,C02_FX01_DUST#9 C02_FX02_DUST#1 C02_FX03_DEBRIS#1,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+87,03+15,C02,23,,,C02_KAGA_009,ib,,,C02_FX01_DUST#12 C02_FX02_DUST#2 C02_FX03_DEBRIS#2,normal,x2.45 y0.42 ppm560 eye0.30 roll0.0
+88,03+16,C03,1,C03_REN_001,key,C03_KAGA_001,key,C03_SCARF_001,,,normal,x0.00 y1.00 ppm270 eye1.10 roll0.0
+89,03+17,C03,2,C03_REN_002,bd,C03_KAGA_002,key,|,,C03_FX06_DUST#0,normal,x-0.44 y1.00 ppm270 eye1.10 roll0.0
+90,03+18,C03,3,|,bd,C03_KAGA_003,bd,C03_SCARF_002,,C03_FX06_DUST#0,normal,x-0.74 y1.00 ppm270 eye1.10 roll0.0
+91,03+19,C03,4,C03_REN_003,key,C03_KAGA_004,smear,|,,C03_FX06_DUST#2,normal,x-0.92 y1.00 ppm270 eye1.10 roll0.0
+92,03+20,C03,5,C03_REN_004,key,C03_KAGA_005,key,C03_SCARF_003,,C03_FX06_DUST#2,normal,x-1.01 y1.00 ppm270 eye1.10 roll0.0
+93,03+21,C03,6,C03_REN_005,smear,|,key,|,,C03_FX06_DUST#4,normal,x-1.05 y1.00 ppm270 eye1.10 roll0.0
+94,03+22,C03,7,C03_REN_006,key,C03_KAGA_006,key,C03_SCARF_004,,C03_FX01_SPARK#0 C03_FX02_RING#0 C03_FX06_DUST#4,normal,x-1.05 y1.00 ppm270 eye1.10 roll0.0
+95,03+23,C03,8,|,key,C03_KAGA_007,key,|,,C03_FX01_SPARK#1 C03_FX02_RING#1 C03_FX03_DUST#0 C03_FX06_DUST#6,normal,x-1.05 y1.00 ppm270 eye1.10 roll0.0
+96,03+24,C03,9,C03_REN_007,key,C03_KAGA_008,ib,C03_SCARF_005,,C03_FX01_SPARK#2 C03_FX02_RING#2 C03_FX03_DUST#0 C03_FX06_DUST#6,normal,x-1.04 y1.00 ppm270 eye1.10 roll0.0
+97,04+01,C03,10,|,key,|,ib,|,,C03_FX01_SPARK#3 C03_FX02_RING#3 C03_FX03_DUST#2 C03_FX04_DUST#0 C03_FX06_DUST#8,normal,x-1.03 y1.00 ppm270 eye1.10 roll0.0
+98,04+02,C03,11,C03_REN_008,ib,C03_KAGA_009,ib,C03_SCARF_006,,C03_FX02_RING#4 C03_FX03_DUST#2 C03_FX04_DUST#0 C03_FX06_DUST#8,normal,x-1.02 y1.00 ppm269 eye1.10 roll0.0
+99,04+03,C03,12,|,ib,|,ib,|,,C03_FX02_RING#5 C03_FX03_DUST#4 C03_FX04_DUST#2 C03_FX05_DUST#0 C03_FX06_DUST#10,normal,x-1.01 y1.00 ppm269 eye1.10 roll0.0
+100,04+04,C03,13,C03_REN_009,key,C03_KAGA_010,ib,C03_SCARF_007,,C03_FX03_DUST#4 C03_FX04_DUST#2 C03_FX05_DUST#0 C03_FX06_DUST#10,normal,x-0.99 y1.00 ppm269 eye1.10 roll0.0
+101,04+05,C03,14,|,key,|,ib,|,,C03_FX03_DUST#6 C03_FX04_DUST#4 C03_FX05_DUST#2 C03_FX06_DUST#12,normal,x-0.97 y1.00 ppm268 eye1.10 roll0.0
+102,04+06,C03,15,C03_REN_010,bd,C03_KAGA_011,key,C03_SCARF_008,,C03_FX03_DUST#6 C03_FX04_DUST#4 C03_FX05_DUST#2 C03_FX06_DUST#12,normal,x-0.95 y1.00 ppm268 eye1.10 roll0.0
+103,04+07,C03,16,|,bd,|,key,|,,C03_FX03_DUST#8 C03_FX04_DUST#6 C03_FX05_DUST#4,normal,x-0.92 y1.00 ppm267 eye1.10 roll0.0
+104,04+08,C03,17,|,bd,|,key,C03_SCARF_009,,C03_FX03_DUST#8 C03_FX04_DUST#6 C03_FX05_DUST#4,normal,x-0.90 y1.00 ppm267 eye1.10 roll0.0
+105,04+09,C03,18,|,bd,|,key,|,,C03_FX03_DUST#10 C03_FX04_DUST#8 C03_FX05_DUST#6,normal,x-0.87 y1.00 ppm266 eye1.10 roll0.0
+106,04+10,C03,19,|,bd,C03_KAGA_012,ib,C03_SCARF_010,,C03_FX03_DUST#10 C03_FX04_DUST#8 C03_FX05_DUST#6,normal,x-0.85 y1.00 ppm266 eye1.10 roll0.0
+107,04+11,C03,20,|,bd,|,ib,|,,C03_FX03_DUST#12 C03_FX04_DUST#10 C03_FX05_DUST#8,normal,x-0.83 y1.00 ppm266 eye1.10 roll0.0
+108,04+12,C03,21,C03_REN_011,key,|,ib,C03_SCARF_011,,C03_FX03_DUST#12 C03_FX04_DUST#10 C03_FX05_DUST#8,normal,x-0.80 y1.00 ppm265 eye1.10 roll0.0
+109,04+13,C03,22,|,key,C03_KAGA_013,ib,|,,C03_FX04_DUST#12 C03_FX05_DUST#10,normal,x-0.78 y1.00 ppm265 eye1.10 roll0.0
+110,04+14,C03,23,|,key,|,ib,C03_SCARF_012,,C03_FX04_DUST#12 C03_FX05_DUST#10,normal,x-0.75 y1.00 ppm264 eye1.10 roll0.0
+111,04+15,C03,24,|,key,|,ib,|,,C03_FX05_DUST#12,normal,x-0.73 y1.00 ppm264 eye1.10 roll0.0
+112,04+16,C03,25,|,key,C03_KAGA_014,key,C03_SCARF_013,,C03_FX05_DUST#12,normal,x-0.71 y1.00 ppm263 eye1.10 roll0.0
+113,04+17,C03,26,|,key,|,key,|,,,normal,x-0.69 y1.00 ppm263 eye1.10 roll0.0
+114,04+18,C03,27,|,key,|,key,C03_SCARF_014,,,normal,x-0.68 y1.00 ppm263 eye1.10 roll0.0
+115,04+19,C03,28,|,key,|,key,|,,,normal,x-0.67 y1.00 ppm262 eye1.10 roll0.0
+116,04+20,C03,29,|,key,C03_KAGA_015,bd,C03_SCARF_015,,,normal,x-0.66 y1.00 ppm262 eye1.10 roll0.0
+117,04+21,C03,30,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+118,04+22,C03,31,|,key,|,bd,C03_SCARF_016,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+119,04+23,C03,32,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+120,04+24,C03,33,|,key,|,bd,C03_SCARF_017,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+121,05+01,C03,34,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+122,05+02,C03,35,|,key,|,bd,C03_SCARF_018,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+123,05+03,C03,36,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+124,05+04,C03,37,|,key,|,bd,C03_SCARF_019,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+125,05+05,C03,38,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+126,05+06,C03,39,|,key,|,bd,C03_SCARF_020,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+127,05+07,C03,40,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+128,05+08,C03,41,|,key,|,bd,C03_SCARF_021,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+129,05+09,C03,42,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+130,05+10,C03,43,|,key,|,bd,C03_SCARF_022,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+131,05+11,C03,44,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+132,05+12,C03,45,|,key,|,bd,C03_SCARF_023,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+133,05+13,C03,46,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+134,05+14,C03,47,|,key,|,bd,C03_SCARF_024,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+135,05+15,C03,48,|,key,|,bd,|,,,normal,x-0.65 y1.00 ppm262 eye1.10 roll0.0
+136,05+16,C04,1,C04_REN_001,key,C04_KAGA_001,key,C04_SCARF_001,,,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+137,05+17,C04,2,|,key,|,key,|,,,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+138,05+18,C04,3,C04_REN_002,key,|,key,C04_SCARF_002,,,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+139,05+19,C04,4,|,key,|,key,|,,,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+140,05+20,C04,5,C04_REN_003,key,|,key,C04_SCARF_003,,C04_FX06_DUST#0,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+141,05+21,C04,6,|,key,|,key,|,,C04_FX06_DUST#0,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+142,05+22,C04,7,C04_REN_004,key,|,key,C04_SCARF_004,,C04_FX06_DUST#2,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+143,05+23,C04,8,C04_REN_005,hold,C04_KAGA_002,bd,|,,C04_FX01_SPARK#0 C04_FX06_DUST#2,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+144,05+24,C04,9,|,hold,|,bd,C04_SCARF_005,,C04_FX01_SPARK#1 C04_FX06_DUST#4,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+145,06+01,C04,10,C04_REN_006,ib,|,bd,|,,C04_FX01_SPARK#2 C04_FX06_DUST#4,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+146,06+02,C04,11,C04_REN_007,bd,C04_KAGA_003,ib,C04_SCARF_006,,C04_FX06_DUST#6,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+147,06+03,C04,12,C04_REN_008,key,|,ib,|,,C04_FX06_DUST#6,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+148,06+04,C04,13,C04_REN_009,hold,C04_KAGA_004,key,C04_SCARF_007,,C04_FX02_SPARK#0 C04_FX06_DUST#8,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+149,06+05,C04,14,|,hold,C04_KAGA_005,bd,|,,C04_FX02_SPARK#1 C04_FX06_DUST#8,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+150,06+06,C04,15,C04_REN_010,ib,|,bd,C04_SCARF_008,,C04_FX02_SPARK#2 C04_FX06_DUST#10,normal,x-0.55 y1.05 ppm300 eye0.90 roll0.0
+151,06+07,C04,16,C04_REN_011,key,C04_KAGA_006,ib,|,,C04_FX06_DUST#10,normal,x-0.51 y1.05 ppm307 eye0.90 roll-0.7
+152,06+08,C04,17,C04_REN_012,key,|,ib,C04_SCARF_009,,,normal,x-0.49 y1.05 ppm313 eye0.90 roll-1.3
+153,06+09,C04,18,|,key,C04_KAGA_007,key,|,,,normal,x-0.47 y1.05 ppm316 eye0.90 roll-1.6
+154,06+10,C04,19,C04_REN_013,bd,|,key,C04_SCARF_010,,,normal,x-0.46 y1.05 ppm318 eye0.90 roll-1.8
+155,06+11,C04,20,|,bd,|,key,|,,,normal,x-0.45 y1.05 ppm320 eye0.90 roll-2.0
+156,06+12,C04,21,C04_REN_014,smear,|,key,C04_SCARF_011,,,normal,x-0.45 y1.05 ppm320 eye0.90 roll-2.0
+157,06+13,C04,22,C04_REN_015,key,C04_KAGA_008,key,|,,C04_FX03_SPARK#0 C04_FX04_RING#0 C04_FX05_DUST#0,normal,"x-0.45 y1.05 ppm320 eye0.90 roll-2.0 shake(-3,-4)"
+158,06+14,C04,23,|,key,C04_KAGA_009,ib,C04_SCARF_012,,C04_FX03_SPARK#1 C04_FX04_RING#1 C04_FX05_DUST#0,normal,"x-0.45 y1.05 ppm320 eye0.90 roll-2.0 shake(3,1)"
+159,06+15,C04,24,|,key,C04_KAGA_010,ib,|,,C04_FX03_SPARK#2 C04_FX04_RING#2 C04_FX05_DUST#2,normal,"x-0.45 y1.05 ppm320 eye0.90 roll-2.0 shake(-2,1)"
+160,06+16,C04,25,C04_REN_016,ib,|,ib,C04_SCARF_013,,C04_FX03_SPARK#3 C04_FX04_RING#3 C04_FX05_DUST#2,normal,x-0.45 y1.05 ppm320 eye0.90 roll-2.0
+161,06+17,C04,26,|,ib,C04_KAGA_011,ib,|,,C04_FX04_RING#4 C04_FX05_DUST#4,normal,x-0.45 y1.05 ppm320 eye0.90 roll-2.0
+162,06+18,C04,27,C04_REN_017,bd,|,ib,C04_SCARF_014,,C04_FX04_RING#5 C04_FX05_DUST#4,normal,x-0.44 y1.05 ppm320 eye0.90 roll-2.0
+163,06+19,C04,28,|,bd,|,ib,|,,C04_FX04_RING#6 C04_FX05_DUST#6,normal,x-0.44 y1.05 ppm320 eye0.90 roll-2.0
+164,06+20,C04,29,C04_REN_018,key,C04_KAGA_012,ib,C04_SCARF_015,,C04_FX05_DUST#6,normal,x-0.44 y1.05 ppm320 eye0.90 roll-2.0
+165,06+21,C04,30,|,key,|,ib,|,,C04_FX05_DUST#8,normal,x-0.43 y1.05 ppm321 eye0.90 roll-2.0
+166,06+22,C04,31,|,key,|,ib,C04_SCARF_016,,C04_FX05_DUST#8,normal,x-0.43 y1.05 ppm321 eye0.90 roll-2.0
+167,06+23,C04,32,|,key,C04_KAGA_013,ib,|,,C04_FX05_DUST#10,normal,x-0.43 y1.05 ppm321 eye0.90 roll-2.0
+168,06+24,C04,33,|,key,|,ib,C04_SCARF_017,,C04_FX05_DUST#10,normal,x-0.43 y1.05 ppm321 eye0.90 roll-2.0
+169,07+01,C04,34,|,key,|,ib,|,,C04_FX05_DUST#12,normal,x-0.42 y1.05 ppm321 eye0.90 roll-2.0
+170,07+02,C04,35,C04_REN_019,ib,C04_KAGA_014,key,C04_SCARF_018,,C04_FX05_DUST#12,normal,x-0.42 y1.05 ppm321 eye0.90 roll-2.0
+171,07+03,C04,36,|,ib,|,key,|,,C04_FX05_DUST#14,normal,x-0.42 y1.05 ppm321 eye0.90 roll-2.0
+172,07+04,C04,37,|,ib,|,key,C04_SCARF_019,,C04_FX05_DUST#14,normal,x-0.41 y1.05 ppm322 eye0.90 roll-2.0
+173,07+05,C04,38,|,ib,|,key,|,,C04_FX05_DUST#16,normal,x-0.41 y1.05 ppm322 eye0.90 roll-2.0
+174,07+06,C04,39,|,ib,|,key,C04_SCARF_020,,C04_FX05_DUST#16,normal,x-0.41 y1.05 ppm322 eye0.90 roll-2.0
+175,07+07,C04,40,|,ib,|,key,|,,,normal,x-0.40 y1.05 ppm322 eye0.90 roll-2.0
+176,07+08,C04,41,|,ib,|,key,C04_SCARF_021,,,normal,x-0.40 y1.05 ppm322 eye0.90 roll-2.0
+177,07+09,C04,42,|,ib,|,key,|,,,normal,x-0.40 y1.05 ppm322 eye0.90 roll-2.0
+178,07+10,C04,43,|,ib,|,key,C04_SCARF_022,,,normal,x-0.40 y1.05 ppm322 eye0.90 roll-2.0
+179,07+11,C04,44,|,ib,|,key,|,,,normal,x-0.40 y1.05 ppm322 eye0.90 roll-2.0
+180,07+12,C05,1,C05_REN_001,key,C05_KAGA_001,key,C05_SCARF_001,,,normal,x0.05 y1.00 ppm250 eye0.60 roll0.0
+181,07+13,C05,2,|,key,|,key,|,,,normal,x0.05 y1.00 ppm250 eye0.60 roll0.0
+182,07+14,C05,3,|,key,|,key,C05_SCARF_002,,,normal,x0.05 y1.00 ppm251 eye0.60 roll0.0
+183,07+15,C05,4,|,key,C05_KAGA_002,bd,|,,,normal,x0.05 y1.00 ppm251 eye0.60 roll0.0
+184,07+16,C05,5,|,key,|,bd,C05_SCARF_003,,,normal,x0.06 y1.00 ppm252 eye0.60 roll0.0
+185,07+17,C05,6,|,key,|,bd,|,,,normal,x0.06 y1.00 ppm253 eye0.60 roll0.0
+186,07+18,C05,7,|,key,C05_KAGA_003,ib,C05_SCARF_004,,,normal,x0.07 y0.99 ppm254 eye0.60 roll0.0
+187,07+19,C05,8,|,key,|,ib,|,,,normal,x0.07 y0.99 ppm256 eye0.60 roll0.0
+188,07+20,C05,9,|,key,|,ib,C05_SCARF_005,,,normal,x0.08 y0.99 ppm257 eye0.60 roll0.0
+189,07+21,C05,10,|,key,C05_KAGA_004,key,|,,,normal,x0.08 y0.99 ppm258 eye0.60 roll0.0
+190,07+22,C05,11,C05_REN_002,bd,|,key,C05_SCARF_006,,,normal,x0.08 y0.99 ppm260 eye0.60 roll0.0
+191,07+23,C05,12,|,bd,|,key,|,,,normal,x0.09 y0.98 ppm261 eye0.60 roll0.0
+192,07+24,C05,13,|,bd,C05_KAGA_005,key,C05_SCARF_007,,,normal,x0.09 y0.98 ppm262 eye0.60 roll0.0
+193,08+01,C05,14,|,bd,|,key,|,,,normal,x0.10 y0.98 ppm263 eye0.60 roll0.0
+194,08+02,C05,15,|,bd,|,key,C05_SCARF_008,,,normal,x0.10 y0.98 ppm263 eye0.60 roll0.0
+195,08+03,C05,16,|,bd,|,key,|,,,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+196,08+04,C05,17,|,bd,C05_KAGA_006,bd,C05_SCARF_009,,,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+197,08+05,C05,18,C05_REN_003,key,C05_KAGA_007,key,|,,C05_FX01_RING#0 C05_FX02_DUST#0 C05_FX03_DEBRIS#0,normal,"x0.10 y0.98 ppm264 eye0.60 roll0.0 shake(10,-2)"
+198,08+06,C05,19,C05_REN_004,ib,|,key,C05_SCARF_010,,C05_FX01_RING#1 C05_FX02_DUST#1 C05_FX03_DEBRIS#1,normal,"x0.10 y0.98 ppm264 eye0.60 roll0.0 shake(-4,5)"
+199,08+07,C05,20,|,ib,|,key,|,,C05_FX01_RING#2 C05_FX02_DUST#2 C05_FX03_DEBRIS#2,normal,"x0.10 y0.98 ppm264 eye0.60 roll0.0 shake(-0,-4)"
+200,08+08,C05,21,C05_REN_005,key,C05_KAGA_008,ib,C05_SCARF_011,,C05_FX01_RING#3 C05_FX02_DUST#3 C05_FX03_DEBRIS#3,normal,"x0.10 y0.98 ppm264 eye0.60 roll0.0 shake(2,2)"
+201,08+09,C05,22,|,key,|,ib,|,,C05_FX01_RING#4 C05_FX02_DUST#4 C05_FX03_DEBRIS#4 C05_FX04_DUST#0,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+202,08+10,C05,23,C05_REN_006,ib,C05_KAGA_009,ib,C05_SCARF_012,,C05_FX01_RING#5 C05_FX02_DUST#5 C05_FX03_DEBRIS#5 C05_FX04_DUST#0,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+203,08+11,C05,24,|,ib,|,ib,|,,C05_FX01_RING#6 C05_FX02_DUST#6 C05_FX03_DEBRIS#6 C05_FX04_DUST#2,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+204,08+12,C05,25,C05_REN_007,key,C05_KAGA_010,key,C05_SCARF_013,,C05_FX01_RING#7 C05_FX02_DUST#6 C05_FX03_DEBRIS#6 C05_FX04_DUST#2,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+205,08+13,C05,26,|,key,|,key,|,,C05_FX01_RING#8 C05_FX02_DUST#8 C05_FX03_DEBRIS#8 C05_FX04_DUST#4,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+206,08+14,C05,27,|,key,|,key,C05_SCARF_014,,C05_FX01_RING#9 C05_FX02_DUST#8 C05_FX03_DEBRIS#8 C05_FX04_DUST#4,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+207,08+15,C05,28,|,key,|,key,|,,C05_FX01_RING#10 C05_FX02_DUST#10 C05_FX03_DEBRIS#10 C05_FX04_DUST#6,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+208,08+16,C05,29,|,key,C05_KAGA_011,bd,C05_SCARF_015,,C05_FX01_RING#11 C05_FX02_DUST#10 C05_FX03_DEBRIS#10 C05_FX04_DUST#6,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+209,08+17,C05,30,|,key,|,bd,|,,C05_FX02_DUST#12 C05_FX03_DEBRIS#12 C05_FX04_DUST#8,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+210,08+18,C05,31,|,key,|,bd,C05_SCARF_016,,C05_FX02_DUST#12 C05_FX03_DEBRIS#12 C05_FX04_DUST#8,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+211,08+19,C05,32,|,key,|,bd,|,,C05_FX02_DUST#14 C05_FX03_DEBRIS#14 C05_FX04_DUST#10,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+212,08+20,C05,33,|,key,|,bd,C05_SCARF_017,,C05_FX02_DUST#14 C05_FX03_DEBRIS#14 C05_FX04_DUST#10,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+213,08+21,C05,34,|,key,|,bd,|,,C05_FX02_DUST#16 C05_FX04_DUST#12,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+214,08+22,C05,35,|,key,|,bd,C05_SCARF_018,,C05_FX02_DUST#16 C05_FX04_DUST#12,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+215,08+23,C05,36,|,key,|,bd,|,,C05_FX02_DUST#18,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+216,08+24,C05,37,|,key,|,bd,C05_SCARF_019,,C05_FX02_DUST#18,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+217,09+01,C05,38,|,key,|,bd,|,,C05_FX02_DUST#20,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+218,09+02,C05,39,|,key,|,bd,C05_SCARF_020,,C05_FX02_DUST#20,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+219,09+03,C05,40,|,key,|,bd,|,,C05_FX02_DUST#22,normal,x0.10 y0.98 ppm264 eye0.60 roll0.0
+220,09+04,C06,1,C06_REN_001,key,C06_KAGA_001,key,C06_SCARF_001,,,normal,x-1.10 y1.25 ppm225 eye0.25 roll0.0
+221,09+05,C06,2,|,key,|,key,|,,,normal,x-1.10 y1.25 ppm225 eye0.25 roll0.0
+222,09+06,C06,3,|,key,C06_KAGA_002,key,C06_SCARF_002,,,normal,x-1.10 y1.25 ppm225 eye0.25 roll0.0
+223,09+07,C06,4,|,key,|,key,|,,,normal,x-1.10 y1.25 ppm225 eye0.25 roll0.0
+224,09+08,C06,5,C06_REN_002,bd,C06_KAGA_003,key,C06_SCARF_003,,,normal,x-1.11 y1.25 ppm225 eye0.25 roll0.0
+225,09+09,C06,6,C06_REN_003,key,C06_KAGA_004,key,|,,,normal,x-1.11 y1.25 ppm225 eye0.25 roll0.0
+226,09+10,C06,7,|,key,|,key,C06_SCARF_004,,,normal,x-1.11 y1.25 ppm225 eye0.25 roll0.0
+227,09+11,C06,8,C06_REN_004,ib,C06_KAGA_005,smear,|,,,normal,x-1.12 y1.25 ppm225 eye0.25 roll0.0
+228,09+12,C06,9,C06_REN_005,key,C06_KAGA_006,key,C06_SCARF_005,,C06_FX01_RING#0 C06_FX02_DUST#0 C06_FX03_DEBRIS#0 C06_FX04_DUST#0,normal,"x-1.12 y1.25 ppm226 eye0.25 roll0.0 shake(10,-8)"
+229,09+13,C06,10,|,key,|,key,|,,C06_FX01_RING#1 C06_FX02_DUST#1 C06_FX03_DEBRIS#1 C06_FX04_DUST#0,normal,"x-1.13 y1.25 ppm226 eye0.25 roll0.0 shake(-2,8)"
+230,09+14,C06,11,C06_REN_006,bd,|,key,C06_SCARF_006,,C06_FX01_RING#2 C06_FX02_DUST#2 C06_FX03_DEBRIS#2 C06_FX04_DUST#2,normal,"x-1.13 y1.25 ppm226 eye0.25 roll0.0 shake(-3,-4)"
+231,09+15,C06,12,|,bd,C06_KAGA_007,bd,|,,C06_FX01_RING#3 C06_FX02_DUST#3 C06_FX03_DEBRIS#3 C06_FX04_DUST#2,normal,"x-1.14 y1.24 ppm226 eye0.25 roll0.0 shake(3,1)"
+232,09+16,C06,13,|,bd,|,bd,C06_SCARF_007,,C06_FX01_RING#4 C06_FX02_DUST#4 C06_FX03_DEBRIS#4 C06_FX04_DUST#4,normal,"x-1.15 y1.24 ppm226 eye0.25 roll0.0 shake(-2,1)"
+233,09+17,C06,14,|,bd,|,bd,|,,C06_FX01_RING#5 C06_FX02_DUST#5 C06_FX03_DEBRIS#5 C06_FX04_DUST#4,normal,x-1.15 y1.24 ppm226 eye0.25 roll0.0
+234,09+18,C06,15,C06_REN_007,ib,|,bd,C06_SCARF_008,,C06_FX01_RING#6 C06_FX02_DUST#6 C06_FX03_DEBRIS#6 C06_FX04_DUST#6,normal,x-1.16 y1.24 ppm226 eye0.25 roll0.0
+235,09+19,C06,16,|,ib,|,bd,|,,C06_FX01_RING#7 C06_FX02_DUST#6 C06_FX03_DEBRIS#7 C06_FX04_DUST#6,normal,x-1.17 y1.24 ppm227 eye0.25 roll0.0
+236,09+20,C06,17,C06_REN_008,ib,|,bd,C06_SCARF_009,,C06_FX01_RING#8 C06_FX02_DUST#8 C06_FX03_DEBRIS#8 C06_FX04_DUST#8,normal,x-1.17 y1.24 ppm227 eye0.25 roll0.0
+237,09+21,C06,18,|,ib,|,bd,|,,C06_FX01_RING#9 C06_FX02_DUST#8 C06_FX03_DEBRIS#8 C06_FX04_DUST#8,normal,x-1.18 y1.24 ppm227 eye0.25 roll0.0
+238,09+22,C06,19,C06_REN_009,key,|,bd,C06_SCARF_010,,C06_FX01_RING#10 C06_FX02_DUST#10 C06_FX03_DEBRIS#10 C06_FX04_DUST#10,normal,x-1.19 y1.24 ppm227 eye0.25 roll0.0
+239,09+23,C06,20,|,key,|,bd,|,,C06_FX01_RING#11 C06_FX02_DUST#10 C06_FX03_DEBRIS#10 C06_FX04_DUST#10,normal,x-1.20 y1.24 ppm227 eye0.25 roll0.0
+240,09+24,C06,21,|,key,|,bd,C06_SCARF_011,,C06_FX02_DUST#12 C06_FX03_DEBRIS#12 C06_FX04_DUST#12,normal,x-1.20 y1.23 ppm228 eye0.25 roll0.0
+241,10+01,C06,22,|,key,|,bd,|,,C06_FX02_DUST#12 C06_FX03_DEBRIS#12 C06_FX04_DUST#12,normal,x-1.21 y1.23 ppm228 eye0.25 roll0.0
+242,10+02,C06,23,|,key,|,bd,C06_SCARF_012,,C06_FX02_DUST#14 C06_FX03_DEBRIS#14,normal,x-1.22 y1.23 ppm228 eye0.25 roll0.0
+243,10+03,C06,24,|,key,|,bd,|,,C06_FX02_DUST#14 C06_FX03_DEBRIS#14,normal,x-1.23 y1.23 ppm228 eye0.25 roll0.0
+244,10+04,C06,25,|,key,|,bd,C06_SCARF_013,,C06_FX02_DUST#16 C06_FX03_DEBRIS#16,normal,x-1.23 y1.23 ppm228 eye0.25 roll0.0
+245,10+05,C06,26,|,key,C06_KAGA_008,ib,|,,C06_FX02_DUST#16 C06_FX03_DEBRIS#16,normal,x-1.24 y1.23 ppm229 eye0.25 roll0.0
+246,10+06,C06,27,|,key,|,ib,C06_SCARF_014,,C06_FX02_DUST#18 C06_FX03_DEBRIS#18,normal,x-1.25 y1.23 ppm229 eye0.25 roll0.0
+247,10+07,C06,28,|,key,|,ib,|,,C06_FX02_DUST#18 C06_FX03_DEBRIS#18,normal,x-1.25 y1.23 ppm229 eye0.25 roll0.0
+248,10+08,C06,29,|,key,|,ib,C06_SCARF_015,,C06_FX02_DUST#20 C06_FX03_DEBRIS#20,normal,x-1.26 y1.23 ppm229 eye0.25 roll0.0
+249,10+09,C06,30,|,key,|,ib,|,,C06_FX02_DUST#20 C06_FX03_DEBRIS#20,normal,x-1.27 y1.22 ppm229 eye0.25 roll0.0
+250,10+10,C06,31,|,key,|,ib,C06_SCARF_016,,C06_FX02_DUST#22 C06_FX03_DEBRIS#22,normal,x-1.27 y1.22 ppm229 eye0.25 roll0.0
+251,10+11,C06,32,|,key,|,ib,|,,C06_FX02_DUST#22 C06_FX03_DEBRIS#22,normal,x-1.28 y1.22 ppm229 eye0.25 roll0.0
+252,10+12,C06,33,|,key,|,ib,C06_SCARF_017,,C06_FX02_DUST#24 C06_FX03_DEBRIS#24,normal,x-1.28 y1.22 ppm230 eye0.25 roll0.0
+253,10+13,C06,34,|,key,|,ib,|,,C06_FX02_DUST#24 C06_FX03_DEBRIS#24,normal,x-1.29 y1.22 ppm230 eye0.25 roll0.0
+254,10+14,C06,35,|,key,|,ib,C06_SCARF_018,,C06_FX02_DUST#26 C06_FX03_DEBRIS#26,normal,x-1.29 y1.22 ppm230 eye0.25 roll0.0
+255,10+15,C06,36,|,key,|,ib,|,,C06_FX02_DUST#26 C06_FX03_DEBRIS#26,normal,x-1.29 y1.22 ppm230 eye0.25 roll0.0
+256,10+16,C06,37,|,key,|,ib,C06_SCARF_019,,C06_FX02_DUST#28 C06_FX03_DEBRIS#28,normal,x-1.30 y1.22 ppm230 eye0.25 roll0.0
+257,10+17,C06,38,|,key,|,ib,|,,C06_FX02_DUST#28 C06_FX03_DEBRIS#28,normal,x-1.30 y1.22 ppm230 eye0.25 roll0.0
+258,10+18,C06,39,|,key,|,ib,C06_SCARF_020,,C06_FX03_DEBRIS#30,normal,x-1.30 y1.22 ppm230 eye0.25 roll0.0
+259,10+19,C06,40,|,key,|,ib,|,,C06_FX03_DEBRIS#30,normal,x-1.30 y1.22 ppm230 eye0.25 roll0.0
+260,10+20,C07,1,C07_REN_001,key,C07_KAGA_001,hold,C07_SCARF_001,,,normal,x-2.10 y1.10 ppm360 eye1.00 roll0.0
+261,10+21,C07,2,|,key,|,hold,|,,,normal,x-2.04 y1.10 ppm368 eye1.00 roll0.0
+262,10+22,C07,3,C07_REN_002,bd,C07_KAGA_002,bd,|,,,normal,x-2.00 y1.10 ppm374 eye1.00 roll0.0
+263,10+23,C07,4,|,bd,|,bd,C07_SCARF_002,,,normal,x-1.98 y1.10 ppm378 eye1.00 roll0.0
+264,10+24,C07,5,C07_REN_003,key,|,bd,|,,,normal,x-1.96 y1.10 ppm380 eye1.00 roll0.0
+265,11+01,C07,6,|,key,C07_KAGA_003,ib,|,,,normal,x-1.95 y1.10 ppm381 eye1.00 roll0.0
+266,11+02,C07,7,C07_REN_004,smear,|,ib,C07_SCARF_003,,,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+267,11+03,C07,8,C07_REN_005,key,C07_KAGA_004,key,|,,C07_FX01_SPARK#0 C07_FX02_RING#0,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+268,11+04,C07,9,|,key,|,key,|,,C07_FX01_SPARK#1 C07_FX02_RING#1,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+269,11+05,C07,10,|,key,|,key,C07_SCARF_004,,C07_FX01_SPARK#2 C07_FX02_RING#2,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+270,11+06,C07,11,|,key,|,key,|,,C07_FX02_RING#3,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+271,11+07,C07,12,|,key,|,key,|,,C07_FX02_RING#4,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+272,11+08,C07,13,|,key,|,key,C07_SCARF_005,,C07_FX02_RING#5,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+273,11+09,C07,14,C07_REN_006,bd,C07_KAGA_005,bd,|,,,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+274,11+10,C07,15,|,bd,|,bd,|,,,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+275,11+11,C07,16,|,bd,|,bd,C07_SCARF_006,,,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+276,11+12,C07,17,|,bd,|,bd,|,,,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+277,11+13,C07,18,|,bd,|,bd,|,,,normal,x-1.95 y1.10 ppm382 eye1.00 roll0.0
+278,11+14,C07,19,C07_REN_007,key,C07_KAGA_006,key,C07_SCARF_007,,,normal,x-1.96 y1.10 ppm382 eye1.00 roll0.0
+279,11+15,C07,20,|,key,|,key,|,,,normal,x-1.99 y1.11 ppm381 eye1.00 roll0.0
+280,11+16,C07,21,C07_REN_008,key,C07_KAGA_007,key,|,,,normal,x-2.04 y1.11 ppm379 eye1.00 roll0.0
+281,11+17,C07,22,|,key,|,key,C07_SCARF_008,,,normal,x-2.11 y1.12 ppm376 eye1.00 roll0.0
+282,11+18,C07,23,C07_REN_009,ib,C07_KAGA_008,bd,|,,,normal,x-2.20 y1.14 ppm373 eye1.00 roll0.0
+283,11+19,C07,24,C07_REN_010,smear,C07_KAGA_009,smear,|,,,normal,x-2.32 y1.16 ppm370 eye1.00 roll0.0
+284,11+20,C07,25,C07_REN_011,ib,C07_KAGA_010,bd,C07_SCARF_009,,,normal,x-2.45 y1.18 ppm365 eye1.00 roll0.0
+285,11+21,C07,26,|,ib,|,bd,|,,,normal,x-2.60 y1.20 ppm360 eye1.00 roll0.0
+286,11+22,C08,1,C08_REN_001,ib,C08_KAGA_001,key,C08_SCARF_001,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+287,11+23,C08,2,C08_REN_002,smear,|,key,|,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+288,11+24,C08,3,C08_REN_003,ib,C08_KAGA_002,ib,C08_SCARF_002,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+289,12+01,C08,4,C08_REN_004,key,|,ib,|,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+290,12+02,C08,5,|,key,C08_KAGA_003,ib,C08_SCARF_003,C08_IMP_WALL_004,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+291,12+03,C08,6,|,key,|,ib,|,C08_IMP_WALL_004,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+292,12+04,C08,7,C08_REN_005,key,C08_KAGA_004,key,C08_SCARF_004,,C08_FX01_DEBRIS#0 C08_FX02_DUST#0,normal,"x-3.35 y1.35 ppm185 eye1.40 roll0.0 shake(10,7)"
+293,12+05,C08,8,C08_REN_006,ib,|,key,|,,C08_FX01_DEBRIS#1 C08_FX02_DUST#1,normal,"x-3.35 y1.35 ppm185 eye1.40 roll0.0 shake(-7,1)"
+294,12+06,C08,9,|,ib,|,key,C08_SCARF_005,,C08_FX01_DEBRIS#2 C08_FX02_DUST#2,normal,"x-3.35 y1.35 ppm185 eye1.40 roll0.0 shake(3,-4)"
+295,12+07,C08,10,C08_REN_007,ib,|,key,|,,C08_FX01_DEBRIS#3 C08_FX02_DUST#3,normal,"x-3.35 y1.35 ppm185 eye1.40 roll0.0 shake(0,3)"
+296,12+08,C08,11,|,ib,|,key,C08_SCARF_006,,C08_FX01_DEBRIS#4 C08_FX02_DUST#4,normal,"x-3.35 y1.35 ppm185 eye1.40 roll0.0 shake(-1,-1)"
+297,12+09,C08,12,C08_REN_008,bd,|,key,|,,C08_FX01_DEBRIS#5 C08_FX02_DUST#4,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+298,12+10,C08,13,|,bd,C08_KAGA_005,bd,C08_SCARF_007,,C08_FX01_DEBRIS#6 C08_FX02_DUST#4,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+299,12+11,C08,14,C08_REN_009,bd,|,bd,|,,C08_FX01_DEBRIS#6 C08_FX02_DUST#7 C08_FX03_DUST#0,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+300,12+12,C08,15,|,bd,|,bd,C08_SCARF_008,,C08_FX01_DEBRIS#8 C08_FX02_DUST#7 C08_FX03_DUST#0,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+301,12+13,C08,16,|,bd,C08_KAGA_006,ib,|,,C08_FX01_DEBRIS#8 C08_FX02_DUST#7 C08_FX03_DUST#0,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+302,12+14,C08,17,C08_REN_010,key,|,ib,C08_SCARF_009,,C08_FX01_DEBRIS#10 C08_FX02_DUST#10 C08_FX03_DUST#3,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+303,12+15,C08,18,|,key,|,ib,|,,C08_FX01_DEBRIS#10 C08_FX02_DUST#10 C08_FX03_DUST#3,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+304,12+16,C08,19,|,key,C08_KAGA_007,key,C08_SCARF_010,,C08_FX01_DEBRIS#12 C08_FX02_DUST#10 C08_FX03_DUST#3,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+305,12+17,C08,20,|,key,|,key,|,,C08_FX01_DEBRIS#12 C08_FX02_DUST#13 C08_FX03_DUST#6,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+306,12+18,C08,21,|,key,|,key,C08_SCARF_011,,C08_FX01_DEBRIS#14 C08_FX02_DUST#13 C08_FX03_DUST#6,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+307,12+19,C08,22,|,key,C08_KAGA_008,ib,|,,C08_FX01_DEBRIS#14 C08_FX02_DUST#13 C08_FX03_DUST#6,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+308,12+20,C08,23,|,key,|,ib,C08_SCARF_012,,C08_FX01_DEBRIS#16 C08_FX02_DUST#16 C08_FX03_DUST#9,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+309,12+21,C08,24,|,key,C08_KAGA_009,key,|,,C08_FX01_DEBRIS#16 C08_FX02_DUST#16 C08_FX03_DUST#9,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+310,12+22,C08,25,|,key,|,key,C08_SCARF_013,,C08_FX01_DEBRIS#18 C08_FX02_DUST#16 C08_FX03_DUST#9,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+311,12+23,C08,26,|,key,C08_KAGA_010,bd,|,,C08_FX01_DEBRIS#18 C08_FX02_DUST#19 C08_FX03_DUST#12,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+312,12+24,C08,27,|,key,|,bd,C08_SCARF_014,,C08_FX01_DEBRIS#20 C08_FX02_DUST#19 C08_FX03_DUST#12,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+313,13+01,C08,28,|,key,C08_KAGA_011,ib,|,,C08_FX01_DEBRIS#20 C08_FX02_DUST#19 C08_FX03_DUST#12,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+314,13+02,C08,29,|,key,|,ib,C08_SCARF_015,,C08_FX01_DEBRIS#22 C08_FX02_DUST#22 C08_FX03_DUST#15,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+315,13+03,C08,30,|,key,C08_KAGA_012,key,|,,C08_FX01_DEBRIS#22 C08_FX02_DUST#22 C08_FX03_DUST#15,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+316,13+04,C08,31,C08_REN_011,ib,|,key,C08_SCARF_016,,C08_FX01_DEBRIS#24 C08_FX02_DUST#22 C08_FX03_DUST#15,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+317,13+05,C08,32,|,ib,C08_KAGA_013,bd,|,,C08_FX01_DEBRIS#24 C08_FX02_DUST#25 C08_FX03_DUST#18,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+318,13+06,C08,33,|,ib,|,bd,C08_SCARF_017,,C08_FX01_DEBRIS#26 C08_FX02_DUST#25 C08_FX03_DUST#18,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+319,13+07,C08,34,|,ib,C08_KAGA_014,ib,|,,C08_FX01_DEBRIS#26 C08_FX02_DUST#25,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+320,13+08,C08,35,|,ib,|,ib,C08_SCARF_018,,C08_FX01_DEBRIS#28 C08_FX02_DUST#28,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+321,13+09,C08,36,|,ib,C08_KAGA_015,key,|,,C08_FX01_DEBRIS#28 C08_FX02_DUST#28,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+322,13+10,C08,37,|,ib,|,key,C08_SCARF_019,,C08_FX02_DUST#28,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+323,13+11,C08,38,|,ib,C08_KAGA_016,bd,|,,C08_FX02_DUST#31,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+324,13+12,C08,39,|,ib,|,bd,C08_SCARF_020,,C08_FX02_DUST#31,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+325,13+13,C08,40,|,ib,|,bd,|,,C08_FX02_DUST#31,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+326,13+14,C08,41,|,ib,|,bd,C08_SCARF_021,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+327,13+15,C08,42,|,ib,|,bd,|,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+328,13+16,C08,43,|,ib,|,bd,C08_SCARF_022,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+329,13+17,C08,44,|,ib,|,bd,|,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+330,13+18,C08,45,|,ib,|,bd,C08_SCARF_023,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+331,13+19,C08,46,|,ib,|,bd,|,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+332,13+20,C08,47,|,ib,|,bd,C08_SCARF_024,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+333,13+21,C08,48,|,ib,|,bd,|,,,normal,x-3.35 y1.35 ppm185 eye1.40 roll0.0
+334,13+22,C09,1,C09_REN_001,key,,,C09_SCARF_001,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+335,13+23,C09,2,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+336,13+24,C09,3,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+337,14+01,C09,4,|,key,,,C09_SCARF_002,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+338,14+02,C09,5,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+339,14+03,C09,6,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+340,14+04,C09,7,|,key,,,C09_SCARF_003,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+341,14+05,C09,8,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+342,14+06,C09,9,C09_REN_002,ib,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+343,14+07,C09,10,|,ib,,,C09_SCARF_004,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+344,14+08,C09,11,|,ib,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+345,14+09,C09,12,|,ib,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+346,14+10,C09,13,|,ib,,,C09_SCARF_005,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+347,14+11,C09,14,|,ib,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+348,14+12,C09,15,|,ib,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+349,14+13,C09,16,|,ib,,,C09_SCARF_006,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+350,14+14,C09,17,C09_REN_003,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+351,14+15,C09,18,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+352,14+16,C09,19,C09_REN_004,ib,,,C09_SCARF_007,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+353,14+17,C09,20,|,ib,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+354,14+18,C09,21,C09_REN_005,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+355,14+19,C09,22,|,key,,,C09_SCARF_008,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+356,14+20,C09,23,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+357,14+21,C09,24,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+358,14+22,C09,25,|,key,,,C09_SCARF_009,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+359,14+23,C09,26,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+360,14+24,C09,27,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+361,15+01,C09,28,|,key,,,C09_SCARF_010,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+362,15+02,C09,29,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+363,15+03,C09,30,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+364,15+04,C09,31,|,key,,,C09_SCARF_011,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+365,15+05,C09,32,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+366,15+06,C09,33,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+367,15+07,C09,34,|,key,,,C09_SCARF_012,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+368,15+08,C09,35,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+369,15+09,C09,36,|,key,,,|,,,flat_wall,x-5.46 y0.90 ppm2300 eye0.91 roll0.0
+370,15+10,C10,1,C10_REN_001,key,C10_KAGA_001,key,C10_SCARF_001,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+371,15+11,C10,2,|,key,|,key,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+372,15+12,C10,3,C10_REN_002,bd,|,key,C10_SCARF_002,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+373,15+13,C10,4,|,bd,C10_KAGA_002,ib,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+374,15+14,C10,5,C10_REN_003,ib,|,ib,C10_SCARF_003,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+375,15+15,C10,6,|,ib,|,ib,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+376,15+16,C10,7,C10_REN_004,key,C10_KAGA_003,key,C10_SCARF_004,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+377,15+17,C10,8,|,key,|,key,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+378,15+18,C10,9,|,key,|,key,C10_SCARF_005,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+379,15+19,C10,10,|,key,|,key,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+380,15+20,C10,11,|,key,|,key,C10_SCARF_006,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+381,15+21,C10,12,|,key,|,key,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+382,15+22,C10,13,|,key,|,key,C10_SCARF_007,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+383,15+23,C10,14,|,key,|,key,|,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+384,15+24,C10,15,|,key,|,key,C10_SCARF_008,,,normal,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+385,16+01,C10,16,C10_REN_005,key,C10_KAGA_004,key,|,,C10_FX01_DEBRIS#0 C10_FX02_DUST#0 C10_FX03_SPEED#0,speed,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+386,16+02,C10,17,C10_REN_006,smear,C10_KAGA_005,smear,C10_SCARF_009,,C10_FX01_DEBRIS#1 C10_FX02_DUST#1 C10_FX03_SPEED#1,speed,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+387,16+03,C10,18,C10_REN_007,ib,C10_KAGA_006,ib,|,,C10_FX01_DEBRIS#2 C10_FX02_DUST#2 C10_FX03_SPEED#2,speed,x-3.80 y1.02 ppm215 eye0.50 roll0.0
+388,16+04,C11,1,C11_REN_001,ib,C11_KAGA_001,ib,C11_SCARF_001,,C11_FX01_FOCUS#0,speed,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+389,16+05,C11,2,C11_REN_002,smear,C11_KAGA_002,smear,C11_SCARF_002,,C11_FX01_FOCUS#1,speed,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+390,16+06,C11,3,C11_REN_003,key,C11_KAGA_003,key,C11_SCARF_003,,C11_FX01_FOCUS#2,speed,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+391,16+07,C11,4,|,key,|,key,C11_SCARF_004,C11_IMP_NEGATIVE_003,,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+392,16+08,C11,5,|,key,|,key,C11_SCARF_005,C11_IMP_ACCENT_004,,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+393,16+09,C11,6,|,key,|,key,C11_SCARF_006,C11_IMP_ACCENT_004,,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+394,16+10,C11,7,|,key,|,key,C11_SCARF_007,C11_IMP_INK_006,,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+395,16+11,C11,8,C11_REN_004,key,C11_KAGA_004,key,C11_SCARF_008,,C11_FX02_RING#0 C11_FX03_RING#0 C11_FX04_DUST#0 C11_FX05_SPEED#0,normal,"x-3.45 y1.10 ppm320 eye0.80 roll-4.0 shake(8,14)"
+396,16+12,C11,9,C11_REN_005,key,C11_KAGA_005,ib,C11_SCARF_009,,C11_FX02_RING#1 C11_FX03_RING#1 C11_FX04_DUST#1 C11_FX05_SPEED#1,normal,"x-3.45 y1.10 ppm320 eye0.80 roll-4.0 shake(-10,-3)"
+397,16+13,C11,10,|,key,C11_KAGA_006,ib,C11_SCARF_010,,C11_FX02_RING#2 C11_FX03_RING#2 C11_FX04_DUST#2 C11_FX05_SPEED#2,normal,"x-3.45 y1.10 ppm320 eye0.80 roll-4.0 shake(6,-3)"
+398,16+14,C11,11,|,key,C11_KAGA_007,ib,C11_SCARF_011,,C11_FX02_RING#3 C11_FX03_RING#3 C11_FX04_DUST#3 C11_FX05_SPEED#3,normal,"x-3.45 y1.10 ppm320 eye0.80 roll-4.0 shake(-1,4)"
+399,16+15,C11,12,|,key,C11_KAGA_008,hold,C11_SCARF_012,,C11_FX02_RING#4 C11_FX03_RING#4 C11_FX04_DUST#4 C11_FX05_SPEED#4,normal,"x-3.45 y1.10 ppm320 eye0.80 roll-4.0 shake(-1,-2)"
+400,16+16,C11,13,|,key,|,hold,C11_SCARF_013,,C11_FX02_RING#5 C11_FX03_RING#5 C11_FX04_DUST#5,normal,"x-3.45 y1.10 ppm320 eye0.80 roll-4.0 shake(1,1)"
+401,16+17,C11,14,|,key,|,hold,C11_SCARF_014,,C11_FX02_RING#6 C11_FX03_RING#6 C11_FX04_DUST#6,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+402,16+18,C11,15,|,key,|,hold,C11_SCARF_015,,C11_FX02_RING#7 C11_FX03_RING#7 C11_FX04_DUST#6,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+403,16+19,C11,16,|,key,|,hold,C11_SCARF_016,,C11_FX02_RING#8 C11_FX03_RING#8 C11_FX04_DUST#8,normal,x-3.45 y1.10 ppm320 eye0.80 roll-4.0
+404,16+20,C12,1,C12_REN_001,key,C12_KAGA_001,ib,C12_SCARF_001,,,normal,x-0.60 y1.30 ppm165 eye1.20 roll0.0
+405,16+21,C12,2,|,key,C12_KAGA_002,ib,|,,,normal,x-0.28 y1.28 ppm165 eye1.20 roll0.0
+406,16+22,C12,3,|,key,C12_KAGA_003,ib,C12_SCARF_002,,,normal,x0.01 y1.26 ppm165 eye1.20 roll0.0
+407,16+23,C12,4,|,key,C12_KAGA_004,ib,|,,,normal,x0.27 y1.24 ppm165 eye1.20 roll0.0
+408,16+24,C12,5,|,key,C12_KAGA_005,key,C12_SCARF_003,,C12_FX01_DUST#0 C12_FX08_DEBRIS#0,normal,"x0.50 y1.23 ppm165 eye1.20 roll0.0 shake(-5,-3)"
+409,17+01,C12,6,|,key,|,key,|,,C12_FX01_DUST#1 C12_FX08_DEBRIS#1,normal,"x0.70 y1.21 ppm165 eye1.20 roll0.0 shake(4,-1)"
+410,17+02,C12,7,|,key,C12_KAGA_006,ib,C12_SCARF_004,,C12_FX01_DUST#2 C12_FX02_DUST#0 C12_FX08_DEBRIS#2,normal,"x0.88 y1.20 ppm165 eye1.20 roll0.0 shake(-1,2)"
+411,17+03,C12,8,|,key,|,ib,|,,C12_FX01_DUST#3 C12_FX02_DUST#0 C12_FX08_DEBRIS#3,normal,x1.03 y1.19 ppm165 eye1.20 roll0.0
+412,17+04,C12,9,|,key,C12_KAGA_007,bd,C12_SCARF_005,,C12_FX01_DUST#4 C12_FX02_DUST#2 C12_FX03_DUST#0 C12_FX08_DEBRIS#4,normal,x1.16 y1.18 ppm165 eye1.20 roll0.0
+413,17+05,C12,10,|,key,|,bd,|,,C12_FX01_DUST#4 C12_FX02_DUST#2 C12_FX03_DUST#0 C12_FX08_DEBRIS#4,normal,x1.28 y1.17 ppm165 eye1.20 roll0.0
+414,17+06,C12,11,|,key,C12_KAGA_008,ib,C12_SCARF_006,,C12_FX01_DUST#6 C12_FX02_DUST#4 C12_FX03_DUST#2 C12_FX04_DUST#0 C12_FX08_DEBRIS#6,normal,x1.37 y1.17 ppm165 eye1.20 roll0.0
+415,17+07,C12,12,|,key,|,ib,|,,C12_FX01_DUST#6 C12_FX02_DUST#4 C12_FX03_DUST#2 C12_FX04_DUST#0 C12_FX08_DEBRIS#6,normal,x1.44 y1.16 ppm165 eye1.20 roll0.0
+416,17+08,C12,13,|,key,C12_KAGA_009,ib,C12_SCARF_007,,C12_FX01_DUST#8 C12_FX02_DUST#6 C12_FX03_DUST#4 C12_FX04_DUST#2 C12_FX05_DUST#0 C12_FX08_DEBRIS#8,normal,x1.51 y1.16 ppm165 eye1.20 roll0.0
+417,17+09,C12,14,|,key,|,ib,|,,C12_FX01_DUST#8 C12_FX02_DUST#6 C12_FX03_DUST#4 C12_FX04_DUST#2 C12_FX05_DUST#0 C12_FX08_DEBRIS#8,normal,x1.55 y1.16 ppm165 eye1.20 roll0.0
+418,17+10,C12,15,|,key,C12_KAGA_010,ib,C12_SCARF_008,,C12_FX01_DUST#10 C12_FX02_DUST#8 C12_FX03_DUST#6 C12_FX04_DUST#4 C12_FX05_DUST#2 C12_FX06_DUST#0 C12_FX08_DEBRIS#10,normal,x1.59 y1.15 ppm165 eye1.20 roll0.0
+419,17+11,C12,16,|,key,|,ib,|,,C12_FX01_DUST#10 C12_FX02_DUST#8 C12_FX03_DUST#6 C12_FX04_DUST#4 C12_FX05_DUST#2 C12_FX06_DUST#0 C12_FX08_DEBRIS#10,normal,x1.61 y1.15 ppm165 eye1.20 roll0.0
+420,17+12,C12,17,|,key,C12_KAGA_011,ib,C12_SCARF_009,,C12_FX01_DUST#12 C12_FX02_DUST#10 C12_FX03_DUST#8 C12_FX04_DUST#6 C12_FX05_DUST#4 C12_FX06_DUST#2 C12_FX07_DUST#0 C12_FX08_DEBRIS#12,normal,x1.63 y1.15 ppm165 eye1.20 roll0.0
+421,17+13,C12,18,|,key,|,ib,|,,C12_FX01_DUST#12 C12_FX02_DUST#10 C12_FX03_DUST#8 C12_FX04_DUST#6 C12_FX05_DUST#4 C12_FX06_DUST#2 C12_FX07_DUST#0 C12_FX08_DEBRIS#12,normal,x1.64 y1.15 ppm165 eye1.20 roll0.0
+422,17+14,C12,19,|,key,|,ib,C12_SCARF_010,,C12_FX01_DUST#14 C12_FX02_DUST#12 C12_FX03_DUST#10 C12_FX04_DUST#8 C12_FX05_DUST#6 C12_FX06_DUST#4 C12_FX07_DUST#2,normal,x1.65 y1.15 ppm165 eye1.20 roll0.0
+423,17+15,C12,20,|,key,C12_KAGA_012,ib,|,,C12_FX01_DUST#14 C12_FX02_DUST#12 C12_FX03_DUST#10 C12_FX04_DUST#8 C12_FX05_DUST#6 C12_FX06_DUST#4 C12_FX07_DUST#2,normal,x1.65 y1.15 ppm165 eye1.20 roll0.0
+424,17+16,C12,21,|,key,|,ib,C12_SCARF_011,,C12_FX01_DUST#16 C12_FX03_DUST#12 C12_FX04_DUST#10 C12_FX05_DUST#8 C12_FX06_DUST#6 C12_FX07_DUST#4,normal,x1.65 y1.15 ppm165 eye1.20 roll0.0
+425,17+17,C12,22,|,key,|,ib,|,,C12_FX01_DUST#16 C12_FX03_DUST#12 C12_FX04_DUST#10 C12_FX05_DUST#8 C12_FX06_DUST#6 C12_FX07_DUST#4,normal,x1.65 y1.15 ppm165 eye1.20 roll0.0
+426,17+18,C12,23,|,key,C12_KAGA_013,key,C12_SCARF_012,,C12_FX03_DUST#14 C12_FX04_DUST#12 C12_FX05_DUST#10 C12_FX06_DUST#8 C12_FX07_DUST#6,normal,x1.66 y1.15 ppm165 eye1.20 roll0.0
+427,17+19,C12,24,|,key,|,key,|,,C12_FX03_DUST#14 C12_FX04_DUST#12 C12_FX05_DUST#10 C12_FX06_DUST#8 C12_FX07_DUST#6,normal,x1.67 y1.15 ppm165 eye1.20 roll0.0
+428,17+20,C12,25,|,key,|,key,C12_SCARF_013,,C12_FX04_DUST#14 C12_FX05_DUST#12 C12_FX06_DUST#10 C12_FX07_DUST#8,normal,x1.68 y1.14 ppm165 eye1.20 roll0.0
+429,17+21,C12,26,|,key,|,key,|,,C12_FX04_DUST#14 C12_FX05_DUST#12 C12_FX06_DUST#10 C12_FX07_DUST#8,normal,x1.70 y1.14 ppm166 eye1.20 roll0.0
+430,17+22,C12,27,|,key,|,key,C12_SCARF_014,,C12_FX05_DUST#14 C12_FX06_DUST#12 C12_FX07_DUST#10,normal,x1.72 y1.14 ppm166 eye1.20 roll0.0
+431,17+23,C12,28,|,key,|,key,|,,C12_FX05_DUST#14 C12_FX06_DUST#12 C12_FX07_DUST#10,normal,x1.74 y1.13 ppm166 eye1.20 roll0.0
+432,17+24,C12,29,|,key,C12_KAGA_014,ib,C12_SCARF_015,,C12_FX06_DUST#14 C12_FX07_DUST#12,normal,x1.76 y1.13 ppm166 eye1.20 roll0.0
+433,18+01,C12,30,|,key,|,ib,|,,C12_FX06_DUST#14 C12_FX07_DUST#12,normal,x1.79 y1.13 ppm166 eye1.20 roll0.0
+434,18+02,C12,31,|,key,|,ib,C12_SCARF_016,,C12_FX07_DUST#14,normal,x1.81 y1.12 ppm167 eye1.20 roll0.0
+435,18+03,C12,32,|,key,C12_KAGA_015,key,|,,C12_FX07_DUST#14,normal,x1.84 y1.12 ppm167 eye1.20 roll0.0
+436,18+04,C12,33,|,key,|,key,C12_SCARF_017,,,normal,x1.86 y1.12 ppm167 eye1.20 roll0.0
+437,18+05,C12,34,|,key,|,key,|,,,normal,x1.88 y1.11 ppm167 eye1.20 roll0.0
+438,18+06,C12,35,|,key,C12_KAGA_016,key,C12_SCARF_018,,,normal,x1.90 y1.11 ppm167 eye1.20 roll0.0
+439,18+07,C12,36,|,key,|,key,|,,,normal,x1.92 y1.11 ppm168 eye1.20 roll0.0
+440,18+08,C12,37,|,key,|,key,C12_SCARF_019,,,normal,x1.93 y1.10 ppm168 eye1.20 roll0.0
+441,18+09,C12,38,|,key,|,key,|,,,normal,x1.94 y1.10 ppm168 eye1.20 roll0.0
+442,18+10,C12,39,|,key,|,key,C12_SCARF_020,,,normal,x1.95 y1.10 ppm168 eye1.20 roll0.0
+443,18+11,C12,40,|,key,|,key,|,,,normal,x1.95 y1.10 ppm168 eye1.20 roll0.0
+444,18+12,C13,1,C13_REN_001,key,C13_KAGA_001,key,C13_SCARF_001,,C13_FX01_DUST#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+445,18+13,C13,2,|,key,|,key,|,,C13_FX01_DUST#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+446,18+14,C13,3,|,key,|,key,C13_SCARF_002,,C13_FX01_DUST#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+447,18+15,C13,4,|,key,|,key,|,,C13_FX01_DUST#3,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+448,18+16,C13,5,|,key,|,key,C13_SCARF_003,,C13_FX01_DUST#3,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+449,18+17,C13,6,|,key,|,key,|,,C13_FX01_DUST#3,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+450,18+18,C13,7,|,key,|,key,C13_SCARF_004,,C13_FX01_DUST#6 C13_FX02_DEBRIS#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+451,18+19,C13,8,|,key,|,key,|,,C13_FX01_DUST#6 C13_FX02_DEBRIS#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+452,18+20,C13,9,|,key,|,key,C13_SCARF_005,,C13_FX01_DUST#6 C13_FX02_DEBRIS#2,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+453,18+21,C13,10,|,key,|,key,|,,C13_FX01_DUST#9 C13_FX02_DEBRIS#2,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+454,18+22,C13,11,|,key,|,key,C13_SCARF_006,,C13_FX01_DUST#9 C13_FX02_DEBRIS#4 C13_FX03_WIND#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+455,18+23,C13,12,|,key,|,key,|,,C13_FX01_DUST#9 C13_FX02_DEBRIS#4 C13_FX03_WIND#0,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+456,18+24,C13,13,|,key,C13_KAGA_002,bd,C13_SCARF_007,,C13_FX01_DUST#12 C13_FX02_DEBRIS#6 C13_FX03_WIND#2,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+457,19+01,C13,14,|,key,|,bd,|,,C13_FX01_DUST#12 C13_FX02_DEBRIS#6 C13_FX03_WIND#2,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+458,19+02,C13,15,|,key,|,bd,C13_SCARF_008,,C13_FX01_DUST#12 C13_FX02_DEBRIS#8 C13_FX03_WIND#4,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+459,19+03,C13,16,|,key,|,bd,|,,C13_FX01_DUST#15 C13_FX02_DEBRIS#8 C13_FX03_WIND#4,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+460,19+04,C13,17,|,key,|,bd,C13_SCARF_009,,C13_FX01_DUST#15 C13_FX02_DEBRIS#10 C13_FX03_WIND#6,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+461,19+05,C13,18,|,key,|,bd,|,,C13_FX01_DUST#15 C13_FX02_DEBRIS#10 C13_FX03_WIND#6,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+462,19+06,C13,19,|,key,C13_KAGA_003,ib,C13_SCARF_010,,C13_FX01_DUST#18 C13_FX02_DEBRIS#12 C13_FX03_WIND#8,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+463,19+07,C13,20,|,key,|,ib,|,,C13_FX01_DUST#18 C13_FX02_DEBRIS#12 C13_FX03_WIND#8,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+464,19+08,C13,21,C13_REN_002,ib,|,ib,C13_SCARF_011,,C13_FX01_DUST#18 C13_FX02_DEBRIS#14 C13_FX03_WIND#10,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+465,19+09,C13,22,|,ib,|,ib,|,,C13_FX01_DUST#21 C13_FX02_DEBRIS#14 C13_FX03_WIND#10,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+466,19+10,C13,23,|,ib,|,ib,C13_SCARF_012,,C13_FX01_DUST#21 C13_FX02_DEBRIS#16 C13_FX03_WIND#12,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+467,19+11,C13,24,C13_REN_003,ib,|,ib,|,,C13_FX01_DUST#21 C13_FX02_DEBRIS#16 C13_FX03_WIND#12,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+468,19+12,C13,25,|,ib,C13_KAGA_004,ib,C13_SCARF_013,,C13_FX01_DUST#24 C13_FX03_WIND#14,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+469,19+13,C13,26,|,ib,|,ib,|,,C13_FX01_DUST#24 C13_FX03_WIND#14,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+470,19+14,C13,27,C13_REN_004,key,|,ib,C13_SCARF_014,,C13_FX01_DUST#24 C13_FX03_WIND#16,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+471,19+15,C13,28,|,key,C13_KAGA_005,ib,|,,C13_FX01_DUST#27 C13_FX03_WIND#16,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+472,19+16,C13,29,|,key,|,ib,C13_SCARF_015,,C13_FX01_DUST#27 C13_FX03_WIND#18,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+473,19+17,C13,30,C13_REN_005,ib,|,ib,|,,C13_FX01_DUST#27 C13_FX03_WIND#18,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+474,19+18,C13,31,|,ib,C13_KAGA_006,key,C13_SCARF_016,,C13_FX03_WIND#20,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+475,19+19,C13,32,C13_REN_006,key,|,key,|,,C13_FX03_WIND#20,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+476,19+20,C13,33,|,key,|,key,C13_SCARF_017,,C13_FX03_WIND#22,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+477,19+21,C13,34,|,key,C13_KAGA_007,hold,|,,C13_FX03_WIND#22,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+478,19+22,C13,35,|,key,|,hold,C13_SCARF_018,,C13_FX03_WIND#24,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+479,19+23,C13,36,C13_REN_007,ib,|,hold,|,,C13_FX03_WIND#24,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+480,19+24,C13,37,|,ib,|,hold,C13_SCARF_019,,C13_FX03_WIND#26,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+481,20+01,C13,38,|,ib,|,hold,|,,C13_FX03_WIND#26,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+482,20+02,C13,39,|,ib,|,hold,C13_SCARF_020,,C13_FX03_WIND#28,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+483,20+03,C13,40,|,ib,|,hold,|,,C13_FX03_WIND#28,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+484,20+04,C13,41,|,ib,|,hold,C13_SCARF_021,,C13_FX03_WIND#30,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+485,20+05,C13,42,|,ib,|,hold,|,,C13_FX03_WIND#30,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+486,20+06,C13,43,|,ib,|,hold,C13_SCARF_022,,C13_FX03_WIND#32,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+487,20+07,C13,44,C13_REN_008,key,|,hold,|,,C13_FX03_WIND#32,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+488,20+08,C13,45,|,key,|,hold,C13_SCARF_023,,C13_FX03_WIND#34,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+489,20+09,C13,46,|,key,|,hold,|,,C13_FX03_WIND#34,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+490,20+10,C13,47,|,key,|,hold,C13_SCARF_024,,C13_FX03_WIND#36,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+491,20+11,C13,48,|,key,|,hold,|,,C13_FX03_WIND#36,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+492,20+12,C13,49,|,key,|,hold,C13_SCARF_025,,C13_FX03_WIND#38,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+493,20+13,C13,50,C13_REN_009,hold,|,hold,|,,C13_FX03_WIND#38,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+494,20+14,C13,51,|,hold,|,hold,C13_SCARF_026,,C13_FX03_WIND#40,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+495,20+15,C13,52,|,hold,|,hold,|,,C13_FX03_WIND#40,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+496,20+16,C13,53,|,hold,|,hold,C13_SCARF_027,,C13_FX03_WIND#42,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+497,20+17,C13,54,|,hold,C13_KAGA_008,ib,|,,C13_FX03_WIND#42,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+498,20+18,C13,55,|,hold,|,ib,C13_SCARF_028,,C13_FX03_WIND#44,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+499,20+19,C13,56,|,hold,|,ib,|,,C13_FX03_WIND#44,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+500,20+20,C13,57,|,hold,|,ib,C13_SCARF_029,,C13_FX03_WIND#46,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+501,20+21,C13,58,|,hold,|,ib,|,,C13_FX03_WIND#46,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+502,20+22,C13,59,|,hold,|,ib,C13_SCARF_030,,C13_FX03_WIND#48,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+503,20+23,C13,60,|,hold,|,ib,|,,C13_FX03_WIND#48,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+504,20+24,C13,61,|,hold,|,ib,C13_SCARF_031,,C13_FX03_WIND#50,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+505,21+01,C13,62,|,hold,|,ib,|,,C13_FX03_WIND#50,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+506,21+02,C13,63,|,hold,|,ib,C13_SCARF_032,,C13_FX03_WIND#52,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+507,21+03,C13,64,|,hold,|,ib,|,,C13_FX03_WIND#52,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+508,21+04,C13,65,|,hold,|,ib,C13_SCARF_033,,C13_FX03_WIND#54,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+509,21+05,C13,66,|,hold,|,ib,|,,C13_FX03_WIND#54,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+510,21+06,C13,67,|,hold,|,ib,C13_SCARF_034,,C13_FX03_WIND#56,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+511,21+07,C13,68,|,hold,|,ib,|,,C13_FX03_WIND#56,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+512,21+08,C13,69,|,hold,|,ib,C13_SCARF_035,,C13_FX03_WIND#58,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+513,21+09,C13,70,|,hold,|,ib,|,,C13_FX03_WIND#58,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+514,21+10,C13,71,|,hold,|,ib,C13_SCARF_036,,,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+515,21+11,C13,72,|,hold,|,ib,|,,,normal,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+516,21+12,C13,73,|,hold,|,ib,C13_SCARF_037,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+517,21+13,C13,74,|,hold,|,ib,|,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+518,21+14,C13,75,|,hold,|,ib,C13_SCARF_038,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+519,21+15,C13,76,|,hold,|,ib,|,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+520,21+16,C13,77,|,hold,|,ib,C13_SCARF_039,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+521,21+17,C13,78,|,hold,|,ib,|,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+522,21+18,C13,79,|,hold,|,ib,C13_SCARF_040,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+523,21+19,C13,80,|,hold,|,ib,|,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+524,21+20,C13,81,|,hold,|,ib,C13_SCARF_041,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+525,21+21,C13,82,|,hold,|,ib,|,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+526,21+22,C13,83,|,hold,|,ib,C13_SCARF_042,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0
+527,21+23,C13,84,|,hold,|,ib,|,,,black,x-1.10 y1.42 ppm176 eye1.50 roll0.0

@@ -1,0 +1,23 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C05_KAGA_001,KAGA,key,180,182,3,threes,
+C05_KAGA_002,KAGA,bd,183,185,3,threes,weight to the rear foot
+C05_KAGA_003,KAGA,ib,186,188,3,threes,
+C05_KAGA_004,KAGA,key,189,191,3,threes,knee high
+C05_KAGA_005,KAGA,key,192,195,4,hold 4,top: maximum preparation (hold)
+C05_KAGA_006,KAGA,bd,196,196,1,ones,drive
+C05_KAGA_007,KAGA,key,197,199,3,threes,STOMP contact
+C05_KAGA_008,KAGA,ib,200,201,2,twos,
+C05_KAGA_009,KAGA,ib,202,203,2,twos,
+C05_KAGA_010,KAGA,key,204,207,4,hold 4,
+C05_KAGA_011,KAGA,bd,208,219,12,hold 12,
+C05_REN_001,REN,key,180,189,10,hold 10,
+C05_REN_002,REN,bd,190,196,7,hold 7,reads the knee
+C05_REN_003,REN,key,197,197,1,ones,shock lifts him
+C05_REN_004,REN,ib,198,199,2,twos,
+C05_REN_005,REN,key,200,201,2,twos,landing compression
+C05_REN_006,REN,ib,202,203,2,twos,
+C05_REN_007,REN,key,204,219,16,hold 16,
+C05_FX01_RING,FX,ring,197,208,12,ones,
+C05_FX02_DUST,FX,dust,197,220,24,ones x6 then 2s,
+C05_FX03_DEBRIS,FX,debris,197,212,16,ones x6 then 2s,
+C05_FX04_DUST,FX,dust,201,214,14,twos,

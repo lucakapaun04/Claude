@@ -1,0 +1,33 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C03_KAGA_001,KAGA,key,88,88,1,ones,dash
+C03_KAGA_002,KAGA,key,89,89,1,ones,"plant, hook cocked"
+C03_KAGA_003,KAGA,bd,90,90,1,ones,acceleration
+C03_KAGA_004,KAGA,smear,91,91,1,ones,
+C03_KAGA_005,KAGA,key,92,93,2,twos,"follow-through, overextended"
+C03_KAGA_006,KAGA,key,94,94,1,ones,palm lands
+C03_KAGA_007,KAGA,key,95,95,1,ones,reaction (skid starts)
+C03_KAGA_008,KAGA,ib,96,97,2,twos,skid
+C03_KAGA_009,KAGA,ib,98,99,2,twos,skid
+C03_KAGA_010,KAGA,ib,100,101,2,twos,skid
+C03_KAGA_011,KAGA,key,102,105,4,hold 4,settle low
+C03_KAGA_012,KAGA,ib,106,108,3,threes,
+C03_KAGA_013,KAGA,ib,109,111,3,threes,
+C03_KAGA_014,KAGA,key,112,115,4,hold 4,
+C03_KAGA_015,KAGA,bd,116,135,20,hold 20,grin
+C03_REN_001,REN,key,88,88,1,ones,
+C03_REN_002,REN,bd,89,90,2,twos,anticipation
+C03_REN_003,REN,key,91,91,1,ones,duck
+C03_REN_004,REN,key,92,92,1,ones,coil under the hook
+C03_REN_005,REN,smear,93,93,1,ones,lunge step
+C03_REN_006,REN,key,94,95,2,twos,contact
+C03_REN_007,REN,key,96,97,2,twos,follow-through
+C03_REN_008,REN,ib,98,99,2,twos,
+C03_REN_009,REN,key,100,101,2,twos,
+C03_REN_010,REN,bd,102,107,6,hold 6,settle
+C03_REN_011,REN,key,108,135,28,hold 28,
+C03_FX01_SPARK,FX,spark,94,97,4,ones,
+C03_FX02_RING,FX,ring,94,99,6,ones,
+C03_FX03_DUST,FX,dust,95,108,14,twos,
+C03_FX04_DUST,FX,dust,97,110,14,twos,
+C03_FX05_DUST,FX,dust,99,112,14,twos,
+C03_FX06_DUST,FX,dust,89,102,14,twos,

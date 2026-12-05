@@ -1,0 +1,17 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C10_REN_001,REN,key,370,371,2,twos,
+C10_REN_002,REN,bd,372,373,2,twos,hands push
+C10_REN_003,REN,ib,374,375,2,twos,
+C10_REN_004,REN,key,376,384,9,hold 9,"coiled, rear foot on the wall (hold)"
+C10_REN_005,REN,key,385,385,1,ones,launch
+C10_REN_006,REN,smear,386,386,1,ones,
+C10_REN_007,REN,ib,387,387,1,ones,
+C10_KAGA_001,KAGA,key,370,372,3,threes,
+C10_KAGA_002,KAGA,ib,373,375,3,threes,
+C10_KAGA_003,KAGA,key,376,384,9,hold 9,fist cocked (hold)
+C10_KAGA_004,KAGA,key,385,385,1,ones,launch
+C10_KAGA_005,KAGA,smear,386,386,1,ones,
+C10_KAGA_006,KAGA,ib,387,387,1,ones,
+C10_FX01_DEBRIS,FX,debris,385,387,3,ones,
+C10_FX02_DUST,FX,dust,385,387,3,ones,
+C10_FX03_SPEED,FX,speed,385,387,3,ones,

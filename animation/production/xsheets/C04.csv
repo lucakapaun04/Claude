@@ -1,0 +1,40 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C04_KAGA_001,KAGA,key,136,142,7,hold 7,
+C04_KAGA_002,KAGA,bd,143,145,3,threes,block jolt
+C04_KAGA_003,KAGA,ib,146,147,2,twos,
+C04_KAGA_004,KAGA,key,148,148,1,ones,elbow drops to block
+C04_KAGA_005,KAGA,bd,149,150,2,twos,jolt
+C04_KAGA_006,KAGA,ib,151,152,2,twos,
+C04_KAGA_007,KAGA,key,153,156,4,hold 4,cross guard
+C04_KAGA_008,KAGA,key,157,157,1,ones,kick lands: slide
+C04_KAGA_009,KAGA,ib,158,158,1,ones,skid
+C04_KAGA_010,KAGA,ib,159,160,2,twos,skid
+C04_KAGA_011,KAGA,ib,161,163,3,threes,skid
+C04_KAGA_012,KAGA,ib,164,166,3,threes,
+C04_KAGA_013,KAGA,ib,167,169,3,threes,
+C04_KAGA_014,KAGA,key,170,179,10,hold 10,
+C04_REN_001,REN,key,136,137,2,twos,
+C04_REN_002,REN,key,138,139,2,twos,slide-step
+C04_REN_003,REN,key,140,141,2,twos,gather step
+C04_REN_004,REN,key,142,142,1,ones,palm 1
+C04_REN_005,REN,hold,143,144,2,twos,contact
+C04_REN_006,REN,ib,145,145,1,ones,
+C04_REN_007,REN,bd,146,146,1,ones,chamber rear hand
+C04_REN_008,REN,key,147,147,1,ones,palm 2
+C04_REN_009,REN,hold,148,149,2,twos,contact
+C04_REN_010,REN,ib,150,150,1,ones,
+C04_REN_011,REN,key,151,151,1,ones,
+C04_REN_012,REN,key,152,153,2,twos,knee chamber
+C04_REN_013,REN,bd,154,155,2,twos,deeper chamber
+C04_REN_014,REN,smear,156,156,1,ones,
+C04_REN_015,REN,key,157,159,3,threes,contact
+C04_REN_016,REN,ib,160,161,2,twos,recoil
+C04_REN_017,REN,bd,162,163,2,twos,foot down
+C04_REN_018,REN,key,164,169,6,hold 6,
+C04_REN_019,REN,ib,170,179,10,hold 10,breath
+C04_FX01_SPARK,FX,spark,143,145,3,ones,
+C04_FX02_SPARK,FX,spark,148,150,3,ones,
+C04_FX03_SPARK,FX,spark,157,160,4,ones,
+C04_FX04_RING,FX,ring,157,163,7,ones,
+C04_FX05_DUST,FX,dust,157,174,18,twos,
+C04_FX06_DUST,FX,dust,140,151,12,twos,

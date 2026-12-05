@@ -1,0 +1,24 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C07_KAGA_001,KAGA,hold,260,261,2,twos,
+C07_KAGA_002,KAGA,bd,262,264,3,threes,rising
+C07_KAGA_003,KAGA,ib,265,266,2,twos,
+C07_KAGA_004,KAGA,key,267,272,6,hold 6,CATCH (held)
+C07_KAGA_005,KAGA,bd,273,277,5,hold 5,"glance up, grin"
+C07_KAGA_006,KAGA,key,278,279,2,twos,haul
+C07_KAGA_007,KAGA,key,280,281,2,twos,wind-up
+C07_KAGA_008,KAGA,bd,282,282,1,ones,swing
+C07_KAGA_009,KAGA,smear,283,283,1,ones,
+C07_KAGA_010,KAGA,bd,284,285,2,twos,release
+C07_REN_001,REN,key,260,261,2,twos,step in
+C07_REN_002,REN,bd,262,263,2,twos,skip step
+C07_REN_003,REN,key,264,265,2,twos,chamber
+C07_REN_004,REN,smear,266,266,1,ones,
+C07_REN_005,REN,key,267,272,6,hold 6,kick met
+C07_REN_006,REN,bd,273,277,5,hold 5,realises
+C07_REN_007,REN,key,278,279,2,twos,yanked
+C07_REN_008,REN,key,280,281,2,twos,lifted
+C07_REN_009,REN,ib,282,282,1,ones,
+C07_REN_010,REN,smear,283,283,1,ones,
+C07_REN_011,REN,ib,284,285,2,twos,thrown
+C07_FX01_SPARK,FX,spark,267,269,3,ones,
+C07_FX02_RING,FX,ring,267,272,6,ones,

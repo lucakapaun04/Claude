@@ -1,0 +1,42 @@
+{
+ "stats": {
+  "drawings": 236,
+  "ones": 57,
+  "twos": 81,
+  "threes": 33,
+  "holds": 65,
+  "smears": 13,
+  "keys": 138,
+  "impacts": 4
+ },
+ "issues": [
+  "C01_REN_007: planted fb moves 0.12 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C01_KAGA_007: planted fb moves 0.13 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_007: planted ff moves 0.15 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_008: planted ff moves 0.35 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_008: planted fb moves 0.35 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_009: planted ff moves 0.33 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_009: planted fb moves 0.27 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_010: planted ff moves 0.17 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_KAGA_010: planted fb moves 0.13 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C03_REN_005: planted ff moves 0.55 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_008: planted ff moves 0.13 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_008: planted fb moves 0.13 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_009: planted ff moves 0.12 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_009: planted fb moves 0.12 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_010: planted ff moves 0.08 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_010: planted fb moves 0.08 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_011: planted ff moves 0.04 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_KAGA_011: planted fb moves 0.04 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_REN_002: planted ff moves 0.45 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C04_REN_003: planted ff moves 0.55 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C12_KAGA_011: planted ff moves 0.15 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C12_KAGA_011: planted fb moves 0.15 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C12_KAGA_012: planted ff moves 0.08 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C12_KAGA_012: planted fb moves 0.08 m between drawings \u2014 INTENTIONAL (skid/step, dust-supported)",
+  "C02->C03 KAGA: hip jumps 0.35 m across the cut (moving action continued across the cut)",
+  "C06->C07 REN: hip jumps 0.35 m across the cut (moving action continued across the cut)",
+  "C07->C08 REN: hip jumps 0.50 m across the cut (moving action continued across the cut)"
+ ],
+ "frames": 527
+}

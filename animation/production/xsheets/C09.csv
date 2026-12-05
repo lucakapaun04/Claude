@@ -1,0 +1,6 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C09_REN_001,REN,key,334,341,8,hold 8,
+C09_REN_002,REN,ib,342,349,8,hold 8,breath
+C09_REN_003,REN,key,350,351,2,twos,eyes open
+C09_REN_004,REN,ib,352,353,2,twos,
+C09_REN_005,REN,key,354,369,16,hold 16,hardened (hold)

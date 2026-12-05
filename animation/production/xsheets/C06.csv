@@ -1,0 +1,22 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C06_KAGA_001,KAGA,key,220,221,2,twos,
+C06_KAGA_002,KAGA,key,222,223,2,twos,crouch
+C06_KAGA_003,KAGA,key,224,224,1,ones,leap
+C06_KAGA_004,KAGA,key,225,226,2,twos,apex: arched
+C06_KAGA_005,KAGA,smear,227,227,1,ones,
+C06_KAGA_006,KAGA,key,228,230,3,threes,SMASH contact
+C06_KAGA_007,KAGA,bd,231,244,14,hold 14,recover in the crater
+C06_KAGA_008,KAGA,ib,245,259,15,hold 15,breath
+C06_REN_001,REN,key,220,223,4,hold 4,
+C06_REN_002,REN,bd,224,224,1,ones,looks up
+C06_REN_003,REN,key,225,226,2,twos,back-step
+C06_REN_004,REN,ib,227,227,1,ones,hop
+C06_REN_005,REN,key,228,229,2,twos,land
+C06_REN_006,REN,bd,230,233,4,hold 4,shield from debris
+C06_REN_007,REN,ib,234,235,2,twos,
+C06_REN_008,REN,ib,236,237,2,twos,
+C06_REN_009,REN,key,238,259,22,hold 22,
+C06_FX01_RING,FX,ring,228,239,12,ones,
+C06_FX02_DUST,FX,dust,228,257,30,ones x6 then 2s,
+C06_FX03_DEBRIS,FX,debris,228,259,32,ones x8 then 2s,
+C06_FX04_DUST,FX,dust,228,241,14,twos,

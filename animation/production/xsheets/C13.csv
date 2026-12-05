@@ -1,0 +1,21 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C13_REN_001,REN,key,444,463,20,hold 20,holds the follow-through
+C13_REN_002,REN,ib,464,466,3,threes,
+C13_REN_003,REN,ib,467,469,3,threes,
+C13_REN_004,REN,key,470,472,3,threes,
+C13_REN_005,REN,ib,473,474,2,twos,
+C13_REN_006,REN,key,475,478,4,hold 4,
+C13_REN_007,REN,ib,479,486,8,hold 8,breath
+C13_REN_008,REN,key,487,492,6,hold 6,nod
+C13_REN_009,REN,hold,493,527,35,hold 35,
+C13_KAGA_001,KAGA,key,444,455,12,hold 12,
+C13_KAGA_002,KAGA,bd,456,461,6,hold 6,"laugh, head back"
+C13_KAGA_003,KAGA,ib,462,467,6,hold 6,
+C13_KAGA_004,KAGA,ib,468,470,3,threes,
+C13_KAGA_005,KAGA,ib,471,473,3,threes,
+C13_KAGA_006,KAGA,key,474,476,3,threes,
+C13_KAGA_007,KAGA,hold,477,496,20,hold 20,
+C13_KAGA_008,KAGA,ib,497,527,31,hold 31,breath
+C13_FX01_DUST,FX,dust,444,473,30,threes,
+C13_FX02_DEBRIS,FX,debris,450,467,18,twos,
+C13_FX03_WIND,FX,wind,454,513,60,twos,

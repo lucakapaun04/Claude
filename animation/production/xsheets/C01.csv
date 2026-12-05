@@ -1,0 +1,22 @@
+drawing_id,layer,type,start_frame,end_frame,exposure,timing,note
+C01_REN_001,REN,key,1,6,6,hold 6,
+C01_REN_002,REN,ib,7,12,6,hold 6,
+C01_REN_003,REN,key,13,20,8,hold 8,
+C01_REN_004,REN,ib,21,26,6,hold 6,
+C01_REN_005,REN,key,27,34,8,hold 8,
+C01_REN_006,REN,bd,35,38,4,hold 4,anticipation: chin drops
+C01_REN_007,REN,bd,39,40,2,twos,lead foot slides out
+C01_REN_008,REN,ib,41,42,2,twos,
+C01_REN_009,REN,key,43,44,2,twos,
+C01_REN_010,REN,key,45,64,20,hold 20,
+C01_KAGA_001,KAGA,key,1,10,10,hold 10,
+C01_KAGA_002,KAGA,ib,11,20,10,hold 10,
+C01_KAGA_003,KAGA,key,21,23,3,threes,neck roll
+C01_KAGA_004,KAGA,ib,24,26,3,threes,
+C01_KAGA_005,KAGA,key,27,30,4,hold 4,
+C01_KAGA_006,KAGA,bd,31,34,4,hold 4,inhale before the drop
+C01_KAGA_007,KAGA,bd,35,36,2,twos,step out
+C01_KAGA_008,KAGA,bd,37,38,2,twos,
+C01_KAGA_009,KAGA,ib,39,40,2,twos,
+C01_KAGA_010,KAGA,key,41,64,24,hold 24,
+C01_FX01_WIND,FX,wind,1,64,64,twos,
