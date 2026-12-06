@@ -1,0 +1,423 @@
+{
+ "duration": 83.7,
+ "lines": {
+  "hook": 0.1,
+  "trash": 2.369,
+  "contest": 5.9,
+  "ivy": 10.556,
+  "laughed": 13.212,
+  "oak": 16.494,
+  "cheered": 21.075,
+  "night": 22.543,
+  "window": 24.329,
+  "roots": 26.837,
+  "walked": 28.986,
+  "morning": 31.469,
+  "hot": 34.151,
+  "trophy": 37.435,
+  "paper": 39.318,
+  "okay": 41.207,
+  "panic": 42.917,
+  "nobody": 46.587,
+  "footprints": 48.089,
+  "there": 51.877,
+  "circle": 54.283,
+  "sprout": 56.934,
+  "turned": 59.254,
+  "bowed": 60.85,
+  "back": 62.21,
+  "onlyme": 65.18,
+  "knock": 66.478,
+  "how": 68.679,
+  "plant": 70.275,
+  "now": 72.217,
+  "watching": 76.373
+ },
+ "end": 80.335,
+ "cards": [
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 0.1,
+   "end": 2.249,
+   "text": "In this town, nobody cares about the environment.",
+   "spoken": "In this town, nobody cares about the environment."
+  },
+  {
+   "id": "trash",
+   "who": "N",
+   "start": 2.369,
+   "end": 3.939,
+   "text": "People throw their trash out of the window.",
+   "spoken": "People throw their trash out of the window."
+  },
+  {
+   "id": "trash",
+   "who": "N",
+   "start": 3.989,
+   "end": 5.78,
+   "text": "The factory puffs black smoke all day.",
+   "spoken": "The factory puffs black smoke all day."
+  },
+  {
+   "id": "contest",
+   "who": "N",
+   "start": 5.9,
+   "end": 7.985,
+   "text": "And every Saturday, there's a chainsaw contest.",
+   "spoken": "And every Saturday, there's a chainsaw contest."
+  },
+  {
+   "id": "contest",
+   "who": "N",
+   "start": 8.035,
+   "end": 10.436,
+   "text": "Whoever cuts down the most trees wins a golden trophy.",
+   "spoken": "Whoever cuts down the most trees wins a golden trophy."
+  },
+  {
+   "id": "ivy",
+   "who": "N",
+   "start": 10.556,
+   "end": 11.426,
+   "text": "My name is Ivy.",
+   "spoken": "My name is Ivy."
+  },
+  {
+   "id": "ivy",
+   "who": "N",
+   "start": 11.476,
+   "end": 13.092,
+   "text": "And I'm the only one who plants trees.",
+   "spoken": "And I'm the only one who plants trees."
+  },
+  {
+   "id": "laughed",
+   "who": "N",
+   "start": 13.212,
+   "end": 14.187,
+   "text": "Everyone laughed at me.",
+   "spoken": "Everyone laughed at me."
+  },
+  {
+   "id": "laughed",
+   "who": "N",
+   "start": 14.237,
+   "end": 16.374,
+   "text": "Every tree I planted was gone by the next morning.",
+   "spoken": "Every tree I planted was gone by the next morning."
+  },
+  {
+   "id": "oak",
+   "who": "N",
+   "start": 16.494,
+   "end": 18.904,
+   "text": "Last Saturday, the mayor cut down the oldest tree in town.",
+   "spoken": "Last Saturday, the mayor cut down the oldest tree in town."
+  },
+  {
+   "id": "oak",
+   "who": "N",
+   "start": 18.954,
+   "end": 19.969,
+   "text": "The Grandfather Oak.",
+   "spoken": "The Grandfather Oak."
+  },
+  {
+   "id": "oak",
+   "who": "N",
+   "start": 20.019,
+   "end": 20.955,
+   "text": "Three hundred years old.",
+   "spoken": "Three hundred years old."
+  },
+  {
+   "id": "cheered",
+   "who": "N",
+   "start": 21.075,
+   "end": 22.093,
+   "text": "And everybody cheered.",
+   "spoken": "And everybody cheered."
+  },
+  {
+   "id": "night",
+   "who": "N",
+   "start": 22.543,
+   "end": 24.129,
+   "text": "But that night, the ground started shaking.",
+   "spoken": "But that night, the ground started shaking."
+  },
+  {
+   "id": "window",
+   "who": "N",
+   "start": 24.329,
+   "end": 25.299,
+   "text": "I ran to my window...",
+   "spoken": "I ran to my window..."
+  },
+  {
+   "id": "window",
+   "who": "N",
+   "start": 25.349,
+   "end": 26.716,
+   "text": "and I couldn't believe my eyes.",
+   "spoken": "and I couldn't believe my eyes."
+  },
+  {
+   "id": "roots",
+   "who": "N",
+   "start": 26.837,
+   "end": 28.686,
+   "text": "The trees were pulling their roots out of the ground.",
+   "spoken": "The trees were pulling their roots out of the ground."
+  },
+  {
+   "id": "walked",
+   "who": "N",
+   "start": 28.986,
+   "end": 29.631,
+   "text": "One by one...",
+   "spoken": "One by one..."
+  },
+  {
+   "id": "walked",
+   "who": "N",
+   "start": 29.681,
+   "end": 31.019,
+   "text": "every tree in town walked away.",
+   "spoken": "every tree in town walked away."
+  },
+  {
+   "id": "morning",
+   "who": "N",
+   "start": 31.469,
+   "end": 32.714,
+   "text": "The next morning, there was no shade.",
+   "spoken": "The next morning, there was no shade."
+  },
+  {
+   "id": "morning",
+   "who": "N",
+   "start": 32.764,
+   "end": 34.031,
+   "text": "No birds. No apples.",
+   "spoken": "No birds. No apples."
+  },
+  {
+   "id": "hot",
+   "who": "N",
+   "start": 34.151,
+   "end": 37.315,
+   "text": "By noon, it was so hot that the ice cream melted before it left the freezer.",
+   "spoken": "By noon, it was so hot that the ice cream melted before it left the freezer."
+  },
+  {
+   "id": "trophy",
+   "who": "N",
+   "start": 37.435,
+   "end": 39.198,
+   "text": "Even the mayor's golden trophy melted.",
+   "spoken": "Even the mayor's golden trophy melted."
+  },
+  {
+   "id": "paper",
+   "who": "N",
+   "start": 39.318,
+   "end": 40.907,
+   "text": "And with no paper, school was cancelled.",
+   "spoken": "And with no paper, school was cancelled."
+  },
+  {
+   "id": "okay",
+   "who": "N",
+   "start": 41.207,
+   "end": 42.797,
+   "text": "Okay, that part was actually great.",
+   "spoken": "Okay, that part was actually great."
+  },
+  {
+   "id": "panic",
+   "who": "N",
+   "start": 42.917,
+   "end": 44.132,
+   "text": "But the town started to panic.",
+   "spoken": "But the town started to panic."
+  },
+  {
+   "id": "panic",
+   "who": "N",
+   "start": 44.182,
+   "end": 46.467,
+   "text": "The mayor offered a million dollars for a single tree.",
+   "spoken": "The mayor offered a million dollars for a single tree."
+  },
+  {
+   "id": "nobody",
+   "who": "N",
+   "start": 46.587,
+   "end": 47.689,
+   "text": "Nobody could find one.",
+   "spoken": "Nobody could find one."
+  },
+  {
+   "id": "footprints",
+   "who": "N",
+   "start": 48.089,
+   "end": 49.974,
+   "text": "So I followed the giant footprints out of town.",
+   "spoken": "So I followed the giant footprints out of town."
+  },
+  {
+   "id": "footprints",
+   "who": "N",
+   "start": 50.024,
+   "end": 50.754,
+   "text": "Over the hill.",
+   "spoken": "Over the hill."
+  },
+  {
+   "id": "footprints",
+   "who": "N",
+   "start": 50.804,
+   "end": 51.757,
+   "text": "Into a hidden valley.",
+   "spoken": "Into a hidden valley."
+  },
+  {
+   "id": "there",
+   "who": "N",
+   "start": 51.877,
+   "end": 53.262,
+   "text": "Every tree from our town was there.",
+   "spoken": "Every tree from our town was there."
+  },
+  {
+   "id": "there",
+   "who": "N",
+   "start": 53.312,
+   "end": 54.163,
+   "text": "Thousands of them.",
+   "spoken": "Thousands of them."
+  },
+  {
+   "id": "circle",
+   "who": "N",
+   "start": 54.283,
+   "end": 56.814,
+   "text": "They were standing in a circle around the stump of the Grandfather Oak.",
+   "spoken": "They were standing in a circle around the stump of the Grandfather Oak."
+  },
+  {
+   "id": "sprout",
+   "who": "N",
+   "start": 56.934,
+   "end": 58.854,
+   "text": "And from the stump, a tiny new tree was growing.",
+   "spoken": "And from the stump, a tiny new tree was growing."
+  },
+  {
+   "id": "turned",
+   "who": "N",
+   "start": 59.254,
+   "end": 60.5,
+   "text": "Then the trees turned around.",
+   "spoken": "Then the trees turned around."
+  },
+  {
+   "id": "bowed",
+   "who": "N",
+   "start": 60.85,
+   "end": 61.71,
+   "text": "And they bowed to me.",
+   "spoken": "And they bowed to me."
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "start": 62.21,
+   "end": 63.755,
+   "text": "The next morning, I woke up in the shade.",
+   "spoken": "The next morning, I woke up in the shade."
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "start": 63.805,
+   "end": 64.93,
+   "text": "The trees had come back.",
+   "spoken": "The trees had come back."
+  },
+  {
+   "id": "onlyme",
+   "who": "N",
+   "start": 65.18,
+   "end": 66.358,
+   "text": "But only around my house.",
+   "spoken": "But only around my house."
+  },
+  {
+   "id": "knock",
+   "who": "N",
+   "start": 66.478,
+   "end": 67.733,
+   "text": "Then somebody knocked on my door.",
+   "spoken": "Then somebody knocked on my door."
+  },
+  {
+   "id": "knock",
+   "who": "N",
+   "start": 67.783,
+   "end": 68.559,
+   "text": "It was the mayor.",
+   "spoken": "It was the mayor."
+  },
+  {
+   "id": "how",
+   "who": "N",
+   "start": 68.679,
+   "end": 70.025,
+   "text": "He asked: How do we get them back?",
+   "spoken": "He asked: How do we get them back?"
+  },
+  {
+   "id": "plant",
+   "who": "N",
+   "start": 70.275,
+   "end": 72.097,
+   "text": "I handed him a shovel and said: Plant one.",
+   "spoken": "I handed him a shovel and said: Plant one."
+  },
+  {
+   "id": "now",
+   "who": "N",
+   "start": 72.217,
+   "end": 74.622,
+   "text": "Now, the chainsaw contest is a tree planting contest.",
+   "spoken": "Now, the chainsaw contest is a tree planting contest."
+  },
+  {
+   "id": "now",
+   "who": "N",
+   "start": 74.672,
+   "end": 75.973,
+   "text": "And the mayor has never lost.",
+   "spoken": "And the mayor has never lost."
+  },
+  {
+   "id": "watching",
+   "who": "N",
+   "start": 76.373,
+   "end": 78.648,
+   "text": "Now everyone in this town cares about the environment.",
+   "spoken": "Now everyone in this town cares about the environment."
+  },
+  {
+   "id": "watching",
+   "who": "N",
+   "start": 78.698,
+   "end": 80.335,
+   "text": "Mostly because the trees are watching.",
+   "spoken": "Mostly because the trees are watching."
+  }
+ ]
+}

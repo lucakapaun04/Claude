@@ -1,0 +1,414 @@
+{
+ "duration": 83.7,
+ "vo": [
+  {
+   "id": "hook",
+   "who": "N",
+   "pause": 0.1,
+   "cards": [
+    [
+     "In this town, nobody cares about the environment.",
+     "In this town, nobody cares about the environment."
+    ]
+   ]
+  },
+  {
+   "id": "trash",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "People throw their trash out of the window.",
+     "People throw their trash out of the window."
+    ],
+    [
+     "The factory puffs black smoke all day.",
+     "The factory puffs black smoke all day."
+    ]
+   ]
+  },
+  {
+   "id": "contest",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "And every Saturday, there's a chainsaw contest.",
+     "And every Saturday, there's a chainsaw contest."
+    ],
+    [
+     "Whoever cuts down the most trees wins a golden trophy.",
+     "Whoever cuts down the most trees wins a golden trophy."
+    ]
+   ]
+  },
+  {
+   "id": "ivy",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "My name is Ivy.",
+     "My name is Ivy."
+    ],
+    [
+     "And I'm the only one who plants trees.",
+     "And I'm the only one who plants trees."
+    ]
+   ]
+  },
+  {
+   "id": "laughed",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Everyone laughed at me.",
+     "Everyone laughed at me."
+    ],
+    [
+     "Every tree I planted was gone by the next morning.",
+     "Every tree I planted was gone by the next morning."
+    ]
+   ]
+  },
+  {
+   "id": "oak",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Last Saturday, the mayor cut down the oldest tree in town.",
+     "Last Saturday, the mayor cut down the oldest tree in town."
+    ],
+    [
+     "The Grandfather Oak.",
+     "The Grandfather Oak."
+    ],
+    [
+     "Three hundred years old.",
+     "Three hundred years old."
+    ]
+   ]
+  },
+  {
+   "id": "cheered",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "And everybody cheered.",
+     "And everybody cheered."
+    ]
+   ]
+  },
+  {
+   "id": "night",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "But that night, the ground started shaking.",
+     "But that night, the ground started shaking."
+    ]
+   ]
+  },
+  {
+   "id": "window",
+   "who": "N",
+   "pause": 0.2,
+   "cards": [
+    [
+     "I ran to my window...",
+     "I ran to my window..."
+    ],
+    [
+     "and I couldn't believe my eyes.",
+     "and I couldn't believe my eyes."
+    ]
+   ]
+  },
+  {
+   "id": "roots",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "The trees were pulling their roots out of the ground.",
+     "The trees were pulling their roots out of the ground."
+    ]
+   ]
+  },
+  {
+   "id": "walked",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "One by one...",
+     "One by one..."
+    ],
+    [
+     "every tree in town walked away.",
+     "every tree in town walked away."
+    ]
+   ]
+  },
+  {
+   "id": "morning",
+   "who": "N",
+   "pause": 0.45,
+   "cards": [
+    [
+     "The next morning, there was no shade.",
+     "The next morning, there was no shade."
+    ],
+    [
+     "No birds. No apples.",
+     "No birds. No apples."
+    ]
+   ]
+  },
+  {
+   "id": "hot",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "By noon, it was so hot that the ice cream melted before it left the freezer.",
+     "By noon, it was so hot that the ice cream melted before it left the freezer."
+    ]
+   ]
+  },
+  {
+   "id": "trophy",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Even the mayor's golden trophy melted.",
+     "Even the mayor's golden trophy melted."
+    ]
+   ]
+  },
+  {
+   "id": "paper",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "And with no paper, school was cancelled.",
+     "And with no paper, school was cancelled."
+    ]
+   ]
+  },
+  {
+   "id": "okay",
+   "who": "N",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Okay, that part was actually great.",
+     "Okay, that part was actually great."
+    ]
+   ]
+  },
+  {
+   "id": "panic",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "But the town started to panic.",
+     "But the town started to panic."
+    ],
+    [
+     "The mayor offered a million dollars for a single tree.",
+     "The mayor offered a million dollars for a single tree."
+    ]
+   ]
+  },
+  {
+   "id": "nobody",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Nobody could find one.",
+     "Nobody could find one."
+    ]
+   ]
+  },
+  {
+   "id": "footprints",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "So I followed the giant footprints out of town.",
+     "So I followed the giant footprints out of town."
+    ],
+    [
+     "Over the hill.",
+     "Over the hill."
+    ],
+    [
+     "Into a hidden valley.",
+     "Into a hidden valley."
+    ]
+   ]
+  },
+  {
+   "id": "there",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Every tree from our town was there.",
+     "Every tree from our town was there."
+    ],
+    [
+     "Thousands of them.",
+     "Thousands of them."
+    ]
+   ]
+  },
+  {
+   "id": "circle",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "They were standing in a circle around the stump of the Grandfather Oak.",
+     "They were standing in a circle around the stump of the Grandfather Oak."
+    ]
+   ]
+  },
+  {
+   "id": "sprout",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "And from the stump, a tiny new tree was growing.",
+     "And from the stump, a tiny new tree was growing."
+    ]
+   ]
+  },
+  {
+   "id": "turned",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "Then the trees turned around.",
+     "Then the trees turned around."
+    ]
+   ]
+  },
+  {
+   "id": "bowed",
+   "who": "N",
+   "pause": 0.35,
+   "cards": [
+    [
+     "And they bowed to me.",
+     "And they bowed to me."
+    ]
+   ]
+  },
+  {
+   "id": "back",
+   "who": "N",
+   "pause": 0.5,
+   "cards": [
+    [
+     "The next morning, I woke up in the shade.",
+     "The next morning, I woke up in the shade."
+    ],
+    [
+     "The trees had come back.",
+     "The trees had come back."
+    ]
+   ]
+  },
+  {
+   "id": "onlyme",
+   "who": "N",
+   "pause": 0.25,
+   "cards": [
+    [
+     "But only around my house.",
+     "But only around my house."
+    ]
+   ]
+  },
+  {
+   "id": "knock",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Then somebody knocked on my door.",
+     "Then somebody knocked on my door."
+    ],
+    [
+     "It was the mayor.",
+     "It was the mayor."
+    ]
+   ]
+  },
+  {
+   "id": "how",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "He asked: How do we get them back?",
+     "He asked: How do we get them back?"
+    ]
+   ]
+  },
+  {
+   "id": "plant",
+   "who": "N",
+   "pause": 0.25,
+   "cards": [
+    [
+     "I handed him a shovel and said: Plant one.",
+     "I handed him a shovel and said: Plant one."
+    ]
+   ]
+  },
+  {
+   "id": "now",
+   "who": "N",
+   "pause": 0.12,
+   "cards": [
+    [
+     "Now, the chainsaw contest is a tree planting contest.",
+     "Now, the chainsaw contest is a tree planting contest."
+    ],
+    [
+     "And the mayor has never lost.",
+     "And the mayor has never lost."
+    ]
+   ]
+  },
+  {
+   "id": "watching",
+   "who": "N",
+   "pause": 0.4,
+   "cards": [
+    [
+     "Now everyone in this town cares about the environment.",
+     "Now everyone in this town cares about the environment."
+    ],
+    [
+     "Mostly because the trees are watching.",
+     "Mostly because the trees are watching."
+    ]
+   ]
+  }
+ ]
+}
