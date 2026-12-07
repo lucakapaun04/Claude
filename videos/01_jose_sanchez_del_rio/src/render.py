@@ -122,6 +122,18 @@ def load_img(b):
         a[..., 0] *= 1.03
         a[..., 2] *= 0.96
         im = Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
+        if b.get("square"):
+            # Porträt mittig auf unscharfen, abgedunkelten Hintergrund aus demselben Bild setzen
+            cw, ch = int(im.height * 16 / 9), im.height
+            bg = im.resize((cw, int(cw * im.height / im.width)), Image.BILINEAR)
+            bg = bg.crop((0, (bg.height - ch) // 2, cw, (bg.height - ch) // 2 + ch)).filter(ImageFilter.GaussianBlur(24))
+            bg = Image.fromarray((np.asarray(bg, np.float32) * 0.45).astype(np.uint8))
+            mask = np.ones((ch, im.width), np.float32)
+            r = np.clip(np.linspace(0, 1, 60), 0, 1)
+            mask[:, :60] *= r[None, :]
+            mask[:, -60:] *= r[::-1][None, :]
+            bg.paste(im, ((cw - im.width) // 2, 0), Image.fromarray((mask * 255).astype(np.uint8)))
+            im = bg
         im = im.resize((int(W * 1.18), int(W * 1.18 * im.height / im.width)), Image.LANCZOS)
         im = im.filter(ImageFilter.UnsharpMask(radius=2.2, percent=60, threshold=2))
         _img_cache[k] = im
