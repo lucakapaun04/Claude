@@ -30,7 +30,7 @@ PHOTO_CROP = (90, 190, 3093 - 140, 4472 - 230)   # schwarzen Diarand abschneiden
 
 WHITE = (255, 255, 255)
 CREAM = (238, 232, 220)
-FADE_IN, FADE_OUT = 0.45, 0.45
+FADE_IN, FADE_OUT = 0.3, 0.25
 
 
 def fnt(name, size, wght=None):
@@ -139,9 +139,9 @@ class Video:
         self.lines = []
         for k, (s, e, la, dl, en) in enumerate(LINES):
             s, e = s - OFFSET, e - OFFSET
-            nxt = LINES[k + 1][0] - OFFSET if k + 1 < len(LINES) else self.dur - 1.0
-            end = min(max(e, s + 2.5), nxt) - 0.1
-            self.lines.append(dict(s=s - 0.2, e=end,
+            # voll sichtbar beim Einsatz; bleibt stehen, bis die nächste Zeile kommt
+            nxt = LINES[k + 1][0] - OFFSET - FADE_IN if k + 1 < len(LINES) else self.dur - 1.0
+            self.lines.append(dict(s=s - FADE_IN, e=nxt - FADE_OUT,
                                    la=text_block(la, f_lat, WHITE, 900),
                                    de=text_block(dl, f_de, CREAM, 900, flag="🇩🇪"),
                                    en=text_block(en, f_en, CREAM, 900, flag="🇬🇧")))
