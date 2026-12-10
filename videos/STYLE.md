@@ -24,3 +24,9 @@ Reference: the user's example video (TikTok, 128 s, 576×1024, 30 fps). Measured
 * Characters: rounded heads, big glossy eyes with highlights, sculpted clumpy hair (no cone spikes), a recognisable outfit emblem (e.g. star on the shirt), overalls/details.
 * Camera: frequent close-ups and medium shots at character eye level, slow push-ins; energetic transitions (zoom/whip/motion-blur tunnel) between scenes.
 * A new visual every 1.5–3 s.
+
+## Variant: dignified animated-film style (e.g. `jose/`, saint/history stories)
+* Narration in a **normal voice**: Kokoro blend 60 % am_michael + 40 % am_adam, no pitch shift, speed 1.0 (`narrate(k, text, speed=1.0, pitch_st=0, voice=(('am_michael', .6), ('am_adam', .4)))`). Median f0 ≈ 118 Hz.
+* Respectful tone: no jokes, no comment bait. Stick to verified facts and leave out legends with only one source.
+* Visuals: stylized film humans (`jose/src/human.js`), cross-dissolves instead of whip pans, a warm soft-light grade, vignette and grain, slow push-ins, and place labels set in Cinzel.
+* Score: nylon guitar arpeggios, strings, soft choir, church bells; sparse and restrained SFX.

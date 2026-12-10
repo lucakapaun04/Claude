@@ -1,0 +1,499 @@
+{
+ "duration": 162.5,
+ "lines": {
+  "hook": 0.3,
+  "refused": 8.263,
+  "born": 12.822,
+  "grew": 20.483,
+  "changed": 25.141,
+  "cristeros": 34.345,
+  "mother": 42.896,
+  "heaven": 49.062,
+  "flag": 53.721,
+  "nick": 59.159,
+  "battle": 63.928,
+  "horse": 70.984,
+  "captured": 79.179,
+  "letter": 82.15,
+  "letter2": 91.292,
+  "church": 95.1,
+  "offers": 100.567,
+  "no": 110.188,
+  "night": 111.881,
+  "cried": 121.628,
+  "last": 126.432,
+  "answer": 131.861,
+  "fourteen": 135.085,
+  "grave": 137.31,
+  "blessed": 141.609,
+  "remains": 150.04,
+  "end": 154.76
+ },
+ "end": 158.665,
+ "cards": [
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 0.3,
+   "end": 5.29,
+   "text": "In 1928, soldiers offered a fourteen year old boy his freedom.",
+   "spoken": "In 1928, soldiers offered a fourteen year old boy his freedom."
+  },
+  {
+   "id": "hook",
+   "who": "N",
+   "start": 5.34,
+   "end": 8.013,
+   "text": "All he had to do was say a few words.",
+   "spoken": "All he had to do was say a few words."
+  },
+  {
+   "id": "refused",
+   "who": "N",
+   "start": 8.263,
+   "end": 9.218,
+   "text": "He refused.",
+   "spoken": "He refused."
+  },
+  {
+   "id": "refused",
+   "who": "N",
+   "start": 9.268,
+   "end": 12.372,
+   "text": "This is the story of Saint José Sánchez del Río.",
+   "spoken": "This is the story of Saint Jose Sanchez del Rio."
+  },
+  {
+   "id": "born",
+   "who": "N",
+   "start": 12.822,
+   "end": 15.307,
+   "text": "José was born in 1913, in Sahuayo,",
+   "spoken": "Jose was born in 1913, in Sa-wah-yo,"
+  },
+  {
+   "id": "born",
+   "who": "N",
+   "start": 15.357,
+   "end": 20.183,
+   "text": "a small town in the mountains of Michoacán, Mexico.",
+   "spoken": "a small town in the mountains of Michoacán, Mexico."
+  },
+  {
+   "id": "grew",
+   "who": "N",
+   "start": 20.483,
+   "end": 21.848,
+   "text": "He grew up with his brothers,",
+   "spoken": "He grew up with his brothers,"
+  },
+  {
+   "id": "grew",
+   "who": "N",
+   "start": 21.898,
+   "end": 24.691,
+   "text": "and his family's faith was the heart of their home.",
+   "spoken": "and his family's faith was the heart of their home."
+  },
+  {
+   "id": "changed",
+   "who": "N",
+   "start": 25.141,
+   "end": 27.006,
+   "text": "But in 1926, everything changed.",
+   "spoken": "But in 1926, everything changed."
+  },
+  {
+   "id": "changed",
+   "who": "N",
+   "start": 27.056,
+   "end": 30.966,
+   "text": "The government passed harsh laws against the Church.",
+   "spoken": "The government passed harsh laws against the Church."
+  },
+  {
+   "id": "changed",
+   "who": "N",
+   "start": 31.016,
+   "end": 33.995,
+   "text": "Churches were closed. Priests were hunted.",
+   "spoken": "Churches were closed. Priests were hunted."
+  },
+  {
+   "id": "cristeros",
+   "who": "N",
+   "start": 34.345,
+   "end": 36.38,
+   "text": "Thousands of farmers took up arms.",
+   "spoken": "Thousands of farmers took up arms."
+  },
+  {
+   "id": "cristeros",
+   "who": "N",
+   "start": 36.43,
+   "end": 39.715,
+   "text": "They were called the Cristeros, after their cry.",
+   "spoken": "They were called the Cristeros, after their cry."
+  },
+  {
+   "id": "cristeros",
+   "who": "N",
+   "start": 39.765,
+   "end": 42.496,
+   "text": "¡Viva Cristo Rey! Long live Christ the King.",
+   "spoken": "Veeva Creesto Ray! Long live Christ the King."
+  },
+  {
+   "id": "mother",
+   "who": "N",
+   "start": 42.896,
+   "end": 46.391,
+   "text": "His older brothers joined them, and José wanted to go too.",
+   "spoken": "His older brothers joined them, and Jose wanted to go too."
+  },
+  {
+   "id": "mother",
+   "who": "N",
+   "start": 46.441,
+   "end": 48.762,
+   "text": "But his mother said he was far too young.",
+   "spoken": "But his mother said he was far too young."
+  },
+  {
+   "id": "heaven",
+   "who": "N",
+   "start": 49.062,
+   "end": 50.212,
+   "text": "He told her,",
+   "spoken": "He told her,"
+  },
+  {
+   "id": "heaven",
+   "who": "N",
+   "start": 50.262,
+   "end": 53.271,
+   "text": "Mama, it has never been so easy to earn heaven as now.",
+   "spoken": "Mama, it has never been so easy to earn heaven as now."
+  },
+  {
+   "id": "flag",
+   "who": "N",
+   "start": 53.721,
+   "end": 56.961,
+   "text": "Finally, General Prudencio Mendoza accepted him,",
+   "spoken": "Finally, General Prudencio Mendoza accepted him,"
+  },
+  {
+   "id": "flag",
+   "who": "N",
+   "start": 57.011,
+   "end": 58.909,
+   "text": "as a flag bearer and bugler.",
+   "spoken": "as a flag bearer and bugler."
+  },
+  {
+   "id": "nick",
+   "who": "N",
+   "start": 59.159,
+   "end": 61.184,
+   "text": "The men nicknamed him Tarsicius,",
+   "spoken": "The men nicknamed him Tarsicius,"
+  },
+  {
+   "id": "nick",
+   "who": "N",
+   "start": 61.234,
+   "end": 63.478,
+   "text": "after a boy martyr of ancient Rome.",
+   "spoken": "after a boy martyr of ancient Rome."
+  },
+  {
+   "id": "battle",
+   "who": "N",
+   "start": 63.928,
+   "end": 68.213,
+   "text": "In early 1928, his unit was caught in a fierce battle.",
+   "spoken": "In early 1928, his unit was caught in a fierce battle."
+  },
+  {
+   "id": "battle",
+   "who": "N",
+   "start": 68.263,
+   "end": 70.684,
+   "text": "His commander's horse was shot down.",
+   "spoken": "His commander's horse was shot down."
+  },
+  {
+   "id": "horse",
+   "who": "N",
+   "start": 70.984,
+   "end": 73.974,
+   "text": "José leapt from his saddle and gave him his own horse.",
+   "spoken": "Jose leapt from his saddle and gave him his own horse."
+  },
+  {
+   "id": "horse",
+   "who": "N",
+   "start": 74.024,
+   "end": 76.859,
+   "text": "General, take my horse and save yourself.",
+   "spoken": "General, take my horse and save yourself."
+  },
+  {
+   "id": "horse",
+   "who": "N",
+   "start": 76.909,
+   "end": 78.829,
+   "text": "You are needed more than I am.",
+   "spoken": "You are needed more than I am."
+  },
+  {
+   "id": "captured",
+   "who": "N",
+   "start": 79.179,
+   "end": 80.314,
+   "text": "The general escaped.",
+   "spoken": "The general escaped."
+  },
+  {
+   "id": "captured",
+   "who": "N",
+   "start": 80.364,
+   "end": 81.65,
+   "text": "José was captured.",
+   "spoken": "Jose was captured."
+  },
+  {
+   "id": "letter",
+   "who": "N",
+   "start": 82.15,
+   "end": 84.06,
+   "text": "From prison, he wrote to his mother.",
+   "spoken": "From prison, he wrote to his mother."
+  },
+  {
+   "id": "letter",
+   "who": "N",
+   "start": 84.11,
+   "end": 87.36,
+   "text": "My dear mother, I was made a prisoner in battle today.",
+   "spoken": "My dear mother, I was made a prisoner in battle today."
+  },
+  {
+   "id": "letter",
+   "who": "N",
+   "start": 87.41,
+   "end": 90.992,
+   "text": "I think I am going to die. But it does not matter, Mama.",
+   "spoken": "I think I am going to die. But it does not matter, Mama."
+  },
+  {
+   "id": "letter2",
+   "who": "N",
+   "start": 91.292,
+   "end": 93.197,
+   "text": "Resign yourself to the will of God.",
+   "spoken": "Resign yourself to the will of God."
+  },
+  {
+   "id": "letter2",
+   "who": "N",
+   "start": 93.247,
+   "end": 94.65,
+   "text": "I die very happy.",
+   "spoken": "I die very happy."
+  },
+  {
+   "id": "church",
+   "who": "N",
+   "start": 95.1,
+   "end": 98.255,
+   "text": "The soldiers locked him inside his own parish church,",
+   "spoken": "The soldiers locked him inside his own parish church,"
+  },
+  {
+   "id": "church",
+   "who": "N",
+   "start": 98.305,
+   "end": 100.217,
+   "text": "which they had turned into a stable.",
+   "spoken": "which they had turned into a stable."
+  },
+  {
+   "id": "offers",
+   "who": "N",
+   "start": 100.567,
+   "end": 102.687,
+   "text": "His family tried to raise a ransom.",
+   "spoken": "His family tried to raise a ransom."
+  },
+  {
+   "id": "offers",
+   "who": "N",
+   "start": 102.737,
+   "end": 107.217,
+   "text": "The officers offered him freedom, even a future in military school.",
+   "spoken": "The officers offered him freedom, even a future in military school."
+  },
+  {
+   "id": "offers",
+   "who": "N",
+   "start": 107.267,
+   "end": 109.838,
+   "text": "All he had to do was deny his faith.",
+   "spoken": "All he had to do was deny his faith."
+  },
+  {
+   "id": "no",
+   "who": "N",
+   "start": 110.188,
+   "end": 111.281,
+   "text": "José said no.",
+   "spoken": "Jose said no."
+  },
+  {
+   "id": "night",
+   "who": "N",
+   "start": 111.881,
+   "end": 115.151,
+   "text": "On the night of February tenth, 1928,",
+   "spoken": "On the night of February tenth, 1928,"
+  },
+  {
+   "id": "night",
+   "who": "N",
+   "start": 115.201,
+   "end": 117.296,
+   "text": "the soldiers cut the soles of his feet,",
+   "spoken": "the soldiers cut the soles of his feet,"
+  },
+  {
+   "id": "night",
+   "who": "N",
+   "start": 117.346,
+   "end": 121.278,
+   "text": "and forced him to walk barefoot through the town to the cemetery.",
+   "spoken": "and forced him to walk barefoot through the town to the cemetery."
+  },
+  {
+   "id": "cried",
+   "who": "N",
+   "start": 121.628,
+   "end": 124.488,
+   "text": "With every painful step, he cried out the same words.",
+   "spoken": "With every painful step, he cried out the same words."
+  },
+  {
+   "id": "cried",
+   "who": "N",
+   "start": 124.538,
+   "end": 126.032,
+   "text": "¡Viva Cristo Rey!",
+   "spoken": "Veeva Creesto Ray!"
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "start": 126.432,
+   "end": 129.102,
+   "text": "At the cemetery, they gave him one last chance.",
+   "spoken": "At the cemetery, they gave him one last chance."
+  },
+  {
+   "id": "last",
+   "who": "N",
+   "start": 129.152,
+   "end": 131.261,
+   "text": "A few words, and he could go home.",
+   "spoken": "A few words, and he could go home."
+  },
+  {
+   "id": "answer",
+   "who": "N",
+   "start": 131.861,
+   "end": 132.54,
+   "text": "He answered,",
+   "spoken": "He answered,"
+  },
+  {
+   "id": "answer",
+   "who": "N",
+   "start": 132.59,
+   "end": 133.685,
+   "text": "¡Viva Cristo Rey!",
+   "spoken": "Veeva Creesto Ray."
+  },
+  {
+   "id": "fourteen",
+   "who": "N",
+   "start": 135.085,
+   "end": 136.61,
+   "text": "He was fourteen years old.",
+   "spoken": "He was fourteen years old."
+  },
+  {
+   "id": "grave",
+   "who": "N",
+   "start": 137.31,
+   "end": 139.185,
+   "text": "They buried him there, without a funeral.",
+   "spoken": "They buried him there, without a funeral."
+  },
+  {
+   "id": "grave",
+   "who": "N",
+   "start": 139.235,
+   "end": 141.209,
+   "text": "But his town never forgot him.",
+   "spoken": "But his town never forgot him."
+  },
+  {
+   "id": "blessed",
+   "who": "N",
+   "start": 141.609,
+   "end": 144.634,
+   "text": "In 2005, the Church declared him Blessed.",
+   "spoken": "In 2005, the Church declared him Blessed."
+  },
+  {
+   "id": "blessed",
+   "who": "N",
+   "start": 144.684,
+   "end": 149.69,
+   "text": "And on October 16, 2016, Pope Francis declared him a saint.",
+   "spoken": "And on October 16, 2016, Pope Francis declared him a saint."
+  },
+  {
+   "id": "remains",
+   "who": "N",
+   "start": 150.04,
+   "end": 152.655,
+   "text": "Today, his remains rest in the very church",
+   "spoken": "Today, his remains rest in the very church"
+  },
+  {
+   "id": "remains",
+   "who": "N",
+   "start": 152.705,
+   "end": 154.26,
+   "text": "where he was once held prisoner.",
+   "spoken": "where he was once held prisoner."
+  },
+  {
+   "id": "end",
+   "who": "N",
+   "start": 154.76,
+   "end": 157.015,
+   "text": "He was offered his freedom for a few words.",
+   "spoken": "He was offered his freedom for a few words."
+  },
+  {
+   "id": "end",
+   "who": "N",
+   "start": 157.065,
+   "end": 158.665,
+   "text": "He chose to keep his faith.",
+   "spoken": "He chose to keep his faith."
+  }
+ ]
+}

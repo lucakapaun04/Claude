@@ -1,0 +1,399 @@
+{
+ "duration": 162.5,
+ "vo": [
+  {
+   "id": "hook",
+   "pause": 0.3,
+   "cards": [
+    [
+     "In 1928, soldiers offered a fourteen year old boy his freedom.",
+     "In 1928, soldiers offered a fourteen year old boy his freedom."
+    ],
+    [
+     "All he had to do was say a few words.",
+     "All he had to do was say a few words."
+    ]
+   ]
+  },
+  {
+   "id": "refused",
+   "pause": 0.25,
+   "cards": [
+    [
+     "He refused.",
+     "He refused."
+    ],
+    [
+     "This is the story of Saint Jose Sanchez del Rio.",
+     "This is the story of Saint José Sánchez del Río."
+    ]
+   ]
+  },
+  {
+   "id": "born",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Jose was born in 1913, in Sa-wah-yo,",
+     "José was born in 1913, in Sahuayo,"
+    ],
+    [
+     "a small town in the mountains of Michoacán, Mexico.",
+     "a small town in the mountains of Michoacán, Mexico."
+    ]
+   ]
+  },
+  {
+   "id": "grew",
+   "pause": 0.3,
+   "cards": [
+    [
+     "He grew up with his brothers,",
+     "He grew up with his brothers,"
+    ],
+    [
+     "and his family's faith was the heart of their home.",
+     "and his family's faith was the heart of their home."
+    ]
+   ]
+  },
+  {
+   "id": "changed",
+   "pause": 0.45,
+   "cards": [
+    [
+     "But in 1926, everything changed.",
+     "But in 1926, everything changed."
+    ],
+    [
+     "The government passed harsh laws against the Church.",
+     "The government passed harsh laws against the Church."
+    ],
+    [
+     "Churches were closed. Priests were hunted.",
+     "Churches were closed. Priests were hunted."
+    ]
+   ]
+  },
+  {
+   "id": "cristeros",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Thousands of farmers took up arms.",
+     "Thousands of farmers took up arms."
+    ],
+    [
+     "They were called the Cristeros, after their cry.",
+     "They were called the Cristeros, after their cry."
+    ],
+    [
+     "Veeva Creesto Ray! Long live Christ the King.",
+     "¡Viva Cristo Rey! Long live Christ the King."
+    ]
+   ]
+  },
+  {
+   "id": "mother",
+   "pause": 0.4,
+   "cards": [
+    [
+     "His older brothers joined them, and Jose wanted to go too.",
+     "His older brothers joined them, and José wanted to go too."
+    ],
+    [
+     "But his mother said he was far too young.",
+     "But his mother said he was far too young."
+    ]
+   ]
+  },
+  {
+   "id": "heaven",
+   "pause": 0.3,
+   "cards": [
+    [
+     "He told her,",
+     "He told her,"
+    ],
+    [
+     "Mama, it has never been so easy to earn heaven as now.",
+     "Mama, it has never been so easy to earn heaven as now."
+    ]
+   ]
+  },
+  {
+   "id": "flag",
+   "pause": 0.45,
+   "cards": [
+    [
+     "Finally, General Prudencio Mendoza accepted him,",
+     "Finally, General Prudencio Mendoza accepted him,"
+    ],
+    [
+     "as a flag bearer and bugler.",
+     "as a flag bearer and bugler."
+    ]
+   ]
+  },
+  {
+   "id": "nick",
+   "pause": 0.25,
+   "cards": [
+    [
+     "The men nicknamed him Tarsicius,",
+     "The men nicknamed him Tarsicius,"
+    ],
+    [
+     "after a boy martyr of ancient Rome.",
+     "after a boy martyr of ancient Rome."
+    ]
+   ]
+  },
+  {
+   "id": "battle",
+   "pause": 0.45,
+   "cards": [
+    [
+     "In early 1928, his unit was caught in a fierce battle.",
+     "In early 1928, his unit was caught in a fierce battle."
+    ],
+    [
+     "His commander's horse was shot down.",
+     "His commander's horse was shot down."
+    ]
+   ]
+  },
+  {
+   "id": "horse",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Jose leapt from his saddle and gave him his own horse.",
+     "José leapt from his saddle and gave him his own horse."
+    ],
+    [
+     "General, take my horse and save yourself.",
+     "General, take my horse and save yourself."
+    ],
+    [
+     "You are needed more than I am.",
+     "You are needed more than I am."
+    ]
+   ]
+  },
+  {
+   "id": "captured",
+   "pause": 0.35,
+   "cards": [
+    [
+     "The general escaped.",
+     "The general escaped."
+    ],
+    [
+     "Jose was captured.",
+     "José was captured."
+    ]
+   ]
+  },
+  {
+   "id": "letter",
+   "pause": 0.5,
+   "cards": [
+    [
+     "From prison, he wrote to his mother.",
+     "From prison, he wrote to his mother."
+    ],
+    [
+     "My dear mother, I was made a prisoner in battle today.",
+     "My dear mother, I was made a prisoner in battle today."
+    ],
+    [
+     "I think I am going to die. But it does not matter, Mama.",
+     "I think I am going to die. But it does not matter, Mama."
+    ]
+   ]
+  },
+  {
+   "id": "letter2",
+   "pause": 0.3,
+   "cards": [
+    [
+     "Resign yourself to the will of God.",
+     "Resign yourself to the will of God."
+    ],
+    [
+     "I die very happy.",
+     "I die very happy."
+    ]
+   ]
+  },
+  {
+   "id": "church",
+   "pause": 0.45,
+   "cards": [
+    [
+     "The soldiers locked him inside his own parish church,",
+     "The soldiers locked him inside his own parish church,"
+    ],
+    [
+     "which they had turned into a stable.",
+     "which they had turned into a stable."
+    ]
+   ]
+  },
+  {
+   "id": "offers",
+   "pause": 0.35,
+   "cards": [
+    [
+     "His family tried to raise a ransom.",
+     "His family tried to raise a ransom."
+    ],
+    [
+     "The officers offered him freedom, even a future in military school.",
+     "The officers offered him freedom, even a future in military school."
+    ],
+    [
+     "All he had to do was deny his faith.",
+     "All he had to do was deny his faith."
+    ]
+   ]
+  },
+  {
+   "id": "no",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Jose said no.",
+     "José said no."
+    ]
+   ]
+  },
+  {
+   "id": "night",
+   "pause": 0.6,
+   "cards": [
+    [
+     "On the night of February tenth, 1928,",
+     "On the night of February tenth, 1928,"
+    ],
+    [
+     "the soldiers cut the soles of his feet,",
+     "the soldiers cut the soles of his feet,"
+    ],
+    [
+     "and forced him to walk barefoot through the town to the cemetery.",
+     "and forced him to walk barefoot through the town to the cemetery."
+    ]
+   ]
+  },
+  {
+   "id": "cried",
+   "pause": 0.35,
+   "cards": [
+    [
+     "With every painful step, he cried out the same words.",
+     "With every painful step, he cried out the same words."
+    ],
+    [
+     "Veeva Creesto Ray!",
+     "¡Viva Cristo Rey!"
+    ]
+   ]
+  },
+  {
+   "id": "last",
+   "pause": 0.4,
+   "cards": [
+    [
+     "At the cemetery, they gave him one last chance.",
+     "At the cemetery, they gave him one last chance."
+    ],
+    [
+     "A few words, and he could go home.",
+     "A few words, and he could go home."
+    ]
+   ]
+  },
+  {
+   "id": "answer",
+   "pause": 0.6,
+   "cards": [
+    [
+     "He answered,",
+     "He answered,"
+    ],
+    [
+     "Veeva Creesto Ray.",
+     "¡Viva Cristo Rey!"
+    ]
+   ]
+  },
+  {
+   "id": "fourteen",
+   "pause": 1.4,
+   "cards": [
+    [
+     "He was fourteen years old.",
+     "He was fourteen years old."
+    ]
+   ]
+  },
+  {
+   "id": "grave",
+   "pause": 0.7,
+   "cards": [
+    [
+     "They buried him there, without a funeral.",
+     "They buried him there, without a funeral."
+    ],
+    [
+     "But his town never forgot him.",
+     "But his town never forgot him."
+    ]
+   ]
+  },
+  {
+   "id": "blessed",
+   "pause": 0.4,
+   "cards": [
+    [
+     "In 2005, the Church declared him Blessed.",
+     "In 2005, the Church declared him Blessed."
+    ],
+    [
+     "And on October 16, 2016, Pope Francis declared him a saint.",
+     "And on October 16, 2016, Pope Francis declared him a saint."
+    ]
+   ]
+  },
+  {
+   "id": "remains",
+   "pause": 0.35,
+   "cards": [
+    [
+     "Today, his remains rest in the very church",
+     "Today, his remains rest in the very church"
+    ],
+    [
+     "where he was once held prisoner.",
+     "where he was once held prisoner."
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "pause": 0.5,
+   "cards": [
+    [
+     "He was offered his freedom for a few words.",
+     "He was offered his freedom for a few words."
+    ],
+    [
+     "He chose to keep his faith.",
+     "He chose to keep his faith."
+    ]
+   ]
+  }
+ ]
+}

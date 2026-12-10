@@ -1,0 +1,21 @@
+import * as THREE from 'three';
+import { makeHuman, JOSE, GENERAL, cristero, CLOCK } from './human.js';
+import { makeHorse, mount } from './horse.js';
+import { buildTown, buildInterior, buildHills, moodSet, makeFlag } from './world.js';
+const P = new URLSearchParams(location.search); const W = +P.get('w') || 1080, H = +P.get('h') || 1920;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); renderer.setSize(W, H);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; document.body.appendChild(renderer.domElement);
+await document.fonts.load('700 30px Cinzel');
+const sets = { town: buildTown(), inside: buildInterior(), hills: buildHills() };
+const cam = new THREE.PerspectiveCamera(40, W / H, .05, 2000);
+const h = makeHorse({ blaze: true }); const rider = makeHuman(GENERAL); mount(h, rider); h.root.position.set(0, sets.hills.hgt(0, 0), 0); sets.hills.scene.add(h.root);
+const h2 = makeHorse({ coat: '#3a2a20', socks: true }); const j = makeHuman(JOSE); mount(h2, j); h2.root.position.set(2.5, sets.hills.hgt(2.5, -2), -2); sets.hills.scene.add(h2.root);
+const flag = makeFlag(); j.hands[1].add(flag); flag.position.set(0, -.08, 0); flag.rotation.set(0, 0, 0);
+window.renderFrame = (t, type) => {
+  CLOCK.t = t; const d = (P.get('dbg') || 'town,day,0,30,80,0,5,0,40').split(',');
+  const R = sets[d[0]]; moodSet(R, d[1]); renderer.toneMappingExposure = R.exposure;
+  h.pose('gallop', t * 9, t); h2.pose('stand', 0, t); rider.pose({ ride: 1, arms: [[-.6, .2], [-.6, .2]], elbows: [.8, .8] }); j.pose({ ride: 1, arms: [[-.3, .2], [-2.6, .1]], elbows: [.3, .2] }); rider.update(t); j.update(t); flag.userData.wave(t);
+  cam.position.set(+d[2], +d[3], +d[4]); cam.lookAt(+d[5], +d[6], +d[7]); cam.fov = +d[8]; cam.updateProjectionMatrix();
+  renderer.render(R.scene, cam); return renderer.domElement.toDataURL(type, .9).split(',')[1];
+};
+window.ready = true;
