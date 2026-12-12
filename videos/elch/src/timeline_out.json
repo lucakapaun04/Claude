@@ -1,0 +1,413 @@
+{
+ "end": 20.485,
+ "lines": {
+  "toast": 0.15,
+  "carpet": 2.509,
+  "error": 4.896,
+  "sorry": 5.813,
+  "raccoon": 9.079,
+  "pigeon": 10.973,
+  "moose": 12.656,
+  "give": 15.617,
+  "favor": 16.912,
+  "move": 18.645
+ },
+ "cards": [
+  {
+   "id": "toast",
+   "start": 0.15,
+   "end": 0.338,
+   "text": "Wenn"
+  },
+  {
+   "id": "toast",
+   "start": 0.338,
+   "end": 0.478,
+   "text": "dir"
+  },
+  {
+   "id": "toast",
+   "start": 0.478,
+   "end": 0.66,
+   "text": "der"
+  },
+  {
+   "id": "toast",
+   "start": 0.66,
+   "end": 1.035,
+   "text": "Toast"
+  },
+  {
+   "id": "toast",
+   "start": 1.035,
+   "end": 1.1,
+   "text": "auf"
+  },
+  {
+   "id": "toast",
+   "start": 1.1,
+   "end": 1.417,
+   "text": "die"
+  },
+  {
+   "id": "toast",
+   "start": 1.417,
+   "end": 2.185,
+   "text": "Marmeladenseite"
+  },
+  {
+   "id": "toast",
+   "start": 2.185,
+   "end": 2.449,
+   "text": "f\u00e4llt,"
+  },
+  {
+   "id": "carpet",
+   "start": 2.509,
+   "end": 2.879,
+   "text": "kaufen"
+  },
+  {
+   "id": "carpet",
+   "start": 2.879,
+   "end": 3.11,
+   "text": "die"
+  },
+  {
+   "id": "carpet",
+   "start": 3.11,
+   "end": 3.527,
+   "text": "meisten"
+  },
+  {
+   "id": "carpet",
+   "start": 3.527,
+   "end": 3.859,
+   "text": "sofort"
+  },
+  {
+   "id": "carpet",
+   "start": 3.859,
+   "end": 4.128,
+   "text": "einen"
+  },
+  {
+   "id": "carpet",
+   "start": 4.128,
+   "end": 4.519,
+   "text": "neuen"
+  },
+  {
+   "id": "carpet",
+   "start": 4.519,
+   "end": 4.776,
+   "text": "Teppich."
+  },
+  {
+   "id": "error",
+   "start": 4.896,
+   "end": 5.076,
+   "text": "Das"
+  },
+  {
+   "id": "error",
+   "start": 5.076,
+   "end": 5.241,
+   "text": "ist"
+  },
+  {
+   "id": "error",
+   "start": 5.241,
+   "end": 5.45,
+   "text": "ein"
+  },
+  {
+   "id": "error",
+   "start": 5.45,
+   "end": 5.753,
+   "text": "Fehler."
+  },
+  {
+   "id": "sorry",
+   "start": 5.813,
+   "end": 5.963,
+   "text": "Leg"
+  },
+  {
+   "id": "sorry",
+   "start": 5.963,
+   "end": 6.503,
+   "text": "stattdessen"
+  },
+  {
+   "id": "sorry",
+   "start": 6.503,
+   "end": 6.799,
+   "text": "eine"
+  },
+  {
+   "id": "sorry",
+   "start": 6.799,
+   "end": 7.283,
+   "text": "zweite"
+  },
+  {
+   "id": "sorry",
+   "start": 7.283,
+   "end": 7.638,
+   "text": "Scheibe"
+  },
+  {
+   "id": "sorry",
+   "start": 7.638,
+   "end": 8.163,
+   "text": "obendrauf,"
+  },
+  {
+   "id": "sorry",
+   "start": 8.163,
+   "end": 8.329,
+   "text": "als"
+  },
+  {
+   "id": "sorry",
+   "start": 8.329,
+   "end": 9.019,
+   "text": "Entschuldigung."
+  },
+  {
+   "id": "raccoon",
+   "start": 9.079,
+   "end": 9.239,
+   "text": "Der"
+  },
+  {
+   "id": "raccoon",
+   "start": 9.239,
+   "end": 9.594,
+   "text": "Geruch"
+  },
+  {
+   "id": "raccoon",
+   "start": 9.594,
+   "end": 9.839,
+   "text": "lockt"
+  },
+  {
+   "id": "raccoon",
+   "start": 9.839,
+   "end": 10.246,
+   "text": "einen"
+  },
+  {
+   "id": "raccoon",
+   "start": 10.246,
+   "end": 10.802,
+   "text": "Waschb\u00e4ren"
+  },
+  {
+   "id": "raccoon",
+   "start": 10.802,
+   "end": 10.913,
+   "text": "an."
+  },
+  {
+   "id": "pigeon",
+   "start": 10.973,
+   "end": 11.13,
+   "text": "Der"
+  },
+  {
+   "id": "pigeon",
+   "start": 11.13,
+   "end": 11.653,
+   "text": "Waschb\u00e4r"
+  },
+  {
+   "id": "pigeon",
+   "start": 11.653,
+   "end": 11.743,
+   "text": "lockt"
+  },
+  {
+   "id": "pigeon",
+   "start": 11.743,
+   "end": 12.125,
+   "text": "eine"
+  },
+  {
+   "id": "pigeon",
+   "start": 12.125,
+   "end": 12.491,
+   "text": "Taube"
+  },
+  {
+   "id": "pigeon",
+   "start": 12.491,
+   "end": 12.596,
+   "text": "an."
+  },
+  {
+   "id": "moose",
+   "start": 12.656,
+   "end": 12.94,
+   "text": "Die"
+  },
+  {
+   "id": "moose",
+   "start": 12.94,
+   "end": 13.296,
+   "text": "Taube"
+  },
+  {
+   "id": "moose",
+   "start": 13.296,
+   "end": 13.623,
+   "text": "lockt"
+  },
+  {
+   "id": "moose",
+   "start": 13.623,
+   "end": 13.996,
+   "text": "einen"
+  },
+  {
+   "id": "moose",
+   "start": 13.996,
+   "end": 14.248,
+   "text": "Elch"
+  },
+  {
+   "id": "moose",
+   "start": 14.248,
+   "end": 14.381,
+   "text": "an,"
+  },
+  {
+   "id": "moose",
+   "start": 14.381,
+   "end": 14.533,
+   "text": "der"
+  },
+  {
+   "id": "moose",
+   "start": 14.533,
+   "end": 14.931,
+   "text": "seine"
+  },
+  {
+   "id": "moose",
+   "start": 14.931,
+   "end": 15.272,
+   "text": "Brille"
+  },
+  {
+   "id": "moose",
+   "start": 15.272,
+   "end": 15.557,
+   "text": "sucht."
+  },
+  {
+   "id": "give",
+   "start": 15.617,
+   "end": 15.802,
+   "text": "Gib"
+  },
+  {
+   "id": "give",
+   "start": 15.802,
+   "end": 15.987,
+   "text": "dem"
+  },
+  {
+   "id": "give",
+   "start": 15.987,
+   "end": 16.292,
+   "text": "Elch"
+  },
+  {
+   "id": "give",
+   "start": 16.292,
+   "end": 16.419,
+   "text": "den"
+  },
+  {
+   "id": "give",
+   "start": 16.419,
+   "end": 16.852,
+   "text": "Toast."
+  },
+  {
+   "id": "favor",
+   "start": 16.912,
+   "end": 17.152,
+   "text": "Jetzt"
+  },
+  {
+   "id": "favor",
+   "start": 17.152,
+   "end": 17.582,
+   "text": "schuldet"
+  },
+  {
+   "id": "favor",
+   "start": 17.582,
+   "end": 17.582,
+   "text": "er"
+  },
+  {
+   "id": "favor",
+   "start": 17.582,
+   "end": 17.825,
+   "text": "dir"
+  },
+  {
+   "id": "favor",
+   "start": 17.825,
+   "end": 18.267,
+   "text": "einen"
+  },
+  {
+   "id": "favor",
+   "start": 18.267,
+   "end": 18.585,
+   "text": "Gefallen."
+  },
+  {
+   "id": "move",
+   "start": 18.645,
+   "end": 18.875,
+   "text": "Ruf"
+  },
+  {
+   "id": "move",
+   "start": 18.875,
+   "end": 19.08,
+   "text": "ihn"
+  },
+  {
+   "id": "move",
+   "start": 19.08,
+   "end": 19.225,
+   "text": "an,"
+  },
+  {
+   "id": "move",
+   "start": 19.225,
+   "end": 19.595,
+   "text": "wenn"
+  },
+  {
+   "id": "move",
+   "start": 19.595,
+   "end": 19.595,
+   "text": "du"
+  },
+  {
+   "id": "move",
+   "start": 19.595,
+   "end": 20.385,
+   "text": "umziehst."
+  }
+ ]
+}

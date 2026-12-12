@@ -1,0 +1,12 @@
+{"lines": [
+ {"id": "toast",   "say": "Wenn dir der Toast auf die Marmeladenseite fällt,"},
+ {"id": "carpet",  "say": "kaufen die meisten sofort einen neuen Teppich."},
+ {"id": "error",   "say": "Das ist ein Fehler.", "pause": 0.12},
+ {"id": "sorry",   "say": "Leg stattdessen eine zweite Scheibe obendrauf, als Entschuldigung."},
+ {"id": "raccoon", "say": "Der Geruch lockt einen Waschbären an."},
+ {"id": "pigeon",  "say": "Der Waschbär lockt eine Taube an."},
+ {"id": "moose",   "say": "Die Taube lockt einen Elch an, der seine Brille sucht."},
+ {"id": "give",    "say": "Gib dem Elch den Toast."},
+ {"id": "favor",   "say": "Jetzt schuldet er dir einen Gefallen."},
+ {"id": "move",    "say": "Ruf ihn an, wenn du umziehst."}
+]}
