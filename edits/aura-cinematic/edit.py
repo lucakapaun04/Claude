@@ -16,6 +16,8 @@ The EDL (JSON) describes the edit; paths are relative to the EDL file:
   ]
 }
 Each shot starts at "t" (seconds) or "b" (beats) and lasts until the next one starts.
+optional per shot: "gain" (exposure multiplier, e.g. 1.4 for dark clips), "heat": "warm" (thermal from
+       colour warmth instead of brightness: warm subjects glow against cool backgrounds)
 fx:    vhs, ghost (double exposure with previous shot), thermal, nightvision, bw, stutter,
        overexpose, shake, slowmo (= "speed": 0.5)
 trans: red (red glitch frames), white (flash), black (dip), flicker
@@ -159,9 +161,17 @@ class Edit:
                 M = cv2.getRotationMatrix2D((self.W / 2, self.H / 2), 0, z)
                 M[:, 2] += (dx, dy)
                 x = cv2.warpAffine(x, M, (self.W, self.H), borderMode=cv2.BORDER_REFLECT)
+            if shot.get("gain"):
+                x = x * shot["gain"]
             if "thermal" in fx:
                 l = cv2.GaussianBlur(luma(x), (0, 0), 2.5)
-                l = np.clip((l - np.percentile(l, 40)) * 2.2 + 0.25, 0, 1)
+                if shot.get("heat") == "warm":
+                    # warm-coloured subjects (animals, skin) glow against cool/neutral surroundings
+                    l = 0.45 * l + 2.2 * cv2.GaussianBlur(x[..., 0] - x[..., 2], (0, 0), 3)
+                    lo, hi = np.percentile(l, 35), np.percentile(l, 99.7)
+                    l = np.clip((l - lo) / (hi - lo + 1e-6), 0, 1)
+                else:
+                    l = np.clip((l - np.percentile(l, 40)) * 2.2 + 0.25, 0, 1)
                 x = apply_lut(l, THERMAL)
             elif "nightvision" in fx:
                 x = apply_lut(np.clip(luma(x) * 1.3, 0, 1), NIGHT)

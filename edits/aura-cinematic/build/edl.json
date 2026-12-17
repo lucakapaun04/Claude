@@ -1,0 +1,291 @@
+{
+ "_comment": "Mirrors the structure of the reference edit: 92 BPM, beat 0 at 1.11 s. 'cat' = clip category, see fetch_commons.py.",
+ "width": 1620,
+ "height": 1080,
+ "fps": 24,
+ "bpm": 92,
+ "offset": 1.11,
+ "end": 32.4,
+ "audio": null,
+ "signature": {
+  "text": "ad maiorem dei gloriam.",
+  "dur": 2.4
+ },
+ "shots": [
+  {
+   "cat": "church_figure",
+   "t": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "trans": "black",
+   "title": "File:Estatua de San Juan Bosco en la Catedral Bas\u00edlica de la Inmaculada Concepci\u00f3n, Mazatl\u00e1n, 6 de diciembre de 2026.webm",
+   "in": 8.0,
+   "src": "clips/Estatua_de_San_Juan_Bosco_en_la_Catedral_Bas_lica_de_la_Inma.webm"
+  },
+  {
+   "cat": "church_nave",
+   "b": 2,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "title": "File:Walk in Church of Saints Cyril and Methodius in Karl\u00edn, Prague.ogv",
+   "in": 6.0,
+   "gain": 1.8,
+   "src": "clips/Walk_in_Church_of_Saints_Cyril_and_Methodius_in_Karl_n_Pragu.webm"
+  },
+  {
+   "cat": "church_exterior",
+   "b": 4.25,
+   "fx": [
+    "vhs",
+    "overexpose"
+   ],
+   "trans": "red",
+   "title": "File:Br\u00fchl-Kierberg St. Servatius Schwenk Westturm.webm",
+   "in": 1.0,
+   "src": "clips/Br_hl_Kierberg_St_Servatius_Schwenk_Westturm.webm"
+  },
+  {
+   "cat": "procession",
+   "b": 7,
+   "fx": [
+    "vhs",
+    "ghost"
+   ],
+   "title": "File:First Solemn Mass Fr Joe Beckman 1954 May 30.webm",
+   "in": 357.3,
+   "src": "clips/First_Solemn_Mass_Fr_Joe_Beckman_1954_May_30.webm"
+  },
+  {
+   "cat": "elevation",
+   "b": 10,
+   "fx": [
+    "vhs"
+   ],
+   "trans": "black",
+   "title": "File:First Solemn Mass Fr Joe Beckman 1954 May 30.webm",
+   "in": 293.0,
+   "src": "clips/First_Solemn_Mass_Fr_Joe_Beckman_1954_May_30.webm"
+  },
+  {
+   "cat": "fresco",
+   "b": 12,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "title": "File:Tbilisi life - Georgia Travel - canon camera Eosm15 - Creative commons.ogv",
+   "in": 12.0,
+   "gain": 1.3,
+   "src": "clips/Tbilisi_life_Georgia_Travel_canon_camera_Eosm15_Creative_com.webm"
+  },
+  {
+   "cat": "ceiling",
+   "b": 14,
+   "title": "File:Basilique Saint-Nazaire de Carcassonne - pan up from altar.webm",
+   "in": 34.0,
+   "src": "clips/Basilique_Saint_Nazaire_de_Carcassonne_pan_up_from_altar.webm"
+  },
+  {
+   "cat": "crowd",
+   "b": 15,
+   "fx": [
+    "vhs"
+   ],
+   "title": "File:Procession du Saint-Sacrement \u00e0 l'\u00e9glise de la Madeleine - AI49549.webm",
+   "in": 26.0,
+   "src": "clips/Procession_du_Saint_Sacrement_l_glise_de_la_Madeleine_AI4954.webm"
+  },
+  {
+   "cat": "praying",
+   "b": 16,
+   "fx": [
+    "stutter",
+    "shake"
+   ],
+   "trans": "flicker",
+   "title": "File:Duc Me, Nha Tho Ba Chuong, Saigon.webm",
+   "in": 9.0,
+   "gain": 1.5,
+   "src": "clips/Duc_Me_Nha_Tho_Ba_Chuong_Saigon.webm"
+  },
+  {
+   "cat": "crucifix",
+   "b": 18,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "title": "File:Viacrucis 2019 en la Parroquia del Espinal, Orizaba, M\u00e9xico.webm",
+   "in": 27.0,
+   "src": "clips/Viacrucis_2019_en_la_Parroquia_del_Espinal_Orizaba_M_xico.webm"
+  },
+  {
+   "cat": "christ_statue",
+   "b": 20,
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "title": "File:Curiosit\u00e9s03 de Notre-Dame-Strasbourg.ogv",
+   "in": 82.0,
+   "src": "clips/Curiosit_s03_de_Notre_Dame_Strasbourg.webm"
+  },
+  {
+   "cat": "rosary",
+   "b": 21.5,
+   "fx": [
+    "overexpose"
+   ],
+   "trans": "white",
+   "title": "File:Milhares de ter\u00e7os saem de F\u00e1tima.webm",
+   "in": 12.3,
+   "zoom": [
+    1.22,
+    1.26
+   ],
+   "src": "clips/Milhares_de_ter_os_saem_de_F_tima.webm"
+  },
+  {
+   "cat": "monstrance",
+   "b": 22,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "title": "File:Procesi\u00f3n de Corpus Christi 2021 en Col. El Espinal en Orizaba, Ver. 01.webm",
+   "in": 19.0,
+   "src": "clips/Procesi_n_de_Corpus_Christi_2021_en_Col_El_Espinal_en_Orizab.webm"
+  },
+  {
+   "cat": "incense",
+   "b": 24.5,
+   "fx": [
+    "slowmo"
+   ],
+   "title": "File:Incensaci\u00f3n en Consagraci\u00f3n del Altar en Parroquia del Sagrado Coraz\u00f3n de Orizaba.webm",
+   "in": 20.0,
+   "src": "clips/Incensaci_n_en_Consagraci_n_del_Altar_en_Parroquia_del_Sagra.webm"
+  },
+  {
+   "cat": "incense",
+   "b": 26.5,
+   "fx": [
+    "nightvision"
+   ],
+   "title": "File:Incensaci\u00f3n en Consagraci\u00f3n del Altar en Parroquia del Sagrado Coraz\u00f3n de Orizaba.webm",
+   "in": 27.0,
+   "src": "clips/Incensaci_n_en_Consagraci_n_del_Altar_en_Parroquia_del_Sagra.webm"
+  },
+  {
+   "cat": "wolf",
+   "b": 27.5,
+   "fx": [
+    "thermal"
+   ],
+   "trans": "black",
+   "title": "File:Vicart - loups.webm",
+   "in": 16.9,
+   "heat": "warm",
+   "src": "clips/Vicart_loups.webm"
+  },
+  {
+   "cat": "sheep",
+   "b": 30,
+   "fx": [
+    "thermal"
+   ],
+   "title": "File:Sheeps on Pip Ivan Marmaroskyi mountain.webm",
+   "in": 10.0,
+   "src": "clips/Sheeps_on_Pip_Ivan_Marmaroskyi_mountain.webm"
+  },
+  {
+   "cat": "candles",
+   "b": 32,
+   "fx": [
+    "slowmo"
+   ],
+   "trans": "red",
+   "title": "File:Candles+camera dolly.ogv",
+   "in": 20.0,
+   "src": "clips/Candles_camera_dolly.webm"
+  },
+  {
+   "cat": "church_figure",
+   "b": 34,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "title": "File:Tbilisi Georgia - Mobile Graphy - ambience sound - lifestyle 08.ogv",
+   "in": 5.0,
+   "src": "clips/Tbilisi_Georgia_Mobile_Graphy_ambience_sound_lifestyle_08.webm"
+  },
+  {
+   "cat": "altar",
+   "b": 36,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "title": "File:Incensing of the altar during Mass in honor of St. Joseph at St. John Cantius in Chicago.webm",
+   "in": 8.0,
+   "src": "clips/Incensing_of_the_altar_during_Mass_in_honor_of_St_Joseph_at_.webm"
+  },
+  {
+   "cat": "crucifix",
+   "b": 38,
+   "trans": "flicker",
+   "title": "File:Viacrucis 2019 en la Parroquia del Espinal, Orizaba, M\u00e9xico.webm",
+   "in": 33.0,
+   "src": "clips/Viacrucis_2019_en_la_Parroquia_del_Espinal_Orizaba_M_xico.webm"
+  },
+  {
+   "cat": "stained_glass",
+   "b": 40,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "title": "File:Basilique Saint-Nazaire de Carcassonne - pan up from altar.webm",
+   "in": 14.0,
+   "src": "clips/Basilique_Saint_Nazaire_de_Carcassonne_pan_up_from_altar.webm"
+  },
+  {
+   "cat": "procession",
+   "b": 42,
+   "title": "File:Bezoek aan de sixtijnse kapel-29062.ogv",
+   "in": 35.0,
+   "src": "clips/Bezoek_aan_de_sixtijnse_kapel_29062.webm"
+  },
+  {
+   "cat": "rosary",
+   "b": 43,
+   "fx": [
+    "overexpose"
+   ],
+   "title": "File:Milhares de ter\u00e7os saem de F\u00e1tima.webm",
+   "in": 85.5,
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "src": "clips/Milhares_de_ter_os_saem_de_F_tima.webm"
+  },
+  {
+   "cat": "wolf",
+   "b": 44,
+   "fx": [
+    "thermal",
+    "slowmo"
+   ],
+   "title": "File:Vicart - loups.webm",
+   "in": 14.4,
+   "heat": "warm",
+   "src": "clips/Vicart_loups.webm"
+  }
+ ]
+}
