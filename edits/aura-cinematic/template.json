@@ -1,0 +1,33 @@
+{
+  "_comment": "Mirrors the structure of the reference edit: 92 BPM, beat 0 at 1.11 s. 'cat' = clip category, see fetch_commons.py.",
+  "width": 1620, "height": 1080, "fps": 24, "bpm": 92, "offset": 1.11, "end": 32.4,
+  "audio": null,
+  "signature": {"text": "ad maiorem dei gloriam.", "dur": 2.4},
+  "shots": [
+    {"cat": "church_figure",   "t": 0,    "zoom": [1.0, 1.06], "trans": "black"},
+    {"cat": "church_nave",     "b": 2,    "zoom": [1.04, 1.0]},
+    {"cat": "church_exterior", "b": 4.25, "fx": ["vhs", "overexpose"], "trans": "red"},
+    {"cat": "procession",      "b": 7,    "fx": ["vhs", "ghost"]},
+    {"cat": "elevation",       "b": 10,   "fx": ["vhs"], "trans": "black"},
+    {"cat": "fresco",          "b": 12,   "zoom": [1.0, 1.1]},
+    {"cat": "ceiling",         "b": 14},
+    {"cat": "crowd",           "b": 15,   "fx": ["vhs"]},
+    {"cat": "praying",         "b": 16,   "fx": ["stutter", "shake"], "trans": "flicker"},
+    {"cat": "crucifix",        "b": 18,   "zoom": [1.0, 1.08]},
+    {"cat": "christ_statue",   "b": 20,   "zoom": [1.05, 1.15]},
+    {"cat": "rosary",          "b": 21.5, "fx": ["overexpose"], "trans": "white"},
+    {"cat": "monstrance",      "b": 22,   "zoom": [1.0, 1.06]},
+    {"cat": "incense",         "b": 24.5, "fx": ["slowmo"]},
+    {"cat": "incense",         "b": 26.5, "fx": ["nightvision"]},
+    {"cat": "wolf",            "b": 27.5, "fx": ["thermal"], "trans": "black"},
+    {"cat": "sheep",           "b": 30,   "fx": ["thermal"]},
+    {"cat": "candles",         "b": 32,   "fx": ["slowmo"], "trans": "red"},
+    {"cat": "church_figure",   "b": 34,   "zoom": [1.0, 1.05]},
+    {"cat": "altar",           "b": 36,   "zoom": [1.08, 1.0]},
+    {"cat": "crucifix",        "b": 38,   "trans": "flicker"},
+    {"cat": "stained_glass",   "b": 40,   "zoom": [1.0, 1.06]},
+    {"cat": "church_nave",     "b": 42},
+    {"cat": "rosary",          "b": 43,   "fx": ["overexpose"]},
+    {"cat": "wolf",            "b": 44,   "fx": ["thermal", "slowmo"]}
+  ]
+}
