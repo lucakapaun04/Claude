@@ -1,0 +1,474 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 47.3,
+ "audio": "life.wav",
+ "pulse": [
+  0.55,
+  1.45,
+  2.35,
+  3.25,
+  4.15,
+  5.05,
+  5.95,
+  6.95,
+  8.1
+ ],
+ "punch": [
+  11.0,
+  11.75,
+  12.5,
+  13.6
+ ],
+ "flash": [
+  12.5,
+  13.6
+ ],
+ "caps": [
+  {
+   "t0": 0.8,
+   "t1": 4.0,
+   "text": "Before I formed you\nin the womb,",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false
+  },
+  {
+   "t0": 4.3,
+   "t1": 7.6,
+   "text": "I knew you.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false
+  },
+  {
+   "t0": 5.2,
+   "t1": 7.6,
+   "text": "Jeremiah 1:5",
+   "style": "verse",
+   "y": 0.56,
+   "pop": false,
+   "size": 0.024,
+   "color": [
+    0.85,
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.75,
+   "text": "Abortion",
+   "style": "word",
+   "y": 0.5,
+   "pop": true,
+   "size": 0.085
+  },
+  {
+   "t0": 11.75,
+   "t1": 12.5,
+   "text": "is",
+   "style": "word",
+   "y": 0.5,
+   "pop": true,
+   "size": 0.085
+  },
+  {
+   "t0": 12.5,
+   "t1": 13.6,
+   "text": "murder.",
+   "style": "word",
+   "y": 0.5,
+   "pop": true,
+   "size": 0.1,
+   "color": [
+    0.95,
+    0.1,
+    0.06
+   ],
+   "glow": [
+    1.0,
+    0.05,
+    0.0
+   ],
+   "glow_amt": 0.8
+  },
+  {
+   "t0": 13.9,
+   "t1": 16.4,
+   "text": "Lord, have mercy.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false
+  },
+  {
+   "t0": 20.2,
+   "t1": 23.4,
+   "text": "You knit me together\nin my mother's womb.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false
+  },
+  {
+   "t0": 21.0,
+   "t1": 23.4,
+   "text": "Psalm 139:13",
+   "style": "verse",
+   "y": 0.565,
+   "pop": false,
+   "size": 0.024,
+   "color": [
+    0.85,
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "t0": 26.4,
+   "t1": 29.3,
+   "text": "Thou shalt not kill.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false
+  },
+  {
+   "t0": 31.5,
+   "t1": 34.0,
+   "text": "Every life is sacred.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false
+  },
+  {
+   "t0": 42.9,
+   "t1": 46.9,
+   "text": "Choose life.",
+   "style": "title",
+   "y": 0.5,
+   "pop": false,
+   "size": 0.06
+  },
+  {
+   "t0": 43.6,
+   "t1": 46.9,
+   "text": "Deuteronomy 30:19",
+   "style": "verse",
+   "y": 0.545,
+   "pop": false,
+   "size": 0.024,
+   "color": [
+    0.85,
+    0.8,
+    0.7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "a2/v_fetal_growth_1947_a.mp4",
+   "in": 0,
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 0.62,
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "t": 2.35,
+   "src": "pt/p_rubens_virgin_adoring_child.jpg",
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "xf": 0.35
+  },
+  {
+   "t": 4.15,
+   "src": "a2/v_fetal_growth_1947_a.mp4",
+   "in": 9,
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 0.62,
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "xf": 0.35
+  },
+  {
+   "t": 5.95,
+   "src": "a2/v_baptism_homemovie_a.mp4",
+   "in": 0.5,
+   "look": "bw",
+   "gain": 0.75,
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "xf": 0.35
+  },
+  {
+   "t": 6.95,
+   "src": "a2/v_fetal_growth_1947_a.mp4",
+   "in": 15,
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 0.62,
+   "speed": 0.5,
+   "zoom": [
+    1.25,
+    1.45
+   ],
+   "xf": 0.35
+  },
+  {
+   "t": 9.15,
+   "src": "black.mp4",
+   "look": "bw"
+  },
+  {
+   "t": 12.5,
+   "src": "pt/p_tintoretto_massacre_innocents.jpg",
+   "look": "bw",
+   "cx": 0.62,
+   "gain": 0.45,
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "t": 13.6,
+   "src": "pt/p_rubens_virgin_adoring_child.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "trans": "white"
+  },
+  {
+   "t": 14.99,
+   "src": "a2/v_baptism_homemovie_a.mp4",
+   "xf": 0.35,
+   "in": 3,
+   "look": "bw",
+   "gain": 0.72,
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "t": 16.6,
+   "src": "pt/p_memling_virgin_nursing.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "t": 18.22,
+   "src": "a2/v_pope_square_1944_a.mp4",
+   "xf": 0.35,
+   "in": 3,
+   "look": "bw",
+   "fill": 1.35,
+   "cy": 0.15,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": 19.08,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "xf": 0.35,
+   "in": 8.5,
+   "look": "bw",
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "t": 20.01,
+   "src": "pt/p_raphael_madonna_child.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 21.63,
+   "src": "a2/v_fetal_growth_1947_a.mp4",
+   "xf": 0.35,
+   "in": 12,
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 0.62,
+   "zoom": [
+    1.2,
+    1.3
+   ]
+  },
+  {
+   "t": 23.65,
+   "src": "pt/p_perugino_visitation.jpg",
+   "xf": 0.35,
+   "cx": 0.62,
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "t": 24.84,
+   "src": "a2/v_baptism_homemovie_b.mp4",
+   "xf": 0.35,
+   "in": 21,
+   "look": "bw",
+   "zoom": [
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "t": 26.21,
+   "src": "pt/p_elgreco_mater_dolorosa.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.15,
+    1.02
+   ]
+  },
+  {
+   "t": 27.42,
+   "src": "a2/v_candles_c.mp4",
+   "xf": 0.35,
+   "in": 2.2,
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 1.2
+  },
+  {
+   "t": 28.28,
+   "src": "pt/p_tintoretto_massacre_innocents.jpg",
+   "xf": 0.35,
+   "cx": 0.5,
+   "gain": 0.8,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 29.51,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "xf": 0.35,
+   "in": 26,
+   "look": "bw",
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "t": 31.36,
+   "src": "a2/v_pope_francis_blessing_2015_a.mp4",
+   "xf": 0.35,
+   "in": 11,
+   "cx": 0.42,
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "t": 32.92,
+   "src": "pt/p_fraangelico_madonna_humility.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.12,
+    1.22
+   ]
+  },
+  {
+   "t": 34.01,
+   "src": "a2/v_father_son_1947_a.mp4",
+   "xf": 0.35,
+   "in": 4,
+   "look": "bw",
+   "zoom": [
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "t": 35.17,
+   "src": "pt/p_murillo_madonna_child_b.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.12,
+    1.24
+   ]
+  },
+  {
+   "t": 36.77,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "xf": 0.35,
+   "in": 17,
+   "look": "bw",
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "t": 37.73,
+   "src": "pt/p_rubens_adoration_shepherds.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "t": 39.0,
+   "src": "pt/p_murillo_adoration_shepherds.jpg",
+   "xf": 0.35,
+   "cx": 0.3,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 40.8,
+   "src": "a2/v_candles_d.mp4",
+   "xf": 0.35,
+   "in": 0.6,
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 1.1
+  },
+  {
+   "t": 42.56,
+   "src": "pt/p_raphael_holy_family.jpg",
+   "xf": 0.35,
+   "zoom": [
+    1.0,
+    1.18
+   ]
+  }
+ ]
+}
