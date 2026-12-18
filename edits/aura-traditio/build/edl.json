@@ -1,0 +1,254 @@
+{
+ "width": 1620,
+ "height": 1080,
+ "fps": 24,
+ "music": "film_events.json",
+ "audio": "traditio.wav",
+ "end": 38.0,
+ "subs": [],
+ "shots": [
+  {
+   "src": "titles/t_introibo.png",
+   "t": 0.0,
+   "trans": "iris",
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "src": "clips/s01.mp4",
+   "t": 2.5,
+   "speed": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "tint": "sepia"
+  },
+  {
+   "src": "clips/s22.mp4",
+   "t": 5.0,
+   "speed": 0.33,
+   "tint": "silver"
+  },
+  {
+   "src": "clips/s03.mp4",
+   "t": 6.25,
+   "speed": 0.8,
+   "fx": [
+    "ghost"
+   ],
+   "tint": "sepia"
+  },
+  {
+   "src": "clips/s10.mp4",
+   "t": 7.5,
+   "speed": 0.5,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tint": "silver"
+  },
+  {
+   "src": "clips/s00.mp4",
+   "t": 8.75,
+   "speed": 0.55,
+   "tint": "amber",
+   "keep": [
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s06.mp4",
+   "t": 10.0,
+   "tint": "silver"
+  },
+  {
+   "src": "clips/s21.mp4",
+   "t": 10.625,
+   "tint": "silver",
+   "keep": [
+    "glass"
+   ]
+  },
+  {
+   "src": "clips/s19.mp4",
+   "t": 11.25,
+   "tint": "sepia",
+   "keep": [
+    "gold",
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s12.mp4",
+   "t": 11.875,
+   "tint": "sepia",
+   "keep": [
+    "gold",
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s05.mp4",
+   "t": 12.5,
+   "tint": "silver",
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "src": "clips/s09.mp4",
+   "t": 13.125,
+   "tint": "sepia"
+  },
+  {
+   "src": "clips/s13.mp4",
+   "t": 13.75,
+   "tint": "rose"
+  },
+  {
+   "src": "clips/black.mp4",
+   "t": 14.375
+  },
+  {
+   "src": "titles/t_stat.png",
+   "t": 15.0,
+   "zoom": [
+    1.04,
+    1.0
+   ]
+  },
+  {
+   "src": "clips/s12.mp4",
+   "t": 16.5625,
+   "tint": "sepia",
+   "keep": [
+    "gold",
+    "lights"
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "clips/s17.mp4",
+   "t": 17.5,
+   "tint": "sepia",
+   "keep": [
+    "lights"
+   ],
+   "trans": "burn"
+  },
+  {
+   "src": "clips/s19.mp4",
+   "t": 19.0625,
+   "speed": 0.8,
+   "tint": "amber",
+   "keep": [
+    "gold",
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s09.mp4",
+   "t": 20.0,
+   "speed": 0.8,
+   "tint": "silver",
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "src": "clips/s08.mp4",
+   "t": 21.5625,
+   "speed": 0.9,
+   "tint": "blue",
+   "keep": [
+    "lights"
+   ]
+  },
+  {
+   "src": "titles/t_quod.png",
+   "t": 22.5
+  },
+  {
+   "src": "clips/s21.mp4",
+   "t": 24.0625,
+   "speed": 0.8,
+   "tint": "silver",
+   "keep": [
+    "glass",
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s04.mp4",
+   "t": 25.0,
+   "speed": 0.8,
+   "tint": "sepia",
+   "keep": [
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s20.mp4",
+   "t": 26.5625,
+   "speed": 0.9,
+   "tint": "amber"
+  },
+  {
+   "src": "clips/s18.mp4",
+   "t": 27.5,
+   "tint": "sepia",
+   "keep": [
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s23.mp4",
+   "t": 28.125,
+   "tint": "amber"
+  },
+  {
+   "src": "clips/s06.mp4",
+   "t": 28.75,
+   "tint": "silver"
+  },
+  {
+   "src": "clips/s13.mp4",
+   "t": 29.375,
+   "tint": "rose"
+  },
+  {
+   "src": "clips/s12.mp4",
+   "t": 30.0,
+   "in": 0.3,
+   "speed": 0.42,
+   "tint": "sepia",
+   "keep": [
+    "gold",
+    "lights"
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "trans": "burn"
+  },
+  {
+   "src": "titles/t_amdg.png",
+   "t": 33.75,
+   "iris_out": true,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  }
+ ],
+ "_comment": "clips/sNN = shot NN cut from edits/aura-cinematic/build/aura_cinematic_silent.mp4 (see aura-noir/build/edl.json); titles/ from titles.py; audio from organ.py."
+}
