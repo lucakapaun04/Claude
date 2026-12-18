@@ -14,6 +14,7 @@ Per shot:
   fit    "fill" (crop to 9:16, default) or "bars" (full width with black bars, like a reposted landscape clip)
   cx     horizontal crop centre 0..1 for landscape sources (default 0.5)
   rgb    chromatic split on the cut;  ramp  speed ramp [start speed, end speed]
+  xf     dissolve from the previous shot, in seconds
 """
 import math
 import os
@@ -174,6 +175,19 @@ class Vert(noir.Edit):
             if -1 / self.fps < dt < 0.5:
                 f += 1.2 * math.exp(-max(dt, 0) / 0.08)
         return z, f
+
+    def shot_frames(self, shot):
+        """Adds a dissolve ("xf": seconds) from the previous shot's last graded frame."""
+        nx = int(shot.get("xf", 0) * self.fps)
+        last = None
+        for k, fr in enumerate(super().shot_frames(shot)):
+            if k < nx and getattr(self, "_last_out", None) is not None:
+                a = (k + 1) / (nx + 1)
+                a = a * a * (3 - 2 * a)
+                fr = fr * a + self._last_out * (1 - a)
+            last = fr
+            yield fr
+        self._last_out = last
 
     # ------------------------------------------------------------ captions
     def _cap(self, c):

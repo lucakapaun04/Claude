@@ -1,0 +1,202 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 37.0,
+ "audio": "ave.wav",
+ "caps": [
+  {
+   "t0": 0.8,
+   "t1": 3.4,
+   "text": "I will go unto the altar of God,",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.033
+  },
+  {
+   "t0": 3.9,
+   "t1": 6.5,
+   "text": "to God, who giveth joy\nto my youth.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.033
+  },
+  {
+   "t0": 12.6,
+   "t1": 15.2,
+   "text": "Hail Mary, full of grace,",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.033
+  },
+  {
+   "t0": 15.7,
+   "t1": 18.7,
+   "text": "the Lord is with thee.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.033
+  },
+  {
+   "t0": 22.6,
+   "t1": 25.4,
+   "text": "Holy Mary, Mother of God,",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.033
+  },
+  {
+   "t0": 25.9,
+   "t1": 28.8,
+   "text": "pray for us.",
+   "style": "verse",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.033
+  },
+  {
+   "t0": 30.0,
+   "t1": 36.2,
+   "text": "Ave Maria.",
+   "style": "title",
+   "y": 0.5,
+   "pop": false,
+   "glow_amt": 0.4,
+   "size": 0.052
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "clips/v10_lourdes_rosaire_1897_p1.mp4",
+   "xf": 0,
+   "in": 1,
+   "look": "bw",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "cx": 0.5
+  },
+  {
+   "t": 3.6,
+   "src": "clips/v14_newsreel_1947_church_installation_a.mp4",
+   "xf": 0.45,
+   "in": 0.5,
+   "look": "bw",
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "t": 6.71,
+   "src": "clips/v11_catedral_mazatlan_a_p1.mp4",
+   "xf": 0.45,
+   "in": 6,
+   "look": "soft",
+   "gain": 0.8,
+   "speed": 0.7,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 9.26,
+   "src": "clips/v09_basilica_san_miguel.mp4",
+   "xf": 0.45,
+   "in": 12,
+   "speed": 0.7,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sat": 0.75
+  },
+  {
+   "t": 12.33,
+   "src": "clips/v04_semana_santa_cordoba_a_p2.mp4",
+   "xf": 0.45,
+   "in": 1,
+   "speed": 0.6,
+   "cx": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 15.42,
+   "src": "clips/v02_silencio_granada_b_p2.mp4",
+   "xf": 0.45,
+   "in": 8,
+   "speed": 0.7,
+   "gain": 1.5,
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "t": 18.97,
+   "src": "clips/v06_semana_santa_cordoba_c.mp4",
+   "xf": 0.45,
+   "in": 13,
+   "speed": 0.6,
+   "cx": 0.62,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 22.38,
+   "src": "clips/v05_semana_santa_cordoba_b_p1.mp4",
+   "xf": 0.45,
+   "in": 1,
+   "speed": 0.6,
+   "cx": 0.78,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 25.63,
+   "src": "clips/v13_catedral_mazatlan_c_p1.mp4",
+   "xf": 0.45,
+   "in": 3,
+   "look": "soft",
+   "gain": 0.72,
+   "speed": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": 29.07,
+   "src": "clips/v04_semana_santa_cordoba_a_p2.mp4",
+   "xf": 0.45,
+   "in": 0.2,
+   "speed": 0.4,
+   "cx": 0.62,
+   "zoom": [
+    1.0,
+    1.18
+   ]
+  }
+ ]
+}
