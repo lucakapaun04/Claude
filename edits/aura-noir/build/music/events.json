@@ -56,50 +56,7 @@
   18.0,
   30.0
  ],
- "voice": [
-  {
-   "id": "l1",
-   "text": "Zweitausend Jahre.",
-   "t0": 1.0,
-   "t1": 2.532
-  },
-  {
-   "id": "l2a",
-   "text": "Kaiser kamen.",
-   "t0": 3.55,
-   "t1": 4.498
-  },
-  {
-   "id": "l2b",
-   "text": "Reiche fielen.",
-   "t0": 5.05,
-   "t1": 6.152
-  },
-  {
-   "id": "l3",
-   "text": "Doch das Licht brennt noch immer.",
-   "t0": 7.0,
-   "t1": 8.782
-  },
-  {
-   "id": "l4a",
-   "text": "Nicht uns, Herr.",
-   "t0": 24.6,
-   "t1": 26.011
-  },
-  {
-   "id": "l4b",
-   "text": "Nicht uns.",
-   "t0": 26.6,
-   "t1": 27.545
-  },
-  {
-   "id": "l5",
-   "text": "Ad majorem Dei gloriam.",
-   "t0": 32.7,
-   "t1": 34.57
-  }
- ],
+ "voice": [],
  "sections": {
   "intro": [
    0.0,

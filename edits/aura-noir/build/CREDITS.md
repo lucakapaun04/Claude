@@ -4,4 +4,4 @@
 
 **Music:** original. The choir is synthesized (`standin_choir.py`), arranged by `music.py`. Wikimedia's media server blocked the Palestrina and chant recordings (HTTP 429), so they could not be downloaded.
 
-**Voice:** Piper TTS, German voice "thorsten" (de_DE-thorsten-high, CC0). The audio was processed by `voice.py`.
+**Voice:** none. The TTS narrator lines were removed at the user's request.

@@ -9,57 +9,7 @@
   "text": "ad maiorem dei gloriam.",
   "dur": 2.0
  },
- "subs": [
-  {
-   "text": "Zweitausend Jahre.",
-   "t0": 0.9,
-   "t1": 3.032,
-   "size": 0.042,
-   "y": 0.86
-  },
-  {
-   "text": "Kaiser kamen.",
-   "t0": 3.4499999999999997,
-   "t1": 4.998,
-   "size": 0.042,
-   "y": 0.86
-  },
-  {
-   "text": "Reiche fielen.",
-   "t0": 4.95,
-   "t1": 6.652,
-   "size": 0.042,
-   "y": 0.86
-  },
-  {
-   "text": "Doch das Licht brennt noch immer.",
-   "t0": 6.9,
-   "t1": 9.282,
-   "size": 0.042,
-   "y": 0.86
-  },
-  {
-   "text": "Nicht uns, Herr.",
-   "t0": 24.5,
-   "t1": 26.511,
-   "size": 0.042,
-   "y": 0.86
-  },
-  {
-   "text": "Nicht uns.",
-   "t0": 26.5,
-   "t1": 28.045,
-   "size": 0.042,
-   "y": 0.86
-  },
-  {
-   "text": "Ad maiorem Dei gloriam.",
-   "t0": 32.6,
-   "t1": 35.07,
-   "size": 0.042,
-   "y": 0.86
-  }
- ],
+ "subs": [],
  "shots": [
   {
    "src": "clips/s01.mp4",

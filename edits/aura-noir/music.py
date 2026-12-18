@@ -1,6 +1,6 @@
 """Aura Noir soundtrack: a real public-domain / CC0 choir recording layered with synthesised trailer parts.
 
-    python music.py [choir.flac] [chant.ogg] [voice_dir] [out_dir]
+    python music.py [choir.flac] [chant.ogg] [voice_dir|none] [out_dir]
 
   choir  polyphonic recording (default: Palestrina, Missa Papae Marcelli - Kyrie, CC0, Wikimedia Commons)
          -> spectral-freeze choir pads in the key of the piece, plus a slowed, reverberant excerpt
@@ -417,8 +417,9 @@ def main():
     B["sub"] += stereo(sub808([(bt(OUTRO), root, 4.5, False)])) * 0.8
 
     # ---- narrator
-    lines = json.load(open(os.path.join(vdir, "lines.json")))
-    for lid, t0 in cfg["voice_times"].items():
+    use_voice = vdir.lower() != "none"
+    lines = json.load(open(os.path.join(vdir, "lines.json"))) if use_voice else {}
+    for lid, t0 in (cfg["voice_times"].items() if use_voice else []):
         sr, v = wavfile.read(os.path.join(vdir, lid + ".wav"))
         v = v.astype(np.float64) / 32768
         if sr != SR:
