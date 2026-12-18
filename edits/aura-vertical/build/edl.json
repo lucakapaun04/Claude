@@ -1,0 +1,524 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 41.3,
+ "audio": "song.wav",
+ "punch": [
+  8.055,
+  17.402,
+  26.749,
+  36.096
+ ],
+ "flash": [
+  8.055,
+  26.749
+ ],
+ "pulse": [
+  8.639,
+  9.223,
+  9.807,
+  10.391,
+  10.976,
+  11.56,
+  12.144,
+  12.728,
+  13.312,
+  13.897,
+  14.481,
+  15.065,
+  15.649,
+  16.233,
+  16.818,
+  17.986,
+  18.57,
+  19.154,
+  19.739,
+  20.323,
+  20.907,
+  21.491,
+  22.075,
+  22.66,
+  23.244,
+  23.828,
+  24.412,
+  24.996,
+  25.581,
+  26.165,
+  27.333,
+  27.917,
+  28.502,
+  29.086,
+  29.67,
+  30.254,
+  30.838,
+  31.423,
+  32.007,
+  32.591,
+  33.175,
+  33.759,
+  34.344,
+  34.928,
+  35.512
+ ],
+ "caps": [
+  {
+   "t0": 0.7,
+   "t1": 6.9,
+   "text": "The definition of aura:",
+   "style": "header",
+   "y": 0.5,
+   "color": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "glow_amt": 0.15,
+   "glow": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t0": 12.728,
+   "t1": 13.312,
+   "text": "Two",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 13.312,
+   "t1": 13.897,
+   "text": "thousand",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 13.897,
+   "t1": 15.065,
+   "text": "years.",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 15.065,
+   "t1": 15.649,
+   "text": "Same",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 15.649,
+   "t1": 17.402,
+   "text": "light.",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 17.402,
+   "t1": 17.986,
+   "text": "The light",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 17.986,
+   "t1": 18.57,
+   "text": "shines",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 18.57,
+   "t1": 19.154,
+   "text": "in the",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 19.154,
+   "t1": 20.907,
+   "text": "darkness",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 22.075,
+   "t1": 23.244,
+   "text": "and the\ndarkness",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 23.244,
+   "t1": 24.412,
+   "text": "has not",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 24.412,
+   "t1": 26.749,
+   "text": "overcome it.",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 24.996,
+   "t1": 26.698999999999998,
+   "text": "John 1:5",
+   "style": "verse",
+   "y": 0.585
+  },
+  {
+   "t0": 31.423,
+   "t1": 32.591,
+   "text": "Always.",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 32.591,
+   "t1": 33.759,
+   "text": "Everywhere.",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 33.759,
+   "t1": 34.928,
+   "text": "By all.",
+   "style": "word",
+   "y": 0.5
+  },
+  {
+   "t0": 36.68,
+   "t1": 41.3,
+   "text": "For the greater\nglory of God.",
+   "style": "title",
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "clips/v10_lourdes_rosaire_1897_p1.mp4",
+   "in": 2,
+   "look": "bw",
+   "fit": "bars",
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": 3.089,
+   "src": "clips/v14_newsreel_1947_church_installation_a.mp4",
+   "in": 0.5,
+   "look": "bw",
+   "fit": "bars"
+  },
+  {
+   "t": 5.134,
+   "src": "clips/v02_silencio_granada_b_p1.mp4",
+   "in": 30,
+   "look": "bw",
+   "gain": 1.5,
+   "zoom": [
+    1.05,
+    1.12
+   ]
+  },
+  {
+   "t": 6.886,
+   "src": "clips/v01_silencio_granada_a_p2.mp4",
+   "in": 20,
+   "look": "bw",
+   "gain": 1.8,
+   "trans": "flicker",
+   "fx": [
+    "overexpose"
+   ],
+   "zoom": [
+    1.0,
+    1.25
+   ]
+  },
+  {
+   "t": 8.055,
+   "src": "clips/v05_semana_santa_cordoba_b_p1.mp4",
+   "in": 1,
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "cx": 0.78
+  },
+  {
+   "t": 9.223,
+   "src": "clips/v04_semana_santa_cordoba_a_p2.mp4",
+   "in": 1
+  },
+  {
+   "t": 10.391,
+   "src": "clips/v09_basilica_san_miguel.mp4",
+   "in": 10,
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "t": 11.56,
+   "src": "clips/v02_silencio_granada_b_p2.mp4",
+   "in": 8,
+   "gain": 1.5
+  },
+  {
+   "t": 12.728,
+   "src": "clips/v06_semana_santa_cordoba_c.mp4",
+   "in": 14,
+   "cx": 0.62
+  },
+  {
+   "t": 13.897,
+   "src": "clips/v05_semana_santa_cordoba_b_p2.mp4",
+   "in": 10,
+   "cx": 0.72
+  },
+  {
+   "t": 15.065,
+   "src": "clips/v04_semana_santa_cordoba_a_p2.mp4",
+   "in": 8,
+   "cx": 0.6,
+   "rgb": 1
+  },
+  {
+   "t": 16.233,
+   "src": "clips/v02_silencio_granada_b_p2.mp4",
+   "in": 18,
+   "gain": 1.4,
+   "zoom": [
+    1.15,
+    1.05
+   ]
+  },
+  {
+   "t": 17.402,
+   "src": "clips/v07_semana_santa_granada_p2.mp4",
+   "in": 2,
+   "speed": 0.7,
+   "rgb": 1
+  },
+  {
+   "t": 19.739,
+   "src": "clips/v11_catedral_mazatlan_a_p1.mp4",
+   "in": 6,
+   "look": "soft",
+   "speed": 0.8,
+   "cx": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": 22.075,
+   "src": "clips/v06_semana_santa_cordoba_c.mp4",
+   "in": 13,
+   "speed": 0.6,
+   "cx": 0.62
+  },
+  {
+   "t": 24.412,
+   "src": "clips/v09_basilica_san_miguel.mp4",
+   "in": 22,
+   "speed": 0.7,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "t": 26.749,
+   "src": "clips/v05_semana_santa_cordoba_b_p1.mp4",
+   "in": 17,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "cx": 0.82
+  },
+  {
+   "t": 27.333,
+   "src": "clips/v04_semana_santa_cordoba_a_p1.mp4",
+   "in": 14.2,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "cx": 0.92
+  },
+  {
+   "t": 27.917,
+   "src": "clips/v14_newsreel_1947_church_installation_b.mp4",
+   "in": 0.5,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 28.502,
+   "src": "clips/v02_silencio_granada_b_p1.mp4",
+   "in": 36,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "gain": 1.5
+  },
+  {
+   "t": 29.086,
+   "src": "clips/v09_basilica_san_miguel.mp4",
+   "in": 4,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 29.67,
+   "src": "clips/v13_catedral_mazatlan_c_p1.mp4",
+   "in": 3,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "look": "soft"
+  },
+  {
+   "t": 30.254,
+   "src": "clips/v06_semana_santa_cordoba_c.mp4",
+   "in": 22,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "cx": 0.6
+  },
+  {
+   "t": 30.838,
+   "src": "clips/v10_lourdes_rosaire_1897_p2.mp4",
+   "in": 6,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 31.423,
+   "src": "clips/v05_semana_santa_cordoba_b_p2.mp4",
+   "in": 21,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "rgb": 1,
+   "cx": 0.72
+  },
+  {
+   "t": 32.007,
+   "src": "clips/v07_semana_santa_granada_p1.mp4",
+   "in": 15,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 32.591,
+   "src": "clips/v04_semana_santa_cordoba_a_p2.mp4",
+   "in": 4,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "t": 33.175,
+   "src": "clips/v01_silencio_granada_a_p1.mp4",
+   "in": 30,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "gain": 1.9
+  },
+  {
+   "t": 33.759,
+   "src": "clips/v12_catedral_mazatlan_b.mp4",
+   "in": 5,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "look": "soft"
+  },
+  {
+   "t": 34.344,
+   "src": "clips/v14_newsreel_1947_church_installation_a.mp4",
+   "in": 9,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 34.928,
+   "src": "clips/v02_silencio_granada_b_p2.mp4",
+   "in": 12,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "gain": 1.5,
+   "rgb": 1
+  },
+  {
+   "t": 35.512,
+   "src": "clips/v06_semana_santa_cordoba_c.mp4",
+   "in": 16,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "fx": [
+    "shake"
+   ],
+   "cx": 0.62
+  },
+  {
+   "t": 36.096,
+   "src": "clips/v04_semana_santa_cordoba_a_p2.mp4",
+   "in": 0.5,
+   "speed": 0.45,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "trans": "white"
+  }
+ ]
+}

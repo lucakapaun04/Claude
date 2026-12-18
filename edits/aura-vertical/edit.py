@@ -225,7 +225,7 @@ class Vert(noir.Edit):
             y0 = int(self.H * c["y"] - h / 2)
             x0 = (self.W - w) // 2
             reg = x[y0:y0 + h, x0:x0 + w]
-            reg *= (1 - 0.6 * np.clip(sh * 1.8, 0, 1) * e)[..., None]
+            reg *= (1 - 0.75 * np.clip(sh * 2.2, 0, 1) * e)[..., None]
             reg += (glow * c["gamt"] * e)[..., None] * c["gcol"]
             reg += (a * e)[..., None] * (c["col"] - reg)
         return x
