@@ -12,7 +12,7 @@ EDL keys on top of aura-noir/edit.py:
 Per shot:
   look   "gold" (dark warm cinematic, default), "bw" (archival black and white), "soft" (lifted glow)
   fit    "fill" (crop to 9:16, default) or "bars" (full width with black bars, like a reposted landscape clip)
-  cx     horizontal crop centre 0..1 for landscape sources (default 0.5)
+  cx, cy crop position 0..1 (default 0.5);  fill  extra scale before cropping (e.g. 1.3 to cut off a burnt-in timecode)
   rgb    chromatic split on the cut;  ramp  speed ramp [start speed, end speed]
   xf     dissolve from the previous shot, in seconds
 """
@@ -32,7 +32,7 @@ import edit as noir  # noqa: E402
 FONTS = {
     "word": (os.path.join(HERE, "fonts", "anton-latin-400-normal.woff"), 0.062, 0.0),
     "header": (os.path.join(HERE, "fonts", "montserrat-latin-700-normal.woff"), 0.021, 0.02),
-    "verse": (os.path.join(HERE, "fonts", "cinzel-latin-700-normal.ttf"), 0.026, 0.12),
+    "verse": (os.path.join(HERE, "fonts", "cinzel-latin-700-normal.ttf"), 0.034, 0.1),
     "title": (os.path.join(HERE, "fonts", "cinzel-latin-700-normal.ttf"), 0.034, 0.14),
 }
 
@@ -67,12 +67,16 @@ class Vert(noir.Edit):
         if shot.get("fit") == "bars":
             vf = f"scale={W}:-2"
         else:
-            cx = shot.get("cx", 0.5)
-            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{cx}:(ih-{H})/2"
+            cx, cy, fs = shot.get("cx", 0.5), shot.get("cy", 0.5), shot.get("fill", 1.0)
+            vf = f"scale={int(W * fs)}:{int(H * fs)}:force_original_aspect_ratio=increase," \
+                 f"crop={W}:{H}:(iw-{W})*{cx}:(ih-{H})*{cy}"
         ramp = shot.get("ramp")
         need = n if not ramp else int(n * max(ramp) + 2)
         vf = f"setpts=PTS/{speed},fps={self.fps}," + vf
-        cmd = ["ffmpeg", "-nostdin", "-v", "error", "-ss", str(shot.get("in", 0)), "-i", src, "-vf", vf,
+        still = src.lower().endswith((".jpg", ".jpeg", ".png"))
+        inp = ["-loop", "1", "-framerate", str(self.fps), "-t", f"{need / self.fps + 0.5:.3f}", "-i", src] if still \
+            else ["-ss", str(shot.get("in", 0)), "-i", src]
+        cmd = ["ffmpeg", "-nostdin", "-v", "error", *inp, "-vf", vf,
                "-frames:v", str(need), "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
         raw = subprocess.run(cmd, capture_output=True, check=True).stdout
         if shot.get("fit") == "bars":
