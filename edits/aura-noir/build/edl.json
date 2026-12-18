@@ -1,0 +1,312 @@
+{
+ "width": 1620,
+ "height": 1080,
+ "fps": 24,
+ "music": "music/events.json",
+ "audio": "music/aura_noir_mix.wav",
+ "end": 35.0,
+ "endcard": {
+  "text": "ad maiorem dei gloriam.",
+  "dur": 2.0
+ },
+ "subs": [
+  {
+   "text": "Zweitausend Jahre.",
+   "t0": 0.9,
+   "t1": 3.032,
+   "size": 0.042,
+   "y": 0.86
+  },
+  {
+   "text": "Kaiser kamen.",
+   "t0": 3.4499999999999997,
+   "t1": 4.998,
+   "size": 0.042,
+   "y": 0.86
+  },
+  {
+   "text": "Reiche fielen.",
+   "t0": 4.95,
+   "t1": 6.652,
+   "size": 0.042,
+   "y": 0.86
+  },
+  {
+   "text": "Doch das Licht brennt noch immer.",
+   "t0": 6.9,
+   "t1": 9.282,
+   "size": 0.042,
+   "y": 0.86
+  },
+  {
+   "text": "Nicht uns, Herr.",
+   "t0": 24.5,
+   "t1": 26.511,
+   "size": 0.042,
+   "y": 0.86
+  },
+  {
+   "text": "Nicht uns.",
+   "t0": 26.5,
+   "t1": 28.045,
+   "size": 0.042,
+   "y": 0.86
+  },
+  {
+   "text": "Ad maiorem Dei gloriam.",
+   "t0": 32.6,
+   "t1": 35.07,
+   "size": 0.042,
+   "y": 0.86
+  }
+ ],
+ "shots": [
+  {
+   "src": "clips/s01.mp4",
+   "t": 0.0,
+   "speed": 0.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "trans": "black"
+  },
+  {
+   "src": "clips/s22.mp4",
+   "t": 3.0,
+   "speed": 0.33,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "fx": [
+    "dust"
+   ],
+   "keep": []
+  },
+  {
+   "src": "clips/s03.mp4",
+   "t": 4.5,
+   "speed": 0.8,
+   "fx": [
+    "ghost",
+    "dust"
+   ],
+   "keep": []
+  },
+  {
+   "src": "clips/s10.mp4",
+   "t": 6.0,
+   "speed": 0.66,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "keep": []
+  },
+  {
+   "src": "clips/s17.mp4",
+   "t": 7.0,
+   "speed": 0.55,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "keep": [
+    "lights"
+   ],
+   "trans": "white"
+  },
+  {
+   "src": "clips/s06.mp4",
+   "t": 9.0,
+   "speed": 0.6,
+   "keep": []
+  },
+  {
+   "src": "clips/s21.mp4",
+   "t": 9.75,
+   "keep": [
+    "glass",
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s05.mp4",
+   "t": 10.5,
+   "fx": [
+    "stutter",
+    "shake"
+   ],
+   "trans": "flicker"
+  },
+  {
+   "src": "clips/black.mp4",
+   "t": 11.25,
+   "keep": []
+  },
+  {
+   "src": "clips/s12.mp4",
+   "t": 12.0,
+   "keep": [
+    "lights",
+    "gold"
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "clips/s19.mp4",
+   "t": 13.5,
+   "speed": 0.75,
+   "keep": [
+    "lights",
+    "gold"
+   ],
+   "zoom": [
+    1.06,
+    1.0
+   ]
+  },
+  {
+   "src": "clips/s09.mp4",
+   "t": 15.0,
+   "speed": 0.75,
+   "keep": [
+    "lights"
+   ],
+   "keep_amt": 0.45
+  },
+  {
+   "src": "clips/s08.mp4",
+   "t": 16.5,
+   "speed": 0.78,
+   "keep": [
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s21.mp4",
+   "t": 18.0,
+   "speed": 0.6,
+   "keep": [
+    "glass",
+    "lights"
+   ],
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "src": "clips/s13.mp4",
+   "t": 19.5,
+   "speed": 0.78,
+   "keep": [
+    "red",
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s04.mp4",
+   "t": 21.0,
+   "keep": [
+    "lights"
+   ],
+   "fx": [
+    "leak"
+   ]
+  },
+  {
+   "src": "clips/s17.mp4",
+   "t": 22.5,
+   "in": 0.4,
+   "keep": [
+    "lights"
+   ]
+  },
+  {
+   "src": "clips/s24.mp4",
+   "t": 23.25,
+   "keep": [
+    "lights",
+    "gold"
+   ]
+  },
+  {
+   "src": "clips/s00.mp4",
+   "t": 24.0,
+   "keep": [
+    "lights"
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "clips/s20.mp4",
+   "t": 26.25,
+   "speed": 0.75,
+   "keep": [
+    "lights"
+   ],
+   "fx": [
+    "dust"
+   ],
+   "keep_amt": 0.45
+  },
+  {
+   "src": "clips/s23.mp4",
+   "t": 27.75,
+   "speed": 0.66,
+   "keep": [
+    "lights"
+   ],
+   "fx": [
+    "overexpose"
+   ]
+  },
+  {
+   "src": "clips/s18.mp4",
+   "t": 28.5,
+   "speed": 0.75,
+   "keep": [
+    "lights"
+   ],
+   "fx": [
+    "leak"
+   ]
+  },
+  {
+   "src": "clips/s24.mp4",
+   "t": 30.0,
+   "speed": 0.95,
+   "keep": [
+    "lights",
+    "gold"
+   ],
+   "trans": "white"
+  },
+  {
+   "src": "clips/s12.mp4",
+   "t": 32.5,
+   "in": 0.3,
+   "speed": 0.55,
+   "keep": [
+    "lights",
+    "gold"
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  }
+ ],
+ "_comment": "Fallback build: Commons media downloads were rate-limited (HTTP 429), so the shots are re-cut from edits/aura-cinematic/build/aura_cinematic_silent.mp4 (clips/sNN = shot NN of that edit) and the choir is the synthesized stand-in from standin_choir.py."
+}
