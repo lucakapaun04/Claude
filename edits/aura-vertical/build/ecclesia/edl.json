@@ -1,0 +1,1041 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 38.494,
+ "audio": "phonk.wav",
+ "pulse": [
+  7.0588235294117645,
+  7.830882352941176,
+  8.161764705882353,
+  8.823529411764707,
+  9.154411764705882,
+  9.926470588235295,
+  10.588235294117647,
+  11.360294117647058,
+  11.691176470588236,
+  12.352941176470587,
+  12.683823529411763,
+  13.455882352941176,
+  14.117647058823529,
+  14.88970588235294,
+  15.220588235294118,
+  15.882352941176471,
+  16.21323529411765,
+  16.985294117647058,
+  17.647058823529413,
+  18.419117647058826,
+  18.75,
+  19.41176470588235,
+  19.74264705882353,
+  20.51470588235294,
+  24.705882352941174,
+  25.477941176470587,
+  25.80882352941176,
+  26.249999999999996,
+  26.470588235294116,
+  26.801470588235293,
+  27.573529411764703,
+  27.90441176470588,
+  28.235294117647058,
+  29.00735294117647,
+  29.338235294117645,
+  29.77941176470588,
+  30.0,
+  30.330882352941178,
+  31.102941176470587,
+  31.433823529411764,
+  31.764705882352942,
+  32.536764705882355,
+  32.86764705882353,
+  33.30882352941177,
+  33.529411764705884,
+  33.86029411764706,
+  34.63235294117647,
+  34.96323529411765
+ ],
+ "punch": [
+  7.9411764705882355,
+  9.705882352941178,
+  11.470588235294118,
+  13.235294117647058,
+  15.0,
+  16.764705882352942,
+  18.529411764705884,
+  20.294117647058822,
+  25.588235294117645,
+  27.352941176470587,
+  29.11764705882353,
+  30.88235294117647,
+  32.64705882352941,
+  34.411764705882355,
+  7.0588235294117645,
+  24.705882352941174,
+  35.294117647058826
+ ],
+ "flash": [
+  7.0588235294117645,
+  24.705882352941174,
+  35.294117647058826
+ ],
+ "caps": [
+  {
+   "t0": 0.0882,
+   "t1": 0.8824,
+   "text": "Empires",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.07
+  },
+  {
+   "t0": 0.8824,
+   "t1": 1.7647,
+   "text": "fell.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.07
+  },
+  {
+   "t0": 1.7647,
+   "t1": 2.6471,
+   "text": "Kings",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.07
+  },
+  {
+   "t0": 2.6471,
+   "t1": 3.5294,
+   "text": "died.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.07
+  },
+  {
+   "t0": 3.5294,
+   "t1": 4.4118,
+   "text": "Ideologies",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.07
+  },
+  {
+   "t0": 4.4118,
+   "t1": 5.7353,
+   "text": "came and went.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.06
+  },
+  {
+   "t0": 14.1176,
+   "t1": 15.0,
+   "text": "Persecuted.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.065
+  },
+  {
+   "t0": 15.8824,
+   "t1": 16.7647,
+   "text": "Mocked.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.065
+  },
+  {
+   "t0": 17.6471,
+   "t1": 18.5294,
+   "text": "Betrayed.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.065
+  },
+  {
+   "t0": 19.4118,
+   "t1": 20.2941,
+   "text": "Still",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.08
+  },
+  {
+   "t0": 20.2941,
+   "t1": 21.1765,
+   "text": "standing.",
+   "style": "word",
+   "y": 0.5,
+   "size": 0.08
+  },
+  {
+   "t0": 21.3971,
+   "t1": 22.9412,
+   "text": "The gates of hell",
+   "style": "title",
+   "y": 0.5,
+   "size": 0.045
+  },
+  {
+   "t0": 22.9412,
+   "t1": 24.7059,
+   "text": "shall not prevail.",
+   "style": "title",
+   "y": 0.5,
+   "size": 0.045
+  },
+  {
+   "t0": 23.3824,
+   "t1": 24.6559,
+   "text": "Matthew 16:18",
+   "style": "verse",
+   "y": 0.545,
+   "size": 0.024,
+   "pop": false,
+   "color": [
+    0.85,
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "t0": 35.5941,
+   "t1": 38.194,
+   "text": "She is\nstill here.",
+   "style": "title",
+   "y": 0.5,
+   "size": 0.05
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "in": 0.2,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 0.8824,
+   "src": "a2/v_pope_square_1944_a.mp4",
+   "in": 12,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw",
+   "fill": 1.35,
+   "cy": 0.15
+  },
+  {
+   "t": 1.7647,
+   "src": "a2/v_pius12_vatican_1946_b.mp4",
+   "in": 1,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 2.6471,
+   "src": "a2/v_pope_square_1944_b.mp4",
+   "in": 1,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw",
+   "fill": 1.35,
+   "cy": 0.15
+  },
+  {
+   "t": 3.5294,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "in": 4.5,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 4.4118,
+   "src": "pt/p_rubens_lamentation.jpg",
+   "in": 0,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 5.2941,
+   "src": "a2/v_baptism_homemovie_b.mp4",
+   "in": 0.3,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "look": "bw"
+  },
+  {
+   "t": 6.1765,
+   "src": "a2/v_candles_b.mp4",
+   "in": 1.0,
+   "look": "bw",
+   "gain": 1.2,
+   "trans": "flicker"
+  },
+  {
+   "t": 6.3971,
+   "src": "a2/v_candles_c.mp4",
+   "in": 2.4,
+   "look": "bw",
+   "gain": 1.2,
+   "trans": null
+  },
+  {
+   "t": 6.6176,
+   "src": "a2/v_candles_a.mp4",
+   "in": 3.5,
+   "look": "bw",
+   "gain": 1.2,
+   "trans": null
+  },
+  {
+   "t": 6.8382,
+   "src": "a2/v_candles_d.mp4",
+   "in": 1.2,
+   "look": "bw",
+   "gain": 1.2,
+   "trans": null
+  },
+  {
+   "t": 7.0588,
+   "src": "a2/v_latin_mass_altar_2009_b.mp4",
+   "in": 2,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 1,
+   "fx": [
+    "shake"
+   ],
+   "trans": "white"
+  },
+  {
+   "t": 7.5,
+   "src": "pt/p_elgreco_virgin_of_charity.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cy": 0.35,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 7.9412,
+   "src": "a2/v_pope_francis_blessing_2015_a.mp4",
+   "in": 3,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cx": 0.45,
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 8.3824,
+   "src": "a2/v_bible_candles_a.mp4",
+   "in": 2,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cx": 0.55,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 8.8235,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "in": 9,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "look": "bw",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 9.2647,
+   "src": "pt/p_murillo_madonna_child_a.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 9.7059,
+   "src": "a2/v_latin_mass_lent_2011_a.mp4",
+   "in": 2,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 10.1471,
+   "src": "a2/v_candles_c.mp4",
+   "in": 2.4,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 1.2,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 10.5882,
+   "src": "pt/p_titian_madonna_child.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 11.4706,
+   "src": "a2/v_pope_square_1944_b.mp4",
+   "in": 2,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "bw",
+   "fill": 1.35,
+   "cy": 0.15,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 12.3529,
+   "src": "a2/v_latin_mass_altar_2009_a.mp4",
+   "in": 4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 13.2353,
+   "src": "pt/p_raphael_madonna_goldfinch.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cy": 0.3,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 14.1176,
+   "src": "a2/v_latin_mass_lent_2011_b.mp4",
+   "in": 4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 15.0,
+   "src": "pt/p_goya_holy_family.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "gain": 1.5,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 15.8824,
+   "src": "a2/v_pius12_vatican_1946_b.mp4",
+   "in": 5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "look": "bw",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 16.7647,
+   "src": "pt/p_murillo_annunciation.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 17.6471,
+   "src": "a2/v_candles_d.mp4",
+   "in": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "look": "gold",
+   "sat": 1.0,
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 18.5294,
+   "src": "pt/p_memling_nativity.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cy": 0.6,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 19.4118,
+   "src": "pt/p_elgreco_annunciation.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 19.8529,
+   "src": "a2/v_latin_mass_altar_2009_b.mp4",
+   "in": 10,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "fit": "bars",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 20.2941,
+   "src": "pt/p_elgreco_virgin_of_charity.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cy": 0.35,
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 20.7353,
+   "src": "a2/v_pope_francis_blessing_2015_a.mp4",
+   "in": 13,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cx": 0.45,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 21.1765,
+   "src": "pt/p_elgreco_virgin_of_charity.jpg",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "cy": 0.3,
+   "trans": "black"
+  },
+  {
+   "t": 22.9412,
+   "src": "a2/v_bible_candles_a.mp4",
+   "in": 12,
+   "cx": 0.5,
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "speed": 0.6
+  },
+  {
+   "t": 24.7059,
+   "src": "a2/v_bible_candles_a.mp4",
+   "in": 9,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cx": 0.55,
+   "rgb": 0,
+   "fx": [
+    "shake"
+   ],
+   "trans": "white"
+  },
+  {
+   "t": 25.1471,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "in": 22,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "bw",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 25.5882,
+   "src": "pt/p_murillo_madonna_child_a.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 26.0294,
+   "src": "a2/v_latin_mass_lent_2011_a.mp4",
+   "in": 8,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "fit": "bars",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 26.25,
+   "src": "a2/v_candles_c.mp4",
+   "in": 0.8,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 1.2,
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "t": 26.4706,
+   "src": "pt/p_titian_madonna_child.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "rgb": 1,
+   "fx": [
+    "shake"
+   ],
+   "trans": null
+  },
+  {
+   "t": 26.9118,
+   "src": "a2/v_pope_square_1944_b.mp4",
+   "in": 14,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "look": "bw",
+   "fill": 1.35,
+   "cy": 0.15,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 27.3529,
+   "src": "a2/v_latin_mass_altar_2009_a.mp4",
+   "in": 12,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "fit": "bars",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 27.7941,
+   "src": "pt/p_raphael_madonna_goldfinch.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cy": 0.3,
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 28.0147,
+   "src": "a2/v_latin_mass_lent_2011_b.mp4",
+   "in": 12,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "fit": "bars",
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "t": 28.2353,
+   "src": "pt/p_goya_holy_family.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "gain": 1.5,
+   "rgb": 0,
+   "fx": [
+    "shake"
+   ],
+   "trans": null
+  },
+  {
+   "t": 28.6765,
+   "src": "a2/v_pius12_vatican_1946_b.mp4",
+   "in": 8,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "bw",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 29.1176,
+   "src": "pt/p_murillo_annunciation.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 29.5588,
+   "src": "a2/v_candles_d.mp4",
+   "in": 0.4,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "gold",
+   "sat": 1.0,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 29.7794,
+   "src": "pt/p_memling_nativity.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cy": 0.6,
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "t": 30.0,
+   "src": "pt/p_elgreco_annunciation.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "rgb": 0,
+   "fx": [
+    "shake"
+   ],
+   "trans": null
+  },
+  {
+   "t": 30.4412,
+   "src": "a2/v_latin_mass_altar_2009_b.mp4",
+   "in": 14,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 30.8824,
+   "src": "pt/p_elgreco_virgin_of_charity.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cy": 0.35,
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 31.3235,
+   "src": "a2/v_pope_francis_blessing_2015_a.mp4",
+   "in": 26,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cx": 0.45,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 31.5441,
+   "src": "a2/v_bible_candles_a.mp4",
+   "in": 15,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cx": 0.55,
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "t": 31.7647,
+   "src": "a2/v_pius12_vatican_1946_a.mp4",
+   "in": 27,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "look": "bw",
+   "rgb": 1,
+   "fx": [
+    "shake"
+   ],
+   "trans": null
+  },
+  {
+   "t": 32.2059,
+   "src": "pt/p_murillo_madonna_child_a.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 32.6471,
+   "src": "a2/v_latin_mass_lent_2011_a.mp4",
+   "in": 14,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 33.0882,
+   "src": "a2/v_candles_c.mp4",
+   "in": 2.4,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "gold",
+   "sat": 1.0,
+   "gain": 1.2,
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 33.3088,
+   "src": "pt/p_titian_madonna_child.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "t": 33.5294,
+   "src": "a2/v_pope_square_1944_b.mp4",
+   "in": 2,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "look": "bw",
+   "fill": 1.35,
+   "cy": 0.15,
+   "rgb": 0,
+   "fx": [
+    "shake"
+   ],
+   "trans": null
+  },
+  {
+   "t": 33.9706,
+   "src": "a2/v_latin_mass_altar_2009_a.mp4",
+   "in": 4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 1,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 34.4118,
+   "src": "pt/p_raphael_madonna_goldfinch.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "cy": 0.3,
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 34.8529,
+   "src": "a2/v_latin_mass_lent_2011_b.mp4",
+   "in": 4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "bars",
+   "rgb": 0,
+   "fx": [],
+   "trans": null
+  },
+  {
+   "t": 35.0735,
+   "src": "pt/p_goya_holy_family.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "gain": 1.5,
+   "fx": [
+    "stutter"
+   ]
+  },
+  {
+   "t": 35.2941,
+   "src": "pt/p_murillo_madonna_child_a.jpg",
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "trans": "white"
+  }
+ ]
+}

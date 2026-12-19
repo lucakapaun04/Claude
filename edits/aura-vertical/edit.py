@@ -185,6 +185,8 @@ class Vert(noir.Edit):
         nx = int(shot.get("xf", 0) * self.fps)
         last = None
         for k, fr in enumerate(super().shot_frames(shot)):
+            if shot.get("fit") == "bars" and shot.get("trans") == "white":
+                fr = fr * (fr.max(axis=2, keepdims=True) > 0.02)
             if k < nx and getattr(self, "_last_out", None) is not None:
                 a = (k + 1) / (nx + 1)
                 a = a * a * (3 - 2 * a)
@@ -202,6 +204,10 @@ class Vert(noir.Edit):
         text = c["text"].upper() if style in ("word", "header", "title") else c["text"]
         lines = text.split("\n")
         lw = [sum(f.getlength(ch) for ch in ln) + size * track * (len(ln) - 1) for ln in lines]
+        if max(lw) > self.W * 0.88:      # shrink to fit the frame width
+            size = int(size * self.W * 0.88 / max(lw))
+            f = ImageFont.truetype(path, size)
+            lw = [sum(f.getlength(ch) for ch in ln) + size * track * (len(ln) - 1) for ln in lines]
         lh = int(size * (1.15 if style == "word" else 1.45))
         pad = int(size * 0.6)
         Wl = int(min(self.W, max(lw) + 2 * pad))
