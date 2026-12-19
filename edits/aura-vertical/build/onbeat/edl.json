@@ -1,0 +1,587 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 17.05,
+ "audio": "song.wav",
+ "pulse": [
+  0.773,
+  1.037,
+  1.291,
+  1.805,
+  2.013,
+  2.32,
+  2.563,
+  2.829,
+  3.045,
+  3.349,
+  3.557,
+  3.859,
+  4.093,
+  4.365,
+  4.568,
+  4.893,
+  5.107,
+  5.357,
+  5.56,
+  5.909,
+  6.144,
+  6.381,
+  8.456,
+  8.728,
+  9.189,
+  9.483,
+  9.709,
+  10.112,
+  10.64,
+  11.192,
+  11.675,
+  12.16,
+  12.701,
+  13.056,
+  13.272,
+  13.669,
+  14.08,
+  14.293,
+  14.563,
+  14.763,
+  14.963,
+  15.235,
+  15.539,
+  15.741,
+  15.984,
+  16.291
+ ],
+ "punch": [
+  3.325,
+  5.347,
+  6.413,
+  7.955,
+  8.181,
+  8.984,
+  12.248,
+  13.037,
+  13.28,
+  14.813,
+  15.075,
+  15.589,
+  15.845,
+  8.456
+ ],
+ "flash": [
+  8.456
+ ],
+ "caps": [
+  {
+   "t0": 0.8,
+   "t1": 1.8,
+   "text": "They call it",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 1.8,
+   "t1": 3.3,
+   "text": "old-fashioned.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 6.463,
+   "t1": 8.456,
+   "text": "We call it",
+   "style": "title",
+   "size": 0.045,
+   "pop": false,
+   "y": 0.5
+  },
+  {
+   "t0": 8.456,
+   "t1": 10.1,
+   "text": "eternal.",
+   "style": "word",
+   "size": 0.1,
+   "y": 0.5
+  },
+  {
+   "t0": 15.984,
+   "t1": 17.05,
+   "text": "Always the same.",
+   "style": "title",
+   "size": 0.042,
+   "pop": false,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_head_christ_a.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.773,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_dore_head_christ_thorns.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.291,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_moses_tablets.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.805,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_kramskoy_moses_prayer.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 2.32,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_jeremiah.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 2.829,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_dore_falling_cross.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 3.325,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_titian_ecce_homo.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1
+  },
+  {
+   "t": 3.859,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_storm_galilee.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.365,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_elgreco_christ_cross_donors.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.893,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_dore_darkness_crucifixion.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 5.56,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_sacrifice_isaac.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.144,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_murillo_ecce_homo.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.413,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_kramskoy_christ_desert.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.955,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_dore_agony_garden.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 8.456,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_raphael_transfiguration.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1
+  },
+  {
+   "t": 8.984,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rubens_risen_christ.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1
+  },
+  {
+   "t": 9.483,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_murillo_immaculate_conception.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.112,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_head_christ_b.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.64,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_vandyck_crucifixion.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.192,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_murillo_francis_embracing_christ.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.675,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_vasnetsov_virgin_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.16,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_prodigal_son.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.701,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_dore_pentecost.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.037,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_vandyck_st_peter.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1
+  },
+  {
+   "t": 13.28,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_jacob_angel.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1
+  },
+  {
+   "t": 13.669,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_delacroix_christ_cross.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "t": 14.08,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_dore_last_judgment.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": []
+  },
+  {
+   "t": 14.563,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_murillo_st_francis_prayer.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "t": 14.813,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_simeon_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1
+  },
+  {
+   "t": 15.075,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_vasnetsov_crucifixion.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1
+  },
+  {
+   "t": 15.539,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_kiprensky_madonna_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": []
+  },
+  {
+   "t": 15.984,
+   "src": "/home/user/Claude/sources/hf_paintings2/p_rembrandt_head_christ_a.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}
