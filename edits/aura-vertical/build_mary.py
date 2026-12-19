@@ -17,7 +17,7 @@ D1, B0, Q, D2, S2, LAST = 4.107, 7.149, 11.52, 15.372, 18.947, 22.617
 fixed = {0.0: p("murillo_virgin_child_closeup"), D1: p("raphael_sistine_madonna", fill=1.35, cy=0.3),
          B0: p("murillo_immaculate_escorial"), Q: p("veronese_coronation_virgin"),
          D2: p("titian_assunta", fill=1.5, cy=0.2), S2: p("perugino_virgin_head"), LAST: p("raphael_sistine_madonna")}
-fast = [p("raphael_tempi_madonna"), p("raphael_madonna_granduca"), p("leonardo_litta_madonna"), p("durer_haller_madonna"),
+fast = [p("raphael_tempi_madonna"), p("raphael_madonna_granduca"), p("murillo_immaculate_escorial", fill=1.7, cy=0.12), p("durer_haller_madonna"),
         p("memling_madonna_apple"), p("cranach_madonna_grapes"), p("fraangelico_madonna_child"), p("fraangelico_virgin_annunciate"),
         p("durer_virgin_praying"), p("jordaens_holy_family_candlelight"), p("vandyck_virgin_st_anthony"),
         p("rembrandt_holy_family_angels"), p("murillo_virgin_child_closeup", fill=1.5, cy=0.3), p("leonardo_virgin_of_rocks"),
@@ -28,7 +28,7 @@ slow = [p("rubens_immaculate_conception"), p("titian_assunta"), p("perugino_assu
 ann = [p("goya_annunciation"), p("memling_annunciation"), p("titian_annunciation"), p("dore_annunciation"),
        p("rossetti_ecce_ancilla", gain=0.8), p("fraangelico_virgin_annunciate", fill=1.5, cy=0.3), p("goya_annunciation", fill=1.6, cy=0.75)]
 sorrow = [p("durer_mater_dolorosa"), p("murillo_mater_dolorosa"), p("titian_mater_dolorosa"), p("durer_virgin_praying", fill=1.4, cy=0.2),
-          p("titian_mater_dolorosa", fill=1.5, cy=0.2), p("murillo_mater_dolorosa", fill=1.5, cy=0.2), p("leonardo_litta_madonna", fill=1.5, cy=0.3),
+          p("titian_mater_dolorosa", fill=1.5, cy=0.2), p("murillo_mater_dolorosa", fill=1.5, cy=0.2), p("durer_mater_dolorosa", fill=1.6, cy=0.08),
           p("raphael_madonna_granduca", fill=1.5, cy=0.25)]
 count = {}
 
