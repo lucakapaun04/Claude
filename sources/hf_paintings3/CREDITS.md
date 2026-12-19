@@ -44,3 +44,34 @@ Source dataset: [`huggan/wikiart`](https://huggingface.co/datasets/huggan/wikiar
 | passion | `passion/p_murillo_christ_gethsemane.jpg` | Bartolomé Esteban Murillo | Christ in the Garden of Gethsemane (angel with chalice) (identified) | c. 1665–80 | public domain (artist d. 1682) | shard 19, row 171 |
 | passion | `passion/p_tintoretto_christ_before_pilate.jpg` | Tintoretto | Christ before Pilate (Scuola Grande di San Rocco) (identified) | 1566–67 | public domain (artist d. 1594) | shard 26, row 1027 |
 | passion | `passion/p_raphael_risen_christ_blessing.jpg` | Raphael | The Resurrected Christ Blessing (Brescia) (identified) | c. 1502–05 | public domain (artist d. 1520) | shard 34, row 176 |
+| mary | `mary/p_durer_virgin_praying.jpg` | Albrecht Dürer | The Virgin Mary in Prayer (Berlin) (identified) | 1518 | public domain (artist d. 1528) | shard 4, row 156 |
+| mary | `mary/p_durer_mater_dolorosa.jpg` | Albrecht Dürer | Mater Dolorosa (Seven Sorrows altarpiece centre panel, Munich) (identified) | c. 1495–98 | public domain (artist d. 1528) | shard 15, row 1069 |
+| mary | `mary/p_durer_haller_madonna.jpg` | Albrecht Dürer | Virgin and Child (Haller Madonna) (identified) | c. 1496–99 | public domain (artist d. 1528) | shard 0, row 691 |
+| mary | `mary/p_dore_annunciation.jpg` | Gustave Doré | The Annunciation (Doré Bible engraving) (identified) | 1866 | public domain (artist d. 1883) | shard 0, row 574 |
+| mary | `mary/p_dore_woman_clothed_sun.jpg` | Gustave Doré | The Crowned Virgin: A Vision of John (Woman Clothed with the Sun; Doré Bible engraving) (identified) | 1866 | public domain (artist d. 1883) | shard 13, row 508 |
+| mary | `mary/p_rembrandt_holy_family_angels.jpg` | Rembrandt van Rijn | The Holy Family with Angels (Hermitage) (identified) | 1645 | public domain (artist d. 1669) | shard 15, row 663 |
+| mary | `mary/p_vandyck_virgin_st_anthony.jpg` | Anthony van Dyck | The Virgin and Child with St Anthony of Padua (identified) | c. 1630s | public domain (artist d. 1641) | shard 29, row 1111 |
+| mary | `mary/p_murillo_mater_dolorosa.jpg` | Bartolomé Esteban Murillo | Mater Dolorosa (Virgin of Sorrows, looking up) (identified) | c. 1660s | public domain (artist d. 1682) | shard 20, row 577 |
+| mary | `mary/p_murillo_immaculate_escorial.jpg` | Bartolomé Esteban Murillo | The Immaculate Conception (Immaculate of El Escorial) (identified) | c. 1660–65 | public domain (artist d. 1682) | shard 29, row 120 |
+| mary | `mary/p_murillo_virgin_child_closeup.jpg` | Bartolomé Esteban Murillo | Virgin and Child (close half-length; detail) (identified) | unknown | public domain (artist d. 1682) | shard 42, row 915 |
+| mary | `mary/p_fraangelico_virgin_annunciate.jpg` | Fra Angelico | The Virgin Annunciate (detail of an Annunciation, gold ground) (identified) | c. 1430s | public domain (artist d. 1455) | shard 23, row 728 |
+| mary | `mary/p_fraangelico_madonna_child.jpg` | Fra Angelico | Madonna and Child (blue mantle, gold ground) (identified); arch corners filled | c. 1430s | public domain (artist d. 1455) | shard 50, row 371 |
+| mary | `mary/p_goya_annunciation.jpg` | Francisco Goya | The Annunciation (identified) | 1785 | public domain (artist d. 1828) | shard 20, row 608 |
+| mary | `mary/p_memling_madonna_apple.jpg` | Hans Memling | Virgin and Child with an Apple (Diptych of Maarten van Nieuwenhove) (identified) | 1487 | public domain (artist d. 1494) | shard 20, row 762 |
+| mary | `mary/p_memling_annunciation.jpg` | Hans Memling | The Annunciation (Lehman Collection) (identified) | c. 1480–89 | public domain (artist d. 1494) | shard 21, row 324 |
+| mary | `mary/p_leonardo_litta_madonna.jpg` | Leonardo da Vinci | Madonna Litta (attributed) (identified) | c. 1490 | public domain (artist d. 1519) | shard 20, row 980 |
+| mary | `mary/p_leonardo_virgin_of_rocks.jpg` | Leonardo da Vinci | The Virgin of the Rocks (Louvre) (identified); arch corners filled | 1483–86 | public domain (artist d. 1519) | shard 19, row 72 |
+| mary | `mary/p_cranach_madonna_grapes.jpg` | Lucas Cranach the Elder | Madonna and Child with a Bunch of Grapes (identified) | c. 1509–10 | public domain (artist d. 1553) | shard 21, row 605 |
+| mary | `mary/p_veronese_coronation_virgin.jpg` | Paolo Veronese | The Coronation of the Virgin (identified) | c. 1586 | public domain (artist d. 1588) | shard 17, row 376 |
+| mary | `mary/p_rubens_madonna_vallicella.jpg` | Peter Paul Rubens | Madonna della Vallicella adored by angels (Chiesa Nuova, Rome) (identified) | 1608 | public domain (artist d. 1640) | shard 22, row 520 |
+| mary | `mary/p_rubens_immaculate_conception.jpg` | Peter Paul Rubens | The Immaculate Conception (Prado) (identified) | 1628–29 | public domain (artist d. 1640) | shard 49, row 293 |
+| mary | `mary/p_perugino_virgin_head.jpg` | Pietro Perugino | Head of the mourning Virgin (detail of a Lamentation/Crucifixion) (identified) | unknown | public domain (artist d. 1523) | shard 29, row 808 |
+| mary | `mary/p_perugino_assumption.jpg` | Pietro Perugino | The Assumption of the Virgin (Vallombrosa altarpiece) (identified) | 1500 | public domain (artist d. 1523) | shard 22, row 588 |
+| mary | `mary/p_raphael_sistine_madonna.jpg` | Raphael | The Sistine Madonna (identified) | 1512–13 | public domain (artist d. 1520) | shard 36, row 524 |
+| mary | `mary/p_raphael_madonna_granduca.jpg` | Raphael | Madonna del Granduca (identified) | c. 1505 | public domain (artist d. 1520) | shard 19, row 402 |
+| mary | `mary/p_raphael_tempi_madonna.jpg` | Raphael | The Tempi Madonna (identified) | 1508 | public domain (artist d. 1520) | shard 32, row 221 |
+| mary | `mary/p_titian_assunta.jpg` | Titian | Assumption of the Virgin (Assunta, Frari, Venice) (identified); arch corners filled | 1516–18 | public domain (artist d. 1576) | shard 18, row 863 |
+| mary | `mary/p_titian_mater_dolorosa.jpg` | Titian | Mater Dolorosa with Raised Hands (Prado) (identified) | 1554 | public domain (artist d. 1576) | shard 45, row 636 |
+| mary | `mary/p_titian_annunciation.jpg` | Titian | The Annunciation (San Salvador, Venice) (identified) | c. 1563–65 | public domain (artist d. 1576) | shard 37, row 638 |
+| mary | `mary/p_rossetti_ecce_ancilla.jpg` | Dante Gabriel Rossetti | Ecce Ancilla Domini! (The Annunciation) (identified) | 1849–50 | public domain (artist d. 1882) | shard 50, row 468 |
+| mary | `mary/p_jordaens_holy_family_candlelight.jpg` | Jacob Jordaens | The Holy Family by Candlelight (Virgin with sleeping Child) (identified) | unknown | public domain (artist d. 1678) | shard 33, row 1078 |
