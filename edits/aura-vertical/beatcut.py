@@ -1,0 +1,66 @@
+"""Shared EDL builder for the on-beat painting edits (generalized from build_onbeat.py).
+
+Every cut sits on a detected kick or snare from the song's hit map. All shots are full-frame 9:16
+paintings in the same warm "gold" grade.
+
+    from beatcut import build
+    build(out_dir, imgs, hits, end, plan=[(t0, t1, gap), ...], fixed=[...], slow=[...], drops=[...], caps=[...])
+
+imgs   list (cycled) or a function (cut time, shot index) -> image path
+plan   sections where cuts are picked greedily from the hits, at least `gap` seconds apart
+fixed  extra cut times (e.g. the start of a break); slow: cut times that get a slow push-in instead of a punch
+drops  cut times that get a white flash, shake, RGB split and zoom-blur
+"""
+import json
+import os
+
+
+def pick(hits, t0, t1, gap):
+    cuts, last = [], -9
+    for t in sorted(hits):
+        if t0 <= t < t1 and t - last >= gap:
+            cuts.append(t)
+            last = t
+    return cuts
+
+
+def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quiet=(), shake_after=None,
+          sat=0.95, audio="song.wav", extra=None):
+    kicks, snares = hits["kicks"], hits["snares"]
+    allhits = sorted(set(kicks) | set(snares))
+    cuts = [0.0] + list(fixed) + list(slow) + list(drops)
+    for t0, t1, gap in plan:
+        cuts += pick(allhits, t0, t1, gap)
+    cuts = sorted(set(round(c, 3) for c in cuts if c < end - 0.15))
+    keep = []
+    for c in cuts:                      # drop a cut if the next one comes too soon (keep the fixed ones)
+        keep.append(c)
+    cuts = [c for i, c in enumerate(keep) if i + 1 == len(keep) or keep[i + 1] - c >= 0.2
+            or c in slow or c in drops or c in fixed]
+    slow, drops = set(round(x, 3) for x in slow) | {0.0}, set(round(x, 3) for x in drops)
+    shots = []
+    for i, t in enumerate(cuts):
+        src = imgs(t, i) if callable(imgs) else imgs[i % len(imgs)]
+        isslow = t in slow
+        z = [1.0, 1.14] if isslow else ([1.16, 1.04] if i % 2 else [1.04, 1.14])
+        p = [0.0, 0.0] if isslow else ([-0.03, 0.03] if i % 3 == 0 else [0.03, -0.03] if i % 3 == 1 else [0, 0])
+        s = {"t": t, "src": src, "zoom": z, "pan": p, "look": "gold", "sat": sat}
+        if t in drops:
+            s.update(trans="white", fx=["shake"], rgb=1, zb=0.12)
+        elif not isslow and t in snares:
+            s.update(rgb=1, zb=0.06)
+        elif not isslow and shake_after is not None and t >= shake_after:
+            s.update(fx=["shake"] if i % 2 else [], zb=0.04)
+        if extra and src in extra:
+            s.update(extra[src])
+        shots.append(s)
+    caps = [dict(c) for c in caps]
+    for c in caps:
+        c.setdefault("y", 0.5)
+    inq = lambda t: any(a <= t < b for a, b in quiet)
+    edl = {"width": 1080, "height": 1920, "fps": 30, "end": end, "audio": audio,
+           "pulse": [k for k in kicks if not inq(k) and k < end], "punch": [s for s in snares if s < end] + sorted(drops),
+           "flash": sorted(drops), "caps": caps, "shots": shots}
+    json.dump(edl, open(os.path.join(out, "edl.json"), "w"), indent=1)
+    print(len(shots), "shots,", len(set(s["src"] for s in shots)), "images")
+    return edl
