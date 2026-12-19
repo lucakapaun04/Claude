@@ -75,3 +75,34 @@ Source dataset: [`huggan/wikiart`](https://huggingface.co/datasets/huggan/wikiar
 | mary | `mary/p_titian_annunciation.jpg` | Titian | The Annunciation (San Salvador, Venice) (identified) | c. 1563–65 | public domain (artist d. 1576) | shard 37, row 638 |
 | mary | `mary/p_rossetti_ecce_ancilla.jpg` | Dante Gabriel Rossetti | Ecce Ancilla Domini! (The Annunciation) (identified) | 1849–50 | public domain (artist d. 1882) | shard 50, row 468 |
 | mary | `mary/p_jordaens_holy_family_candlelight.jpg` | Jacob Jordaens | The Holy Family by Candlelight (Virgin with sleeping Child) (identified) | unknown | public domain (artist d. 1678) | shard 33, row 1078 |
+| saints | `saints/p_rubens_st_francis_stigmata.jpg` | Peter Paul Rubens | St Francis of Assisi Receiving the Stigmata (identified) | c. 1630s | public domain (artist d. 1640) | shard 46, row 522 |
+| saints | `saints/p_manet_monk_at_prayer.jpg` | Édouard Manet | Monk at Prayer (Franciscan kneeling, skull) (identified) | c. 1865 | public domain (artist d. 1883) | shard 29, row 905 |
+| saints | `saints/p_durer_st_jerome.jpg` | Albrecht Dürer | St Jerome (Lisbon; finger on skull) (identified) | 1521 | public domain (artist d. 1528) | shard 15, row 1036 |
+| saints | `saints/p_titian_st_jerome.jpg` | Titian | St Jerome in Penitence (in the wilderness) (identified) | c. 1550s | public domain (artist d. 1576) | shard 34, row 241 |
+| saints | `saints/p_rubens_st_jerome.jpg` | Peter Paul Rubens | St Jerome in his Hermitage (with putti and lion) (identified) | c. 1608–09 | public domain (artist d. 1640) | shard 49, row 216 |
+| saints | `saints/p_rubens_st_peter.jpg` | Peter Paul Rubens | St Peter (Apostle series, with keys) (identified) | c. 1610–12 | public domain (artist d. 1640) | shard 42, row 859 |
+| saints | `saints/p_goya_st_peter_repentant.jpg` | Francisco Goya | St Peter Repentant (identified) | c. 1820–24 | public domain (artist d. 1828) | shard 38, row 979 |
+| saints | `saints/p_rembrandt_st_paul_prison.jpg` | Rembrandt van Rijn | St Paul in Prison (identified) | 1627 | public domain (artist d. 1669) | shard 5, row 1038 |
+| saints | `saints/p_murillo_st_augustine.jpg` | Bartolomé Esteban Murillo | St Augustine (bishop with book) (identified) | unknown | public domain (artist d. 1682) | shard 50, row 270 |
+| saints | `saints/p_titian_penitent_magdalene.jpg` | Titian | The Penitent Magdalene (identified) | c. 1555–65 | public domain (artist d. 1576) | shard 32, row 968 |
+| saints | `saints/p_murillo_penitent_magdalene.jpg` | Bartolomé Esteban Murillo | The Penitent Magdalene (identified) | c. 1650–55 | public domain (artist d. 1682) | shard 49, row 355 |
+| saints | `saints/p_leonardo_st_john_baptist.jpg` | Leonardo da Vinci | St John the Baptist (Louvre) (identified) | c. 1513–16 | public domain (artist d. 1519) | shard 25, row 736 |
+| saints | `saints/p_titian_st_john_baptist.jpg` | Titian | St John the Baptist in the Wilderness (identified) | c. 1540 | public domain (artist d. 1576) | shard 33, row 861 |
+| saints | `saints/p_raphael_st_michael_satan.jpg` | Raphael | St Michael Vanquishing Satan (Louvre) (identified) | 1518 | public domain (artist d. 1520) | shard 28, row 1025 |
+| saints | `saints/p_moreau_st_michael.jpg` | Gustave Moreau | The Archangel Michael Vanquishing Satan (identified) | 1876–78 | public domain (artist d. 1898) | shard 33, row 672 |
+| saints | `saints/p_perugino_archangel_michael.jpg` | Pietro Perugino | The Archangel Michael (Certosa di Pavia altarpiece panel) (identified) | c. 1496–1500 | public domain (artist d. 1523) | shard 50, row 244 |
+| saints | `saints/p_raphael_st_sebastian.jpg` | Raphael | St Sebastian (Bergamo) (identified) | c. 1501–02 | public domain (artist d. 1520) | shard 22, row 181 |
+| saints | `saints/p_perugino_st_sebastian.jpg` | Pietro Perugino | St Sebastian (half-length, looking up) (identified) | c. 1493–94 | public domain (artist d. 1523) | shard 31, row 468 |
+| saints | `saints/p_moreau_st_george.jpg` | Gustave Moreau | St George and the Dragon (identified) | c. 1889–90 | public domain (artist d. 1898) | shard 49, row 676 |
+| saints | `saints/p_burnejones_st_george.jpg` | Edward Burne-Jones | St George (standing in armour) (identified) | 1873–77 | public domain (artist d. 1898) | shard 30, row 260 |
+| saints | `saints/p_raphael_st_catherine.jpg` | Raphael | St Catherine of Alexandria (National Gallery, London) (identified) | c. 1507 | public domain (artist d. 1520) | shard 25, row 278 |
+| saints | `saints/p_vandyck_st_rosalia.jpg` | Anthony van Dyck | St Rosalia Crowned by Angels (identified) | 1624 | public domain (artist d. 1641) | shard 24, row 653 |
+| saints | `saints/p_raphael_st_margaret.jpg` | Raphael | St Margaret (Vienna; with the dragon) (identified) | c. 1518 | public domain (artist d. 1520) | shard 49, row 665 |
+| saints | `saints/p_vasnetsov_nestor_chronicler.jpg` | Viktor Vasnetsov | St Nestor the Chronicler (monk at his lectern) (identified) | 1919 | public domain (artist d. 1926) | shard 30, row 913 |
+| saints | `saints/p_perugino_old_saint.jpg` | Pietro Perugino | An old saint in a blue habit (fragment; probably a hermit saint) (identified) | unknown | public domain (artist d. 1523) | shard 49, row 941 |
+| saints | `saints/p_perugino_young_monk.jpg` | Pietro Perugino | A young Benedictine saint praying (from the San Pietro polyptych, Perugia) (identified) | c. 1496–1500 | public domain (artist d. 1523) | shard 50, row 362 |
+| saints | `saints/p_vandyck_apostle_head.jpg` | Anthony van Dyck | Head of an Apostle (study) (identified) | c. 1618–20 | public domain (artist d. 1641) | shard 41, row 1063 |
+| saints | `saints/p_jordaens_apostle_praying.jpg` | Jacob Jordaens | Old man praying, looking up (head of an apostle) (identified) | unknown | public domain (artist d. 1678) | shard 49, row 209 |
+| saints | `saints/p_vandyck_st_john_evangelist.jpg` | Anthony van Dyck | St John the Evangelist (with chalice; Apostle series) (identified) | c. 1618–20 | public domain (artist d. 1641) | shard 40, row 50 |
+| saints | `saints/p_rembrandt_apostle_simon.jpg` | Rembrandt van Rijn | The Apostle Simon (identified) | 1661 | public domain (artist d. 1669) | shard 3, row 101 |
+| saints | `saints/p_raphael_liberation_st_peter.jpg` | Raphael | The Liberation of St Peter (detail, Stanza di Eliodoro) (identified) | 1514 | public domain (artist d. 1520) | shard 35, row 716 |
