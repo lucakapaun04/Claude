@@ -1,0 +1,558 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 17.1,
+ "audio": "song.wav",
+ "pulse": [
+  3.141,
+  3.899,
+  4.296,
+  4.496,
+  4.832,
+  5.083,
+  5.328,
+  5.536,
+  5.853,
+  6.373,
+  6.608,
+  6.877,
+  7.152,
+  7.533,
+  7.819,
+  8.019,
+  8.483,
+  8.704,
+  8.939,
+  9.291,
+  9.752,
+  10.24,
+  10.619,
+  11.128,
+  11.485,
+  12.064,
+  12.352,
+  12.896,
+  13.219,
+  13.664,
+  14.085,
+  15.005,
+  17.08
+ ],
+ "punch": [
+  0.995,
+  2.728,
+  4.461,
+  6.195,
+  7.589,
+  7.936,
+  8.595,
+  9.267,
+  9.659,
+  10.075,
+  10.357,
+  12.92,
+  13.208,
+  14.864,
+  17.077,
+  7.936
+ ],
+ "flash": [
+  7.936
+ ],
+ "caps": [
+  {
+   "t0": 0.1,
+   "t1": 2.7,
+   "text": "They lost everything.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 2.728,
+   "t1": 4.44,
+   "text": "They feared nothing.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 4.461,
+   "t1": 6.17,
+   "text": "They chose God",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 6.195,
+   "t1": 7.9,
+   "text": "over their own lives.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 7.936,
+   "t1": 14.844000000000001,
+   "text": "THE DEFINITION OF AURA:",
+   "style": "header",
+   "y": 0.2,
+   "size": 0.042,
+   "pop": false
+  },
+  {
+   "t0": 14.864,
+   "t1": 17.1,
+   "text": "Now it's your turn.",
+   "style": "word",
+   "size": 0.065,
+   "y": 0.5
+  },
+  {
+   "t0": 7.936,
+   "t1": 8.419,
+   "text": "ST. MICHAEL",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 8.429,
+   "t1": 8.929,
+   "text": "ST. MARY MAGDALENE",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 8.939,
+   "t1": 9.649000000000001,
+   "text": "ST. PETER",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 9.659,
+   "t1": 10.137,
+   "text": "ST. GEORGE",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 10.147,
+   "t1": 10.578,
+   "text": "ST. JEROME",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 10.588,
+   "t1": 11.019,
+   "text": "ST. CATHERINE",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 11.029,
+   "t1": 11.475,
+   "text": "ST. JOHN THE BAPTIST",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 11.485,
+   "t1": 12.054,
+   "text": "ST. AUGUSTINE",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 12.064,
+   "t1": 12.738,
+   "text": "ST. SEBASTIAN",
+   "style": "word",
+   "size": 0.075
+  },
+  {
+   "t0": 12.748,
+   "t1": 13.16,
+   "text": "ST. MARGARET",
+   "style": "word",
+   "size": 0.075
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_manet_monk_at_prayer.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.995,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_goya_st_peter_repentant.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 2.728,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_jordaens_apostle_praying.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 4.461,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_perugino_young_monk.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 6.195,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_perugino_old_saint.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 6.608,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_vandyck_apostle_head.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.533,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_rembrandt_st_paul_prison.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.936,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_raphael_st_michael_satan.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.429,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_titian_penitent_magdalene.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 8.939,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_rubens_st_peter.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 9.659,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_moreau_st_george.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 10.147,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_titian_st_jerome.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.588,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_raphael_st_catherine.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.029,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_titian_st_john_baptist.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.485,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_murillo_st_augustine.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.064,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_perugino_st_sebastian.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.748,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_raphael_st_margaret.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.17,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_moreau_st_michael.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 13.607,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_durer_st_jerome.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 13.839,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_leonardo_st_john_baptist.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 14.048,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_burnejones_st_george.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 14.257,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_murillo_penitent_magdalene.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 14.466,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_rubens_st_jerome.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 14.864,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/saints/p_rubens_st_francis_stigmata.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.25,
+   "cy": 0.3
+  }
+ ]
+}

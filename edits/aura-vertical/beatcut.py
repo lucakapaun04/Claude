@@ -37,6 +37,8 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
         keep.append(c)
     cuts = [c for i, c in enumerate(keep) if i + 1 == len(keep) or keep[i + 1] - c >= 0.2
             or c in slow or c in drops or c in fixed]
+    prot = set(round(x, 3) for x in list(slow) + list(drops) + list(fixed)) | {0.0}
+    cuts = [c for i, c in enumerate(cuts) if i == 0 or c in prot or c - cuts[i - 1] >= 0.2]
     slow, drops = set(round(x, 3) for x in slow) | {0.0}, set(round(x, 3) for x in drops)
     shots = []
     for i, t in enumerate(cuts):
