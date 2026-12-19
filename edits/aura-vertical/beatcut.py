@@ -41,6 +41,9 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
     shots = []
     for i, t in enumerate(cuts):
         src = imgs(t, i) if callable(imgs) else imgs[i % len(imgs)]
+        more = {}
+        if isinstance(src, (tuple, list)):     # (path, per-shot overrides such as a detail crop)
+            src, more = src
         isslow = t in slow
         z = [1.0, 1.14] if isslow else ([1.16, 1.04] if i % 2 else [1.04, 1.14])
         p = [0.0, 0.0] if isslow else ([-0.03, 0.03] if i % 3 == 0 else [0.03, -0.03] if i % 3 == 1 else [0, 0])
@@ -53,6 +56,7 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
             s.update(fx=["shake"] if i % 2 else [], zb=0.04)
         if extra and src in extra:
             s.update(extra[src])
+        s.update(more)
         shots.append(s)
     caps = [dict(c) for c in caps]
     for c in caps:

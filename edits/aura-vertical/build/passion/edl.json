@@ -1,0 +1,1145 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 41.3,
+ "audio": "song.wav",
+ "pulse": [
+  7.985,
+  8.998,
+  9.195,
+  9.555,
+  9.752,
+  10.333,
+  10.91,
+  11.157,
+  11.433,
+  12.005,
+  12.286,
+  13.604,
+  13.807,
+  14.01,
+  16.791,
+  17.096,
+  17.502,
+  17.757,
+  18.059,
+  18.257,
+  18.602,
+  18.82,
+  19.174,
+  19.458,
+  19.673,
+  20.448,
+  20.657,
+  20.866,
+  21.075,
+  21.809,
+  22.047,
+  22.277,
+  22.474,
+  22.686,
+  22.959,
+  23.223,
+  23.449,
+  23.829,
+  25.751,
+  26.021,
+  26.323,
+  26.746,
+  27.362,
+  27.577,
+  27.774,
+  28.05,
+  28.247,
+  28.526,
+  29.083,
+  29.765,
+  29.962,
+  30.586,
+  30.885,
+  31.199,
+  31.428,
+  31.811,
+  32.369,
+  32.612,
+  33.199,
+  33.785,
+  34.252,
+  34.647,
+  34.85,
+  35.37,
+  35.579,
+  35.808,
+  36.127,
+  36.476,
+  36.905,
+  37.123,
+  37.497,
+  38.493,
+  38.931,
+  39.407
+ ],
+ "punch": [
+  1.315,
+  7.982,
+  8.542,
+  9.152,
+  9.738,
+  10.04,
+  10.362,
+  11.494,
+  11.726,
+  12.077,
+  12.391,
+  12.664,
+  13.25,
+  13.862,
+  15.006,
+  15.273,
+  15.633,
+  15.888,
+  16.216,
+  16.762,
+  17.389,
+  17.935,
+  18.251,
+  18.518,
+  18.863,
+  19.165,
+  19.461,
+  20.657,
+  21.447,
+  21.745,
+  22.036,
+  22.616,
+  22.938,
+  23.203,
+  23.792,
+  24.372,
+  24.959,
+  25.26,
+  25.542,
+  26.012,
+  26.395,
+  27.298,
+  27.635,
+  27.954,
+  28.807,
+  29.64,
+  29.96,
+  30.256,
+  30.668,
+  31.141,
+  31.396,
+  31.983,
+  32.311,
+  32.595,
+  33.152,
+  33.498,
+  33.741,
+  34.322,
+  34.932,
+  35.201,
+  35.495,
+  35.802,
+  36.081,
+  36.664,
+  36.966,
+  37.285,
+  37.544,
+  38.667,
+  7.982,
+  16.762,
+  25.751
+ ],
+ "flash": [
+  7.982,
+  16.762,
+  25.751
+ ],
+ "caps": [
+  {
+   "t0": 0.25,
+   "t1": 1.3,
+   "text": "They betrayed Him.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 1.315,
+   "t1": 3.6,
+   "text": "They mocked Him.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 3.652,
+   "t1": 5.95,
+   "text": "They beat Him.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 5.989,
+   "t1": 7.95,
+   "text": "They crucified Him.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 7.982,
+   "t1": 10.0,
+   "text": "for you.",
+   "style": "word",
+   "size": 0.1,
+   "y": 0.5
+  },
+  {
+   "t0": 14.01,
+   "t1": 16.7,
+   "text": "It is finished.",
+   "style": "title",
+   "size": 0.045,
+   "pop": false,
+   "y": 0.5
+  },
+  {
+   "t0": 17.062,
+   "t1": 19.4,
+   "text": "They buried Him.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 19.5,
+   "t1": 23.7,
+   "text": "They thought it was over.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 23.792,
+   "t1": 25.731,
+   "text": "Three days later...",
+   "style": "title",
+   "size": 0.045,
+   "pop": false,
+   "y": 0.5
+  },
+  {
+   "t0": 25.751,
+   "t1": 28.6,
+   "text": "HE IS RISEN.",
+   "style": "word",
+   "size": 0.095,
+   "y": 0.5
+  },
+  {
+   "t0": 33.785,
+   "t1": 35.25,
+   "text": "Death",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 35.25,
+   "t1": 36.95,
+   "text": "could not",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 36.95,
+   "t1": 38.62,
+   "text": "hold Him.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 38.667,
+   "t1": 41.3,
+   "text": "Alleluia.",
+   "style": "title",
+   "size": 0.05,
+   "pop": false,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_goya_taking_of_christ.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.315,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_manet_christ_crowned_thorns.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 3.652,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_durer_flagellation.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "cy": 0.35
+  },
+  {
+   "t": 5.989,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_crucifixion.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "cy": 0.3
+  },
+  {
+   "t": 7.982,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_christ_on_cross.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.542,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_christ_presented_people.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 9.152,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_crowning_thorns.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 9.738,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_memling_christ_crowned_thorns.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 10.333,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_durer_man_of_sorrows_column.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "cy": 0.4
+  },
+  {
+   "t": 10.91,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_tintoretto_christ_before_pilate.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.433,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_crown_of_thorns.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.005,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_durer_man_of_sorrows_seated.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.664,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_bosch_christ_carrying_cross.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 13.25,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_christ_leaving_praetorium.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 13.807,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_erection_of_cross.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 14.01,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_christ_on_cross.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.6,
+   "cy": 0.2
+  },
+  {
+   "t": 15.273,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_descent_from_cross.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 16.762,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_descent_from_cross.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 17.096,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_memling_mourning_women.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 17.757,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_michelangelo_pieta_colonna.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 18.518,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rubens_christ_on_straw.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 19.165,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_veronese_dead_christ_angels.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 20.448,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_entombment.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cy": 0.6
+  },
+  {
+   "t": 21.075,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_crucifixion.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.6,
+   "cy": 0.15
+  },
+  {
+   "t": 21.745,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_durer_head_dead_christ.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.4,
+   "cy": 0.25,
+   "gain": 0.72
+  },
+  {
+   "t": 22.474,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_descent_from_cross.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.6,
+   "cy": 0.35
+  },
+  {
+   "t": 23.203,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_veronese_crucifixion.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.5,
+   "cy": 0.65
+  },
+  {
+   "t": 23.792,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_entombment.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 25.751,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_resurrection.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 26.323,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_resurrection.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "cy": 0.1
+  },
+  {
+   "t": 27.298,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_resurrection.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 27.954,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_raphael_risen_christ_blessing.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.4,
+   "cy": 0.2
+  },
+  {
+   "t": 28.526,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_resurrection.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.6,
+   "cy": 0.4
+  },
+  {
+   "t": 29.083,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_resurrection.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.4,
+   "cy": 0.0
+  },
+  {
+   "t": 29.64,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/../../hf_paintings2/p_fraangelico_musician_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 30.256,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_resurrection.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.6,
+   "cy": 0.5
+  },
+  {
+   "t": 30.885,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_raphael_risen_christ_blessing.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 31.811,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/../../hf_paintings2/p_rembrandt_matthew_angel.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 32.369,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_resurrection.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.6,
+   "cy": 0.25
+  },
+  {
+   "t": 33.152,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/../../hf_paintings2/p_fraangelico_musician_angels.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.5,
+   "cy": 0.2
+  },
+  {
+   "t": 33.785,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_christ_on_cross.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.5,
+   "cy": 0.3
+  },
+  {
+   "t": 34.252,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_manet_christ_crowned_thorns.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.3,
+   "cy": 0.2
+  },
+  {
+   "t": 34.647,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_goya_christ_mount_of_olives.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 34.932,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_crowning_thorns.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.5,
+   "cy": 0.4
+  },
+  {
+   "t": 35.201,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_durer_man_of_sorrows.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.4,
+   "cy": 0.2
+  },
+  {
+   "t": 35.495,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_murillo_christ_gethsemane.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 35.802,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rubens_christ_on_straw.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.4,
+   "cy": 0.3
+  },
+  {
+   "t": 36.081,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_memling_christ_crowned_thorns.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.3,
+   "cy": 0.2
+  },
+  {
+   "t": 36.476,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_titian_resurrection.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.5,
+   "cy": 0.05
+  },
+  {
+   "t": 36.905,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_rembrandt_raising_of_cross.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.5,
+   "cy": 0.3
+  },
+  {
+   "t": 37.285,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_veronese_dead_christ_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.4,
+   "cy": 0.2
+  },
+  {
+   "t": 37.544,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_dore_christ_leaving_praetorium.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.5,
+   "cy": 0.3
+  },
+  {
+   "t": 38.667,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/passion/p_raphael_risen_christ_blessing.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}
