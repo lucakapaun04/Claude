@@ -1,0 +1,608 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 17.05,
+ "audio": "song.wav",
+ "pulse": [
+  0.773,
+  1.037,
+  1.291,
+  1.805,
+  2.013,
+  2.32,
+  2.563,
+  2.829,
+  3.045,
+  3.349,
+  3.557,
+  3.859,
+  4.093,
+  4.365,
+  4.568,
+  4.893,
+  5.107,
+  5.357,
+  5.56,
+  5.909,
+  6.144,
+  6.381,
+  8.456,
+  8.728,
+  9.189,
+  9.483,
+  9.709,
+  10.112,
+  10.64,
+  11.192,
+  11.675,
+  12.16,
+  12.701,
+  13.056,
+  13.272,
+  13.669,
+  14.08,
+  14.293,
+  14.563,
+  14.763,
+  14.963,
+  15.235,
+  15.539,
+  15.741,
+  15.984,
+  16.291
+ ],
+ "punch": [
+  3.325,
+  5.347,
+  6.413,
+  7.955,
+  8.181,
+  8.984,
+  12.248,
+  13.037,
+  13.28,
+  14.813,
+  15.075,
+  15.589,
+  15.845,
+  8.456
+ ],
+ "flash": [
+  8.456
+ ],
+ "caps": [
+  {
+   "t0": 0.8,
+   "t1": 2.3,
+   "text": "This world",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 2.3,
+   "t1": 4.0,
+   "text": "is not your home.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 6.463,
+   "t1": 8.426,
+   "text": "You were made for",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 8.456,
+   "t1": 10.6,
+   "text": "HEAVEN.",
+   "style": "word",
+   "size": 0.1,
+   "y": 0.5
+  },
+  {
+   "t0": 15.984,
+   "t1": 17.05,
+   "text": "Eyes up.",
+   "style": "word",
+   "size": 0.075,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_vasnetsov_angel.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.773,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_burnejones_angel_trumpet.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.291,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_titian_archangel_gabriel.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.805,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_fraangelico_annunciation_angel.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 2.32,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_perugino_angel_violin.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 2.829,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_memling_angel_palm.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 3.325,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_raphael_angel.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 3.859,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_burnejones_three_angels.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.365,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_perugino_archangel_raphael.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.893,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_rembrandt_archangel_leaving_tobit.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 5.56,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_fraangelico_coronation_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.144,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_murillo_baptism_of_christ.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.413,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_dore_new_jerusalem.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.955,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_bosch_ascent_empyrean.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.3,
+   "cy": 0.1
+  },
+  {
+   "t": 8.456,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_dore_paradiso_empyrean.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.984,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_raphael_disputa_glory.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 9.483,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_rembrandt_ascension.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.112,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_dore_paradise_lost_angelic_host.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.64,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_fraangelico_transfiguration.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.192,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_titian_la_gloria.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.675,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_dore_paradiso_jacobs_ladder.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.16,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_perugino_ascension.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.701,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_raphael_vision_of_ezekiel.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.037,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_dore_paradise_lost_war_in_heaven.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 13.28,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_michelangelo_zechariah.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 13.669,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_titian_archangel_gabriel.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.6,
+   "cy": 0.2
+  },
+  {
+   "t": 14.08,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_michelangelo_jeremiah.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 14.563,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_raphael_disputa_glory.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.6,
+   "cy": 0.1
+  },
+  {
+   "t": 14.813,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_fraangelico_coronation_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.5,
+   "cy": 0.2
+  },
+  {
+   "t": 15.075,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_rembrandt_ascension.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.6,
+   "cy": 0.3
+  },
+  {
+   "t": 15.539,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_burnejones_angel_trumpet.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.5,
+   "cy": 0.2
+  },
+  {
+   "t": 15.984,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/heaven/p_titian_pentecost.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}
