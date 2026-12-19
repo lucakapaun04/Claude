@@ -15,6 +15,7 @@ Per shot:
   cx, cy crop position 0..1 (default 0.5);  fill  extra scale before cropping (e.g. 1.3 to cut off a burnt-in timecode)
   rgb    chromatic split on the cut;  ramp  speed ramp [start speed, end speed]
   xf     dissolve from the previous shot, in seconds
+  zb     radial zoom-blur on the first frames of the shot (strength, e.g. 0.08)
 """
 import math
 import os
@@ -157,6 +158,15 @@ class Vert(noir.Edit):
         if bars:
             mask = (x.max(axis=2, keepdims=True) > 0.004).astype(np.float32)
             out = out * mask
+        if shot.get("zb") and k < 4:     # radial zoom-blur on the cut, fading over 4 frames
+            amt = shot["zb"] * (4 - k) / 4
+            acc, n = out.copy(), 1
+            for j in range(1, 5):
+                sc = 1 + amt * j / 4
+                M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, sc)
+                acc += cv2.warpAffine(out, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+                n += 1
+            out = acc / n
         if shot.get("rgb") and k < 5:
             s = int((5 - k) * 4)
             out[..., 0] = np.roll(out[..., 0], s, axis=1)
