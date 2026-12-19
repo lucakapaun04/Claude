@@ -25,9 +25,9 @@ def pick(hits, t0, t1, gap):
 
 
 def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quiet=(), shake_after=None,
-          sat=0.95, audio="song.wav", extra=None):
+          sat=0.95, audio="song.wav", extra=None, cut_hits=()):
     kicks, snares = hits["kicks"], hits["snares"]
-    allhits = sorted(set(kicks) | set(snares))
+    allhits = sorted(set(kicks) | set(snares) | set(cut_hits))   # cut_hits: extra cut points (e.g. beats in a drumless part)
     cuts = [0.0] + list(fixed) + list(slow) + list(drops)
     for t0, t1, gap in plan:
         cuts += pick(allhits, t0, t1, gap)
