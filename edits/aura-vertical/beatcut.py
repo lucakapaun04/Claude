@@ -75,3 +75,34 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
     json.dump(edl, open(os.path.join(out, "edl.json"), "w"), indent=1)
     print(len(shots), "shots,", len(set(s["src"] for s in shots)), "images")
     return edl
+
+
+def sectioned(fixed, secs):
+    """Image picker: fixed {cut time: image} plus sections [(end time, [images...]), ...], each cycled in order."""
+    count = {}
+
+    def pick(t, i):
+        if round(t, 3) in fixed:
+            return fixed[round(t, 3)]
+        for k, (t_end, imgs) in enumerate(secs):
+            if t < t_end or k == len(secs) - 1:
+                n = count.get(k, 0)
+                count[k] = n + 1
+                return imgs[n % len(imgs)]
+    return pick
+
+
+def word(t0, t1, text, **kw):
+    return {"t0": t0, "t1": t1, "text": text, "style": "word", "size": 0.06, **kw}
+
+
+def title(t0, t1, text, **kw):
+    return {"t0": t0, "t1": t1, "text": text, "style": "title", "size": 0.045, "pop": False, **kw}
+
+
+def verse(t0, t1, text, **kw):
+    return {"t0": t0, "t1": t1, "text": text, "style": "verse", "pop": False, **kw}
+
+
+def header(t0, t1, text, **kw):
+    return {"t0": t0, "t1": t1, "text": text, "style": "header", "size": 0.042, "y": 0.2, "pop": False, **kw}
