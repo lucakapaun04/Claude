@@ -1,0 +1,802 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 24.1,
+ "audio": "song.wav",
+ "pulse": [
+  0.652,
+  0.887,
+  1.092,
+  1.359,
+  1.572,
+  1.82,
+  2.034,
+  2.268,
+  2.476,
+  2.708,
+  2.94,
+  3.402,
+  3.676,
+  3.882,
+  4.138,
+  4.343,
+  4.58,
+  4.786,
+  5.066,
+  5.266,
+  5.538,
+  5.738,
+  5.962,
+  6.17,
+  6.38,
+  6.631,
+  6.887,
+  7.116
+ ],
+ "punch": [
+  1.306,
+  1.772,
+  2.228,
+  2.695,
+  3.151,
+  3.618,
+  4.074,
+  4.074,
+  4.54,
+  4.996,
+  5.463,
+  5.906,
+  7.792,
+  8.257,
+  9.418,
+  11.275,
+  12.183,
+  12.459,
+  12.54,
+  15.327,
+  15.327,
+  15.594,
+  16.012,
+  16.267,
+  16.72,
+  17.44,
+  19.321,
+  19.487,
+  19.53,
+  21.19,
+  24.055
+ ],
+ "flash": [
+  4.074,
+  15.327
+ ],
+ "caps": [
+  {
+   "t0": 0.317,
+   "t1": 2.217,
+   "text": "Mein Bauch.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 2.217,
+   "t1": 4.047,
+   "text": "Meine Entscheidung?",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 4.074,
+   "t1": 5.517,
+   "text": "FALSCH.",
+   "style": "word",
+   "size": 0.11,
+   "y": 0.5
+  },
+  {
+   "t0": 5.517,
+   "t1": 7.086,
+   "text": "Es ist nicht dein K\u00f6rper.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 7.116,
+   "t1": 9.387,
+   "text": "Sein Herz schl\u00e4gt.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 9.417,
+   "t1": 11.454,
+   "text": "Es hat eine Seele.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 11.484,
+   "t1": 13.427,
+   "text": "Gott kannte es,",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 13.457,
+   "t1": 15.297,
+   "text": "bevor du es kanntest.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 15.327,
+   "t1": 18.931,
+   "text": "ABTREIBUNG IST MORD.",
+   "style": "word",
+   "size": 0.08,
+   "y": 0.5
+  },
+  {
+   "t0": 18.961,
+   "t1": 22.564,
+   "text": "JEREMIA 1,5",
+   "style": "header",
+   "size": 0.042,
+   "y": 0.2,
+   "pop": false
+  },
+  {
+   "t0": 18.961,
+   "t1": 20.167,
+   "text": "\u201eIch kannte dich,",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 20.167,
+   "t1": 21.367,
+   "text": "ehe ich dich",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 21.367,
+   "t1": 22.554,
+   "text": "im Mutterleib bereitete.\u201c",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 22.584,
+   "t1": 24.1,
+   "text": "Bete f\u00fcr die Ungeborenen.",
+   "style": "word",
+   "size": 0.062,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_embracing_child.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.652,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_madonna_pear_slice.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.306,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_small_cowper_madonna.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 1.772,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_madonna_carnation.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 2.228,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_child_red.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 2.695,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_belle_jardiniere.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 3.151,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_virgin_child_pear.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 3.618,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_holy_family_st_john.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 4.074,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_rubens_holy_family_cradle.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 4.343,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_madonna_del_prato.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.786,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_cranach_rest_flight_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 5.266,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_adoration_magi_mary_child.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 5.738,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_st_anthony_christ_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.38,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_two_trinities.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.887,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_embracing_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.788,
+   "cy": 0.32
+  },
+  {
+   "t": 7.116,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_perugino_adoration_child.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.56,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_fraangelico_presentation_temple.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 8.257,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_virgin_child_pear.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.473,
+   "cy": 0
+  },
+  {
+   "t": 9.418,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_memling_presentation_temple.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.172,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_small_cowper_madonna.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.324,
+   "cy": 0
+  },
+  {
+   "t": 11.066,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_madonna_del_prato.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.484,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_leonardo_benois_madonna.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.96,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_embracing_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.788,
+   "cy": 0.32
+  },
+  {
+   "t": 12.459,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_two_trinities.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.959,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_madonna_carnation.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.45,
+   "cy": 0.36
+  },
+  {
+   "t": 13.458,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_holy_family_st_john.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.887,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_fraangelico_presentation_temple.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 15.327,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_madonna_loreto.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 15.594,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_st_rose_christ_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.107,
+   "cy": 0
+  },
+  {
+   "t": 16.012,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_madonna_pear_slice.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 16.267,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_two_trinities.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cx": 0.865,
+   "cy": 0.675
+  },
+  {
+   "t": 16.72,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_small_cowper_madonna.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 17.15,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_virgin_child_pear.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.8,
+   "cx": 0.477,
+   "cy": 0.065
+  },
+  {
+   "t": 17.44,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_st_anthony_christ_child.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 18.961,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_st_rose_christ_child.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 19.321,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_embracing_child.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 19.53,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_embracing_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.3,
+   "cx": 0.83,
+   "cy": 0.276
+  },
+  {
+   "t": 20.842,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_belle_jardiniere.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 21.19,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_cranach_rest_flight_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 22.584,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_perugino_nativity_angels.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}

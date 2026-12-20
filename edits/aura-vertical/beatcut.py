@@ -110,3 +110,33 @@ def verse(t0, t1, text, **kw):
 
 def header(t0, t1, text, **kw):
     return {"t0": t0, "t1": t1, "text": text, "style": "header", "size": 0.042, "y": 0.2, "pop": False, **kw}
+
+
+_FACE = {}
+
+
+def face_crop(path, fill=1.5, W=1080, H=1920, which=0):
+    """cx/cy so that a detected face (from the folder's faces.json, see faces.py) sits in the upper middle of a
+    zoomed 9:16 crop. Returns None if no face was found. `which` picks among faces sorted by size (0 = largest)."""
+    from PIL import Image
+    folder = os.path.dirname(path)
+    if folder not in _FACE:
+        fj = os.path.join(folder, "faces.json")
+        _FACE[folder] = json.load(open(fj)) if os.path.exists(fj) else {}
+    faces = _FACE[folder].get(os.path.basename(path), [])
+    if len(faces) <= which:
+        return None
+    w, h = Image.open(path).size
+    x, y, fw, fh = faces[which]
+    s = max(W * fill / w, H * fill / h)
+    iw, ih = w * s, h * s
+    fx, fy = (x + fw / 2) * s, (y + fh / 2) * s
+    cx = min(1, max(0, (fx - W / 2) / (iw - W))) if iw > W + 1 else 0.5
+    cy = min(1, max(0, (fy - H * 0.42) / (ih - H))) if ih > H + 1 else 0.5
+    return {"fill": fill, "cx": round(cx, 3), "cy": round(cy, 3)}
+
+
+def face(path, fill=1.5, which=0, **kw):
+    """(path, overrides) for a face close-up; falls back to the full image if no face was found."""
+    c = face_crop(path, fill, which=which)
+    return (path, {**(c or {}), **kw})
