@@ -72,6 +72,10 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
             s["t"] = max(0.0, round(s["t"] - lead, 3)) if s["t"] > 0 else 0.0
         for k in ("pulse", "punch", "flash"):
             edl[k] = [max(0.0, round(x - lead, 3)) for x in edl[k]]
+        for c in edl["caps"]:
+            c["t0"] = max(0.0, round(c["t0"] - lead, 3))
+            if c["t1"] < end - 0.01:
+                c["t1"] = round(c["t1"] - lead, 3)
     json.dump(edl, open(os.path.join(out, "edl.json"), "w"), indent=1)
     print(len(shots), "shots,", len(set(s["src"] for s in shots)), "images")
     return edl

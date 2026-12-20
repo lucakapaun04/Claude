@@ -1,0 +1,537 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 17.1,
+ "audio": "song.wav",
+ "pulse": [
+  3.108,
+  3.866,
+  4.263,
+  4.463,
+  4.799,
+  5.05,
+  5.295,
+  5.503,
+  5.82,
+  6.34,
+  6.575,
+  6.844,
+  7.119,
+  7.5,
+  7.786,
+  7.986,
+  8.45,
+  8.671,
+  8.906,
+  9.258,
+  9.719,
+  10.207,
+  10.586,
+  11.095,
+  11.452,
+  12.031,
+  12.319,
+  12.863,
+  13.186,
+  13.631,
+  14.052,
+  14.972,
+  17.047
+ ],
+ "punch": [
+  0.962,
+  2.695,
+  4.428,
+  6.162,
+  7.556,
+  7.903,
+  8.562,
+  9.234,
+  9.626,
+  10.042,
+  10.324,
+  12.887,
+  13.175,
+  14.831,
+  17.044,
+  7.903
+ ],
+ "flash": [
+  7.903
+ ],
+ "caps": [
+  {
+   "t0": 0.067,
+   "t1": 2.667,
+   "text": "They call it a choice.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 2.695,
+   "t1": 4.407,
+   "text": "They call it healthcare.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 4.428,
+   "t1": 7.867,
+   "text": "God calls it",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 7.903,
+   "t1": 9.517,
+   "text": "MURDER.",
+   "style": "word",
+   "size": 0.11,
+   "y": 0.5
+  },
+  {
+   "t0": 7.903,
+   "t1": 14.811,
+   "text": "JEREMIAH 1:5",
+   "style": "header",
+   "size": 0.042,
+   "y": 0.2,
+   "pop": false
+  },
+  {
+   "t0": 9.567,
+   "t1": 10.967,
+   "text": "\"Before I formed you",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 10.997,
+   "t1": 12.017,
+   "text": "in the womb,",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 12.037,
+   "t1": 13.117,
+   "text": "I knew you.\"",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 14.831,
+   "t1": 17.1,
+   "text": "Thou shalt not kill.",
+   "style": "word",
+   "size": 0.068,
+   "y": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_reynolds_mother_baby.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.962,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_visitation.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "gain": 0.72
+  },
+  {
+   "t": 2.695,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_virgin_veil_sleeping_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 4.428,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_virgin_sleeping_child_angels.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 6.162,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_st_anne_sleeping_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 6.575,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_virgin_adoring_child.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.5,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_reynolds_mother_baby.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cy": 0.3
+  },
+  {
+   "t": 7.903,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_jordaens_adoration_shepherds.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.396,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_christ_child_salvator.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 8.906,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_holbein_edward_vi_child.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 9.626,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_vandyck_child_yellow_dress.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 10.114,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_reynolds_miss_bowles.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.555,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_vandyck_lady_with_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.996,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_holbein_wife_and_children.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.452,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_infant_st_john_lamb.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.031,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_vandyck_family_portrait_baby.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.4,
+   "cy": 0.6
+  },
+  {
+   "t": 12.715,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_murillo_good_shepherd_child.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.137,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_reynolds_heads_of_angels.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 13.365,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_rembrandt_adoration_shepherds.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 13.574,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_elgreco_adoration_shepherds.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 13.806,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_rembrandt_simeon_anna_temple.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04
+  },
+  {
+   "t": 14.015,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_cranach_christ_blessing_children.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 14.224,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_durer_christ_child_salvator.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.4,
+   "cy": 0.3
+  },
+  {
+   "t": 14.433,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_raphael_virgin_veil_sleeping_child.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.6,
+   "cy": 0.3
+  },
+  {
+   "t": 14.831,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/life/p_reynolds_infant_samuel.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}
