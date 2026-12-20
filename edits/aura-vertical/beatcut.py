@@ -25,7 +25,7 @@ def pick(hits, t0, t1, gap):
 
 
 def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quiet=(), shake_after=None,
-          sat=0.95, audio="song.wav", extra=None, cut_hits=()):
+          sat=0.95, audio="song.wav", extra=None, cut_hits=(), lead=0.0):
     kicks, snares = hits["kicks"], hits["snares"]
     allhits = sorted(set(kicks) | set(snares) | set(cut_hits))   # cut_hits: extra cut points (e.g. beats in a drumless part)
     cuts = [0.0] + list(fixed) + list(slow) + list(drops)
@@ -67,6 +67,11 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
     edl = {"width": 1080, "height": 1920, "fps": 30, "end": end, "audio": audio,
            "pulse": [k for k in kicks if not inq(k) and k < end], "punch": [s for s in snares if s < end] + sorted(drops),
            "flash": sorted(drops), "caps": caps, "shots": shots}
+    if lead:    # show every cut and hit a little before the sound (about one frame) so it reads as on the beat
+        for s in shots:
+            s["t"] = max(0.0, round(s["t"] - lead, 3)) if s["t"] > 0 else 0.0
+        for k in ("pulse", "punch", "flash"):
+            edl[k] = [max(0.0, round(x - lead, 3)) for x in edl[k]]
     json.dump(edl, open(os.path.join(out, "edl.json"), "w"), indent=1)
     print(len(shots), "shots,", len(set(s["src"] for s in shots)), "images")
     return edl

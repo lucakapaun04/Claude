@@ -5,57 +5,71 @@
  "end": 24.1,
  "audio": "song.wav",
  "pulse": [
-  0.685,
-  0.92,
-  1.125,
-  1.392,
-  1.605,
-  1.853,
-  2.067,
-  2.301,
-  2.509,
-  2.741,
-  2.973,
-  3.435,
-  3.709,
-  3.915,
-  4.171,
-  4.376,
-  4.613,
-  4.819,
-  5.099,
-  5.299,
-  5.571,
-  5.771,
-  5.995,
-  6.203,
-  6.413,
-  6.664,
-  6.92,
-  7.149
+  0.652,
+  0.887,
+  1.092,
+  1.359,
+  1.572,
+  1.82,
+  2.034,
+  2.268,
+  2.476,
+  2.708,
+  2.94,
+  3.402,
+  3.676,
+  3.882,
+  4.138,
+  4.343,
+  4.58,
+  4.786,
+  5.066,
+  5.266,
+  5.538,
+  5.738,
+  5.962,
+  6.17,
+  6.38,
+  6.631,
+  6.887,
+  7.116
  ],
  "punch": [
-  1.339,
-  1.805,
-  2.261,
-  2.728,
-  3.184,
-  3.651,
-  4.107,
-  4.573,
-  5.029,
-  5.496,
-  5.939,
-  12.216,
-  12.573,
-  19.52,
-  24.088,
-  4.107,
-  15.372
+  1.306,
+  1.772,
+  2.228,
+  2.695,
+  3.151,
+  3.618,
+  4.074,
+  4.074,
+  4.54,
+  4.996,
+  5.463,
+  5.906,
+  7.792,
+  8.257,
+  9.418,
+  11.275,
+  12.183,
+  12.459,
+  12.54,
+  15.327,
+  15.327,
+  15.594,
+  16.012,
+  16.267,
+  16.72,
+  17.44,
+  19.321,
+  19.487,
+  19.53,
+  21.19,
+  24.055
  ],
  "flash": [
-  4.107,
-  15.372
+  4.074,
+  15.327
  ],
  "caps": [
   {
@@ -84,30 +98,30 @@
   },
   {
    "t0": 7.199,
-   "t1": 11.469999999999999,
+   "t1": 11.466999999999999,
    "text": "Mother of God.",
    "style": "word",
    "size": 0.06,
    "y": 0.5
   },
   {
-   "t0": 11.52,
-   "t1": 15.322,
+   "t0": 11.517,
+   "t1": 15.309999999999999,
    "text": "Queen of Heaven.",
    "style": "word",
    "size": 0.06,
    "y": 0.5
   },
   {
-   "t0": 15.372,
-   "t1": 18.897,
+   "t0": 15.36,
+   "t1": 18.944,
    "text": "AVE MARIA.",
    "style": "word",
    "size": 0.085,
    "y": 0.5
   },
   {
-   "t0": 18.947,
+   "t0": 18.994,
    "t1": 22.567,
    "text": "Pray for us.",
    "style": "word",
@@ -140,7 +154,7 @@
    "sat": 0.95
   },
   {
-   "t": 0.685,
+   "t": 0.652,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_raphael_tempi_madonna.jpg",
    "zoom": [
     1.16,
@@ -154,7 +168,7 @@
    "sat": 0.95
   },
   {
-   "t": 1.339,
+   "t": 1.306,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_raphael_madonna_granduca.jpg",
    "zoom": [
     1.04,
@@ -170,7 +184,7 @@
    "zb": 0.06
   },
   {
-   "t": 1.805,
+   "t": 1.772,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_immaculate_escorial.jpg",
    "zoom": [
     1.16,
@@ -188,7 +202,7 @@
    "cy": 0.12
   },
   {
-   "t": 2.261,
+   "t": 2.228,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_durer_haller_madonna.jpg",
    "zoom": [
     1.04,
@@ -204,7 +218,7 @@
    "zb": 0.06
   },
   {
-   "t": 2.728,
+   "t": 2.695,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_memling_madonna_apple.jpg",
    "zoom": [
     1.16,
@@ -220,7 +234,7 @@
    "zb": 0.06
   },
   {
-   "t": 3.184,
+   "t": 3.151,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_cranach_madonna_grapes.jpg",
    "zoom": [
     1.04,
@@ -236,7 +250,7 @@
    "zb": 0.06
   },
   {
-   "t": 3.651,
+   "t": 3.618,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_fraangelico_madonna_child.jpg",
    "zoom": [
     1.16,
@@ -252,7 +266,7 @@
    "zb": 0.06
   },
   {
-   "t": 4.107,
+   "t": 4.074,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_raphael_sistine_madonna.jpg",
    "zoom": [
     1.04,
@@ -274,7 +288,7 @@
    "cy": 0.3
   },
   {
-   "t": 4.376,
+   "t": 4.343,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_fraangelico_virgin_annunciate.jpg",
    "zoom": [
     1.16,
@@ -288,7 +302,7 @@
    "sat": 0.95
   },
   {
-   "t": 4.819,
+   "t": 4.786,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_durer_virgin_praying.jpg",
    "zoom": [
     1.04,
@@ -302,8 +316,8 @@
    "sat": 0.95
   },
   {
-   "t": 5.299,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_jordaens_holy_family_candlelight.jpg",
+   "t": 5.266,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_vandyck_virgin_st_anthony.jpg",
    "zoom": [
     1.16,
     1.04
@@ -316,8 +330,8 @@
    "sat": 0.95
   },
   {
-   "t": 5.771,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_vandyck_virgin_st_anthony.jpg",
+   "t": 5.738,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_rembrandt_holy_family_angels.jpg",
    "zoom": [
     1.04,
     1.14
@@ -330,8 +344,8 @@
    "sat": 0.95
   },
   {
-   "t": 6.413,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_rembrandt_holy_family_angels.jpg",
+   "t": 6.38,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_virgin_child_closeup.jpg",
    "zoom": [
     1.16,
     1.04
@@ -341,11 +355,13 @@
     -0.03
    ],
    "look": "gold",
-   "sat": 0.95
+   "sat": 0.95,
+   "fill": 1.5,
+   "cy": 0.3
   },
   {
-   "t": 6.92,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_virgin_child_closeup.jpg",
+   "t": 6.887,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_leonardo_virgin_of_rocks.jpg",
    "zoom": [
     1.04,
     1.14
@@ -355,12 +371,10 @@
     0
    ],
    "look": "gold",
-   "sat": 0.95,
-   "fill": 1.5,
-   "cy": 0.3
+   "sat": 0.95
   },
   {
-   "t": 7.149,
+   "t": 7.116,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_immaculate_escorial.jpg",
    "zoom": [
     1.0,
@@ -374,7 +388,7 @@
    "sat": 0.95
   },
   {
-   "t": 7.825,
+   "t": 7.56,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_rubens_immaculate_conception.jpg",
    "zoom": [
     1.04,
@@ -388,8 +402,8 @@
    "sat": 0.95
   },
   {
-   "t": 8.754,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_titian_assunta.jpg",
+   "t": 8.257,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_perugino_assumption.jpg",
    "zoom": [
     1.16,
     1.04
@@ -402,8 +416,8 @@
    "sat": 0.95
   },
   {
-   "t": 9.683,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_perugino_assumption.jpg",
+   "t": 9.418,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_dore_woman_clothed_sun.jpg",
    "zoom": [
     1.04,
     1.14
@@ -416,8 +430,8 @@
    "sat": 0.95
   },
   {
-   "t": 10.588,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_dore_woman_clothed_sun.jpg",
+   "t": 10.172,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_rubens_madonna_vallicella.jpg",
    "zoom": [
     1.16,
     1.04
@@ -430,7 +444,23 @@
    "sat": 0.95
   },
   {
-   "t": 11.52,
+   "t": 11.066,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_immaculate_escorial.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cy": 0.15
+  },
+  {
+   "t": 11.484,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_veronese_coronation_virgin.jpg",
    "zoom": [
     1.0,
@@ -444,22 +474,8 @@
    "sat": 0.95
   },
   {
-   "t": 12.492,
+   "t": 11.96,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_rubens_madonna_vallicella.jpg",
-   "zoom": [
-    1.16,
-    1.04
-   ],
-   "pan": [
-    -0.03,
-    0.03
-   ],
-   "look": "gold",
-   "sat": 0.95
-  },
-  {
-   "t": 13.491,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_immaculate_escorial.jpg",
    "zoom": [
     1.04,
     1.14
@@ -470,12 +486,12 @@
    ],
    "look": "gold",
    "sat": 0.95,
-   "fill": 1.5,
-   "cy": 0.15
+   "fill": 1.6,
+   "cy": 0.3
   },
   {
-   "t": 14.42,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_veronese_coronation_virgin.jpg",
+   "t": 12.459,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_fraangelico_madonna_child.jpg",
    "zoom": [
     1.16,
     1.04
@@ -487,14 +503,60 @@
    "look": "gold",
    "sat": 0.95,
    "fill": 1.5,
-   "cy": 0.4
+   "cy": 0.15
   },
   {
-   "t": 15.372,
+   "t": 12.959,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_titian_assunta.jpg",
    "zoom": [
     1.04,
     1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.458,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_dore_woman_clothed_sun.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cy": 0.1
+  },
+  {
+   "t": 13.887,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_perugino_assumption.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.6,
+   "cy": 0.15
+  },
+  {
+   "t": 15.327,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_titian_assunta.jpg",
+   "zoom": [
+    1.16,
+    1.04
    ],
    "pan": [
     -0.03,
@@ -512,11 +574,11 @@
    "cy": 0.2
   },
   {
-   "t": 15.813,
+   "t": 15.594,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_goya_annunciation.jpg",
    "zoom": [
-    1.16,
-    1.04
+    1.04,
+    1.14
    ],
    "pan": [
     0.03,
@@ -526,11 +588,11 @@
    "sat": 0.95
   },
   {
-   "t": 16.3,
+   "t": 16.012,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_memling_annunciation.jpg",
    "zoom": [
-    1.04,
-    1.14
+    1.16,
+    1.04
    ],
    "pan": [
     0,
@@ -540,11 +602,11 @@
    "sat": 0.95
   },
   {
-   "t": 16.765,
+   "t": 16.267,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_titian_annunciation.jpg",
    "zoom": [
-    1.16,
-    1.04
+    1.04,
+    1.14
    ],
    "pan": [
     -0.03,
@@ -554,11 +616,11 @@
    "sat": 0.95
   },
   {
-   "t": 17.183,
+   "t": 16.72,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_dore_annunciation.jpg",
    "zoom": [
-    1.04,
-    1.14
+    1.16,
+    1.04
    ],
    "pan": [
     0.03,
@@ -568,11 +630,11 @@
    "sat": 0.95
   },
   {
-   "t": 17.624,
+   "t": 17.15,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_rossetti_ecce_ancilla.jpg",
    "zoom": [
-    1.16,
-    1.04
+    1.04,
+    1.14
    ],
    "pan": [
     0,
@@ -583,11 +645,11 @@
    "gain": 0.8
   },
   {
-   "t": 18.065,
+   "t": 17.44,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_fraangelico_virgin_annunciate.jpg",
    "zoom": [
-    1.04,
-    1.14
+    1.16,
+    1.04
    ],
    "pan": [
     -0.03,
@@ -599,23 +661,7 @@
    "cy": 0.3
   },
   {
-   "t": 18.506,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_goya_annunciation.jpg",
-   "zoom": [
-    1.16,
-    1.04
-   ],
-   "pan": [
-    0.03,
-    -0.03
-   ],
-   "look": "gold",
-   "sat": 0.95,
-   "fill": 1.6,
-   "cy": 0.75
-  },
-  {
-   "t": 18.947,
+   "t": 18.961,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_perugino_virgin_head.jpg",
    "zoom": [
     1.0,
@@ -629,36 +675,8 @@
    "sat": 0.95
   },
   {
-   "t": 19.83,
+   "t": 19.321,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_durer_mater_dolorosa.jpg",
-   "zoom": [
-    1.16,
-    1.04
-   ],
-   "pan": [
-    -0.03,
-    0.03
-   ],
-   "look": "gold",
-   "sat": 0.95
-  },
-  {
-   "t": 20.759,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_mater_dolorosa.jpg",
-   "zoom": [
-    1.04,
-    1.14
-   ],
-   "pan": [
-    0.03,
-    -0.03
-   ],
-   "look": "gold",
-   "sat": 0.95
-  },
-  {
-   "t": 21.688,
-   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_titian_mater_dolorosa.jpg",
    "zoom": [
     1.16,
     1.04
@@ -671,7 +689,51 @@
    "sat": 0.95
   },
   {
-   "t": 22.617,
+   "t": 19.53,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_murillo_mater_dolorosa.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 20.842,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_titian_mater_dolorosa.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 21.19,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_durer_virgin_praying.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.4,
+   "cy": 0.2
+  },
+  {
+   "t": 22.584,
    "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings3/mary/p_raphael_sistine_madonna.jpg",
    "zoom": [
     1.0,
