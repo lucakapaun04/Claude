@@ -1,0 +1,553 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 17.1,
+ "audio": "song.wav",
+ "pulse": [
+  3.108,
+  3.866,
+  4.263,
+  4.463,
+  4.799,
+  5.05,
+  5.295,
+  5.503,
+  5.82,
+  6.34,
+  6.575,
+  6.844,
+  7.119,
+  7.5,
+  7.786,
+  7.986,
+  8.45,
+  8.671,
+  8.906,
+  9.258,
+  9.719,
+  10.207,
+  10.586,
+  11.095,
+  11.452,
+  12.031,
+  12.319,
+  12.863,
+  13.186,
+  13.631,
+  14.052,
+  14.972,
+  17.047
+ ],
+ "punch": [
+  0.962,
+  2.695,
+  4.428,
+  6.162,
+  7.556,
+  7.903,
+  8.562,
+  9.234,
+  9.626,
+  10.042,
+  10.324,
+  12.887,
+  13.175,
+  14.831,
+  17.044,
+  7.903
+ ],
+ "flash": [
+  7.903
+ ],
+ "caps": [
+  {
+   "t0": 0.067,
+   "t1": 2.667,
+   "text": "Ein Mann.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 2.695,
+   "t1": 4.407,
+   "text": "Eine Frau.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 4.428,
+   "t1": 6.137,
+   "text": "Ein Leben lang.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 6.162,
+   "t1": 7.867,
+   "text": "Keine Scheidung.",
+   "style": "word",
+   "size": 0.07,
+   "y": 0.5
+  },
+  {
+   "t0": 7.903,
+   "t1": 14.811,
+   "text": "MATTH\u00c4US 19,6",
+   "style": "header",
+   "size": 0.042,
+   "y": 0.2,
+   "pop": false
+  },
+  {
+   "t0": 7.903,
+   "t1": 10.467,
+   "text": "\u201eWas Gott verbunden hat,",
+   "style": "word",
+   "size": 0.07,
+   "y": 0.5
+  },
+  {
+   "t0": 10.467,
+   "t1": 13.117,
+   "text": "das darf der Mensch\nnicht trennen.\u201c",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 14.831,
+   "t1": 17.1,
+   "text": "Bis dass der Tod\nuns scheidet.",
+   "style": "word",
+   "size": 0.07,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_couple_interior.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.962,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_couple_interior.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.356,
+   "cx": 0.276,
+   "cy": 0.109
+  },
+  {
+   "t": 2.695,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_rebecca_eliezer.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.116,
+   "cx": 1,
+   "cy": 0
+  },
+  {
+   "t": 4.428,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_anslo_wife.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 6.162,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_jordaens_married_couple.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 6.575,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_jacob_blessing.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.116,
+   "cx": 0.013,
+   "cy": 0.192
+  },
+  {
+   "t": 7.5,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_jacob_blessing.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.116,
+   "cx": 0.013,
+   "cy": 0.192
+  },
+  {
+   "t": 7.903,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_repin_choosing_bride.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.396,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_wedding_cana.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 8.906,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_cranach_holy_kinship.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 9.626,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_hals_beresteyn_family.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 10.114,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_jordaens_family_self_portrait.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.555,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_holy_family_trinities.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.996,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_raphael_holy_family_lamb.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.452,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_veronese_holy_family_john.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.031,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_veronese_holy_family_baptist.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.715,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rossetti_passover_holy_family.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.137,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_memling_mystic_marriage_catherine.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.267,
+   "cx": 0.96,
+   "cy": 1
+  },
+  {
+   "t": 13.365,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_vandyck_mystic_marriage_catherine.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.45,
+   "cx": 1,
+   "cy": 1
+  },
+  {
+   "t": 13.574,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_veronese_mystic_marriage_catherine.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.45,
+   "cx": 0.57,
+   "cy": 0.211
+  },
+  {
+   "t": 13.806,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_mystic_marriage_catherine.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.45,
+   "cx": 0,
+   "cy": 0.103
+  },
+  {
+   "t": 14.015,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rubens_mystic_marriage_catherine.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.394,
+   "cx": 0.869,
+   "cy": 0
+  },
+  {
+   "t": 14.224,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_wedding_cana.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.115,
+   "cx": 0.585,
+   "cy": 0.356
+  },
+  {
+   "t": 14.433,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_repin_choosing_bride.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.116,
+   "cx": 0.386,
+   "cy": 0.003
+  },
+  {
+   "t": 14.831,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_jacob_blessing.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}

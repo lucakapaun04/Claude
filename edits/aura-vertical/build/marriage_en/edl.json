@@ -1,0 +1,665 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 17.05,
+ "audio": "song.wav",
+ "pulse": [
+  0.74,
+  1.004,
+  1.258,
+  1.772,
+  1.98,
+  2.287,
+  2.53,
+  2.796,
+  3.012,
+  3.316,
+  3.524,
+  3.826,
+  4.06,
+  4.332,
+  4.535,
+  4.86,
+  5.074,
+  5.324,
+  5.527,
+  5.876,
+  6.111,
+  6.348,
+  8.423,
+  8.695,
+  9.156,
+  9.45,
+  9.676,
+  10.079,
+  10.607,
+  11.159,
+  11.642,
+  12.127,
+  12.668,
+  13.023,
+  13.239,
+  13.636,
+  14.047,
+  14.26,
+  14.53,
+  14.73,
+  14.93,
+  15.202,
+  15.506,
+  15.708,
+  15.951,
+  16.258
+ ],
+ "punch": [
+  3.292,
+  5.314,
+  6.38,
+  7.922,
+  8.148,
+  8.951,
+  12.215,
+  13.004,
+  13.247,
+  14.78,
+  15.042,
+  15.556,
+  15.812,
+  8.423
+ ],
+ "flash": [
+  8.423
+ ],
+ "caps": [
+  {
+   "t0": 0.267,
+   "t1": 1.207,
+   "text": "One man.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 1.225,
+   "t1": 2.237,
+   "text": "One woman.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 2.254,
+   "t1": 6.33,
+   "text": "For life.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 6.38,
+   "t1": 12.947,
+   "text": "MATTHEW 19:6",
+   "style": "header",
+   "size": 0.042,
+   "y": 0.2,
+   "pop": false
+  },
+  {
+   "t0": 6.43,
+   "t1": 8.393,
+   "text": "\"What God has\njoined together,",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 8.423,
+   "t1": 10.567,
+   "text": "LET NO MAN SEPARATE.\"",
+   "style": "word",
+   "size": 0.085,
+   "y": 0.5
+  },
+  {
+   "t0": 10.617,
+   "t1": 12.937,
+   "text": "Not \"until it\ngets hard.\"",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 12.967,
+   "t1": 15.921,
+   "text": "Till death do us part.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 15.951,
+   "t1": 17.05,
+   "text": "A sacrament.\nNot a contract.",
+   "style": "word",
+   "size": 0.07,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_marten_soolmans.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 0.74,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_marten_soolmans.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.45,
+   "cx": 0.049,
+   "cy": 0
+  },
+  {
+   "t": 1.258,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_oopjen_coppit.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.772,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_oopjen_coppit.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.45,
+   "cx": 0.438,
+   "cy": 0
+  },
+  {
+   "t": 2.287,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rubens_goubau_couple.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 2.796,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_shipbuilder_wife.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 3.292,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_tobit_anna.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 3.826,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_vasnetsov_old_couple_moving.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.332,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_gainsborough_mr_mrs_andrews.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 4.86,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_hals_married_couple_garden.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 5.527,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rubens_walk_garden_helena.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 6.111,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rubens_goubau_couple.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.45,
+   "cx": 0.257,
+   "cy": 0.774
+  },
+  {
+   "t": 6.38,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_perugino_marriage_virgin.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.922,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_perugino_marriage_virgin.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.148,
+   "cx": 0,
+   "cy": 1
+  },
+  {
+   "t": 8.423,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_jewish_bride.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.951,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_jewish_bride.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.116,
+   "cx": 0.959,
+   "cy": 0
+  },
+  {
+   "t": 9.45,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_raphael_marriage_virgin.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.079,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_hals_married_couple_garden.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.116,
+   "cx": 0,
+   "cy": 0
+  },
+  {
+   "t": 10.607,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_goya_death_st_joseph.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.159,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_dore_flight_egypt.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.642,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_holy_family_bird.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.127,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_family_portrait.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.668,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_flight_egypt_etching.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 13.004,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_makovsky_boyar_wedding.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.116,
+   "cx": 0,
+   "cy": 0.786
+  },
+  {
+   "t": 13.247,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rossetti_wedding_st_george.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 13.636,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_vandyck_virgin_donors_couple.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.45,
+   "cx": 0.168,
+   "cy": 0.074
+  },
+  {
+   "t": 14.047,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_family_portrait.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.116,
+   "cx": 0.015,
+   "cy": 0
+  },
+  {
+   "t": 14.53,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_hals_family_landscape.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04
+  },
+  {
+   "t": 14.78,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_murillo_holy_family_bird.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.116,
+   "cx": 0,
+   "cy": 0
+  },
+  {
+   "t": 15.042,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_vasnetsov_old_couple_moving.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.116,
+   "cx": 0.572,
+   "cy": 0.098
+  },
+  {
+   "t": 15.506,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_rembrandt_tobit_anna.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.387,
+   "cx": 0,
+   "cy": 1
+  },
+  {
+   "t": 15.951,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings5/marriage/p_raphael_marriage_virgin.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}
