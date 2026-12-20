@@ -15,6 +15,9 @@ import json
 import os
 
 
+MAX_UP = 1.55
+
+
 def pick(hits, t0, t1, gap):
     cuts, last = [], -9
     for t in sorted(hits):
@@ -25,7 +28,7 @@ def pick(hits, t0, t1, gap):
 
 
 def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quiet=(), shake_after=None,
-          sat=0.95, audio="song.wav", extra=None, cut_hits=(), lead=0.0):
+          sat=0.95, audio="song.wav", extra=None, cut_hits=(), lead=0.0, wrap=None):
     kicks, snares = hits["kicks"], hits["snares"]
     allhits = sorted(set(kicks) | set(snares) | set(cut_hits))   # cut_hits: extra cut points (e.g. beats in a drumless part)
     cuts = [0.0] + list(fixed) + list(slow) + list(drops)
@@ -59,10 +62,17 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
         if extra and src in extra:
             s.update(extra[src])
         s.update(more)
+        if s.get("fill", 1.0) > 1.0:          # never zoom a crop past MAX_UP x the source pixels (keeps every shot sharp)
+            from PIL import Image
+            w, h = Image.open(src).size
+            up = max(1080 / w, 1920 / h)
+            s["fill"] = round(max(1.0, min(s["fill"], MAX_UP / up)), 3)
         shots.append(s)
     caps = [dict(c) for c in caps]
     for c in caps:
         c.setdefault("y", 0.5)
+        if wrap and c.get("style", "word") == "word" and "\n" not in c["text"] and len(c["text"]) > wrap:
+            c["text"] = _wrap(c["text"])
     inq = lambda t: any(a <= t < b for a, b in quiet)
     edl = {"width": 1080, "height": 1920, "fps": 30, "end": end, "audio": audio,
            "pulse": [k for k in kicks if not inq(k) and k < end], "punch": [s for s in snares if s < end] + sorted(drops),
@@ -79,6 +89,13 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
     json.dump(edl, open(os.path.join(out, "edl.json"), "w"), indent=1)
     print(len(shots), "shots,", len(set(s["src"] for s in shots)), "images")
     return edl
+
+
+def _wrap(text):
+    """Split a long caption into two lines of about equal length at a space."""
+    words = text.split(" ")
+    best = min(range(1, len(words)), key=lambda k: abs(len(" ".join(words[:k])) - len(" ".join(words[k:]))))
+    return " ".join(words[:best]) + "\n" + " ".join(words[best:])
 
 
 def sectioned(fixed, secs):

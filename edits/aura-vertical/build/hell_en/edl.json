@@ -1,0 +1,1185 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "end": 41.3,
+ "audio": "song.wav",
+ "pulse": [
+  7.952,
+  8.965,
+  9.162,
+  9.522,
+  9.719,
+  10.3,
+  10.877,
+  11.124,
+  11.4,
+  11.972,
+  12.253,
+  13.571,
+  13.774,
+  13.977,
+  16.758,
+  17.063,
+  17.469,
+  17.724,
+  18.026,
+  18.224,
+  18.569,
+  18.787,
+  19.141,
+  19.425,
+  19.64,
+  20.415,
+  20.624,
+  20.833,
+  21.042,
+  21.776,
+  22.014,
+  22.244,
+  22.441,
+  22.653,
+  22.926,
+  23.19,
+  23.416,
+  23.796,
+  25.718,
+  25.988,
+  26.29,
+  26.713,
+  27.329,
+  27.544,
+  27.741,
+  28.017,
+  28.214,
+  28.493,
+  29.05,
+  29.732,
+  29.929,
+  30.553,
+  30.852,
+  31.166,
+  31.395,
+  31.778,
+  32.336,
+  32.579,
+  33.166,
+  33.752,
+  34.219,
+  34.614,
+  34.817,
+  35.337,
+  35.546,
+  35.775,
+  36.094,
+  36.443,
+  36.872,
+  37.09,
+  37.464,
+  38.46,
+  38.898,
+  39.374
+ ],
+ "punch": [
+  1.282,
+  7.949,
+  8.509,
+  9.119,
+  9.705,
+  10.007,
+  10.329,
+  11.461,
+  11.693,
+  12.044,
+  12.358,
+  12.631,
+  13.217,
+  13.829,
+  14.973,
+  15.24,
+  15.6,
+  15.855,
+  16.183,
+  16.729,
+  17.356,
+  17.902,
+  18.218,
+  18.485,
+  18.83,
+  19.132,
+  19.428,
+  20.624,
+  21.414,
+  21.712,
+  22.003,
+  22.583,
+  22.905,
+  23.17,
+  23.759,
+  24.339,
+  24.926,
+  25.227,
+  25.509,
+  25.979,
+  26.362,
+  27.265,
+  27.602,
+  27.921,
+  28.774,
+  29.607,
+  29.927,
+  30.223,
+  30.635,
+  31.108,
+  31.363,
+  31.95,
+  32.278,
+  32.562,
+  33.119,
+  33.465,
+  33.708,
+  34.289,
+  34.899,
+  35.168,
+  35.462,
+  35.769,
+  36.048,
+  36.631,
+  36.933,
+  37.252,
+  37.511,
+  38.634,
+  7.949,
+  16.729,
+  25.718
+ ],
+ "flash": [
+  7.949,
+  16.729,
+  25.718
+ ],
+ "caps": [
+  {
+   "t0": 0.217,
+   "t1": 1.257,
+   "text": "Nobody talks",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 1.282,
+   "t1": 3.587,
+   "text": "about hell anymore.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 3.619,
+   "t1": 5.927,
+   "text": "Your priest\nwon't say it.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 5.956,
+   "t1": 7.917,
+   "text": "So I will.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 7.949,
+   "t1": 10.367,
+   "text": "HELL IS REAL.",
+   "style": "word",
+   "size": 0.1,
+   "y": 0.5
+  },
+  {
+   "t0": 10.867,
+   "t1": 13.917,
+   "text": "And it is forever.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 13.977,
+   "t1": 16.699,
+   "text": "MATTHEW 7:13",
+   "style": "header",
+   "size": 0.042,
+   "y": 0.2,
+   "pop": false
+  },
+  {
+   "t0": 13.977,
+   "t1": 16.699,
+   "text": "\"Broad is the road that\nleads to destruction,",
+   "style": "word",
+   "size": 0.05,
+   "y": 0.5
+  },
+  {
+   "t0": 16.729,
+   "t1": 19.367,
+   "text": "and many enter it.\"",
+   "style": "word",
+   "size": 0.07,
+   "y": 0.5
+  },
+  {
+   "t0": 19.467,
+   "t1": 23.717,
+   "text": "Most of them thought\nthey were good people.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 23.759,
+   "t1": 25.688,
+   "text": "There is still time.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 25.718,
+   "t1": 28.567,
+   "text": "REPENT.",
+   "style": "word",
+   "size": 0.11,
+   "y": 0.5
+  },
+  {
+   "t0": 28.967,
+   "t1": 33.667,
+   "text": "Go to confession.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 33.752,
+   "t1": 35.187,
+   "text": "Not tomorrow.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 35.217,
+   "t1": 36.887,
+   "text": "Not next year.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 36.917,
+   "t1": 38.587,
+   "text": "Today.",
+   "style": "word",
+   "size": 0.06,
+   "y": 0.5
+  },
+  {
+   "t0": 38.634,
+   "t1": 41.3,
+   "text": "Before it's too late.",
+   "style": "word",
+   "size": 0.065,
+   "y": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_satan_night.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 1.282,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_farinata.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 3.619,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_satan_crag.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 5.956,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_satan_fallen.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 7.949,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_wing_fires.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 8.509,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_fires.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 9.119,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_demons_fighting.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 9.705,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_memling_hell.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 10.3,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_fallen_host.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 10.877,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_wing_tower.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.4,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_pandemonium.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 11.972,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_michelangelo_torment_st_anthony.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 12.631,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_simoniacs.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 13.217,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_wing_fires.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.6,
+   "cy": 0.75
+  },
+  {
+   "t": 13.774,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_memling_hell.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.151,
+   "cy": 0.6
+  },
+  {
+   "t": 13.977,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_hypocrites.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 15.24,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_dark_panel.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.157
+  },
+  {
+   "t": 16.729,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_fall_rebel_angels.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 17.063,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_durer_four_horsemen.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "gain": 0.68
+  },
+  {
+   "t": 17.724,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_death_pale_horse.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 18.485,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_durer_seven_trumpets.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "gain": 0.68
+  },
+  {
+   "t": 19.132,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_valley_dry_bones.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06
+  },
+  {
+   "t": 20.415,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_fires.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.173,
+   "cy": 0.4
+  },
+  {
+   "t": 21.042,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_fallen_host.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.362,
+   "cy": 0.3
+  },
+  {
+   "t": 21.712,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_durer_four_horsemen.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.473,
+   "cy": 0.35,
+   "gain": 0.68
+  },
+  {
+   "t": 22.441,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_michelangelo_torment_st_anthony.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.5,
+   "cy": 0.3
+  },
+  {
+   "t": 23.17,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_hypocrites.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.365,
+   "cy": 0.6
+  },
+  {
+   "t": 23.759,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_angel_guards.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  },
+  {
+   "t": 25.718,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_raphael_small_st_michael.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "trans": "white",
+   "fx": [
+    "shake"
+   ],
+   "rgb": 1,
+   "zb": 0.12
+  },
+  {
+   "t": 26.29,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_raphael_small_st_michael.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.34,
+   "cy": 0.2
+  },
+  {
+   "t": 27.265,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_angel_guards.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.349,
+   "cy": 0.3
+  },
+  {
+   "t": 27.921,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_durer_seven_trumpets.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.424,
+   "cy": 0.1,
+   "gain": 0.68
+  },
+  {
+   "t": 28.493,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_fall_rebel_angels.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.395,
+   "cy": 0.15
+  },
+  {
+   "t": 29.05,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_elgreco_st_francis_skull.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.4,
+   "cx": 0.126,
+   "cy": 1
+  },
+  {
+   "t": 29.607,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_death_pale_horse.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.38,
+   "cy": 0.3
+  },
+  {
+   "t": 30.223,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_satan_fallen.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.358,
+   "cy": 0.5
+  },
+  {
+   "t": 30.852,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_raphael_small_st_michael.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.34,
+   "cy": 0.6
+  },
+  {
+   "t": 31.778,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_memling_hell.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.151,
+   "cy": 0.35
+  },
+  {
+   "t": 32.336,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_raphael_small_st_michael.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fill": 1.34,
+   "cy": 0.2
+  },
+  {
+   "t": 33.119,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_angel_guards.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.349,
+   "cy": 0.3
+  },
+  {
+   "t": 33.752,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_wing_fires.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.8,
+   "cy": 0.3
+  },
+  {
+   "t": 34.219,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_farinata.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.356,
+   "cy": 0.6
+  },
+  {
+   "t": 34.614,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_memling_hell.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.151,
+   "cy": 0.8
+  },
+  {
+   "t": 34.899,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_satan_crag.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.338,
+   "cy": 0.5
+  },
+  {
+   "t": 35.168,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_fires.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.173,
+   "cy": 0.7
+  },
+  {
+   "t": 35.462,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_valley_dry_bones.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.379,
+   "cy": 0.5
+  },
+  {
+   "t": 35.769,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_michelangelo_torment_st_anthony.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.5,
+   "cy": 0.5
+  },
+  {
+   "t": 36.048,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_demons_fighting.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.39,
+   "cy": 0.4
+  },
+  {
+   "t": 36.443,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_durer_four_horsemen.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [],
+   "zb": 0.04,
+   "fill": 1.473,
+   "cy": 0.5,
+   "gain": 0.68
+  },
+  {
+   "t": 36.872,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_bosch_hell_wing_tower.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    0.03,
+    -0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "fx": [
+    "shake"
+   ],
+   "zb": 0.04,
+   "fill": 1.8,
+   "cy": 0.7
+  },
+  {
+   "t": 37.252,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_paradise_lost_pandemonium.jpg",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "pan": [
+    0,
+    0
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.355,
+   "cy": 0.4
+  },
+  {
+   "t": 37.511,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_dore_inferno_simoniacs.jpg",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "pan": [
+    -0.03,
+    0.03
+   ],
+   "look": "gold",
+   "sat": 0.95,
+   "rgb": 1,
+   "zb": 0.06,
+   "fill": 1.38,
+   "cy": 0.5
+  },
+  {
+   "t": 38.634,
+   "src": "/home/user/Claude/edits/aura-vertical/../../sources/hf_paintings4/judgment/p_elgreco_st_francis_skull.jpg",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "look": "gold",
+   "sat": 0.95
+  }
+ ]
+}
