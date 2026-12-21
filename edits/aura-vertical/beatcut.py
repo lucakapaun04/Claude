@@ -68,6 +68,8 @@ def build(out, imgs, hits, end, plan, fixed=(), slow=(), drops=(), caps=(), quie
             up = max(1080 / w, 1920 / h)
             s["fill"] = round(max(1.0, min(s["fill"], MAX_UP / up)), 3)
         shots.append(s)
+    if os.environ.get("NOTEXT"):  # text-free version: no captions at all
+        caps = ()
     caps = [dict(c) for c in caps]
     for c in caps:
         c.setdefault("y", 0.5)
